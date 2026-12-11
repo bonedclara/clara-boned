@@ -516,3 +516,11 @@ footer .mapa a:hover{text-decoration:underline}
 .cols.tint p a.explica span{display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--sol);color:var(--granate);transition:transform .18s ease}
 .cols.tint p a.explica:hover{transform:translateY(-2px);box-shadow:.35rem .35rem 0 var(--sol)}
 .cols.tint p a.explica:hover span{transform:translateX(3px)}
+/* Recursos: bloque «¿Eres un profesional…?» */
+.colabora{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:1.5rem 2.5rem;margin:3rem 0 0;padding:2rem 2.25rem;border-radius:1.5rem;background:var(--t-sol);border:2px solid var(--ink);box-shadow:.4rem .4rem 0 var(--rosa)}
+.colabora::after{content:"";position:absolute;right:-2.5rem;top:-2.5rem;width:7rem;height:7rem;border-radius:50%;background:var(--rosa);opacity:.55;pointer-events:none}
+.colabora>div{position:relative;z-index:1;max-width:38rem}
+.colabora-q{font:600 clamp(1.1rem,2.2vw,1.35rem)/1.4 var(--fd);margin:0 0 .5rem;color:var(--ink);text-wrap:balance}
+.colabora-n{margin:0;color:var(--muted)}
+.colabora .btn{position:relative;z-index:1;flex:none}
+@media (max-width:40rem){.colabora{flex-direction:column;align-items:flex-start;padding:1.6rem 1.4rem}}
