@@ -472,3 +472,12 @@ footer .mapa a:hover{text-decoration:underline}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dudas a{color:var(--rosa)}}
 :root[data-theme="dark"] .dudas a{color:var(--rosa)}
 @media (max-width:40rem){.op-dest{padding:2rem 1.25rem 1.5rem}.dudas{margin-top:1.75rem}}
+/* aviso «aprender fuera del aula» en Modalidades */
+.fuera{display:flex;align-items:center;justify-content:space-between;gap:1.25rem 2rem;flex-wrap:wrap;margin-top:1.5rem;background:var(--verde);color:#fff;border-radius:1.5rem;padding:1.6rem 1.9rem;text-decoration:none;box-shadow:.6rem .6rem 0 var(--sol);transition:transform .18s ease,box-shadow .18s ease}
+.fuera:hover{transform:translate(-2px,-2px);box-shadow:.8rem .8rem 0 var(--sol)}
+.fuera-txt{display:flex;flex-direction:column;gap:.3rem;flex:1 1 20rem;min-width:0}
+.fuera-txt b{font:700 clamp(1.25rem,2.6vw,1.6rem)/1.15 var(--fd);letter-spacing:-.01em}
+.fuera-txt span{color:#D3E3DA}
+.fuera .btn{flex:none}
+.fuera:hover .btn{transform:none;box-shadow:none}
+@media (max-width:40rem){.fuera{padding:1.3rem;box-shadow:.4rem .4rem 0 var(--sol)}}
