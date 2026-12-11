@@ -516,3 +516,21 @@ footer .mapa a:hover{text-decoration:underline}
 .cols.tint p a.explica span{display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--sol);color:var(--granate);transition:transform .18s ease}
 .cols.tint p a.explica:hover{transform:translateY(-2px);box-shadow:.35rem .35rem 0 var(--sol)}
 .cols.tint p a.explica:hover span{transform:translateX(3px)}
+/* Recursos: bloque «¿Eres un profesional…?» */
+.colabora{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:1.5rem 2.5rem;margin:3rem 0 0;padding:2rem 2.25rem;border-radius:1.5rem;background:var(--t-sol);border:2px solid var(--ink);box-shadow:.4rem .4rem 0 var(--rosa)}
+.colabora::after{content:"";position:absolute;right:-2.5rem;top:-2.5rem;width:7rem;height:7rem;border-radius:50%;background:var(--rosa);opacity:.55;pointer-events:none}
+.colabora>div{position:relative;z-index:1;max-width:38rem}
+.colabora-q{font:600 clamp(1.1rem,2.2vw,1.35rem)/1.4 var(--fd);margin:0 0 .5rem;color:var(--ink);text-wrap:balance}
+.colabora-n{margin:0;color:var(--muted)}
+.colabora .btn{position:relative;z-index:1;flex:none}
+@media (max-width:40rem){.colabora{flex-direction:column;align-items:flex-start;padding:1.6rem 1.4rem}}
+/* Recursos: enlaces Instagram y Clases particulares como botones */
+.rec a.ir.boton{display:inline-flex;align-items:center;gap:.55rem;width:fit-content;margin-top:auto;padding:.6rem 1.1rem;border-radius:999px;font:600 .95rem var(--fb);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.rec{gap:.55rem}
+.rec a.ir.boton:hover{transform:translateY(-2px)}
+.rec a.ir.ig{background:linear-gradient(135deg,#F9CE34 0%,#EE2A7B 55%,#6228D7 100%);color:#fff;box-shadow:.22rem .22rem 0 var(--ink)}
+.rec a.ir.ig:hover{box-shadow:.32rem .32rem 0 var(--ink)}
+.rec a.ir.clases{background:var(--granate);color:#fff;box-shadow:.22rem .22rem 0 var(--sol)}
+.rec a.ir.clases:hover{box-shadow:.32rem .32rem 0 var(--sol)}
+.rec a.ir.clases i{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--sol);color:var(--granate);font-style:normal;transition:transform .18s ease}
+.rec a.ir.clases:hover i{transform:translateX(3px)}
