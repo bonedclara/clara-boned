@@ -481,3 +481,11 @@ footer .mapa a:hover{text-decoration:underline}
 .fuera .btn{flex:none}
 .fuera:hover .btn{transform:none;box-shadow:none}
 @media (max-width:40rem){.fuera{padding:1.3rem;box-shadow:.4rem .4rem 0 var(--sol)}}
+/* cabecera con foto (Clases particulares) */
+.page-head.con-foto{max-width:none;display:grid;grid-template-columns:1.35fr 1fr;gap:3.5rem;align-items:center}
+.page-head.con-foto .foto{max-width:24rem;justify-self:end;width:100%}
+@media (max-width:48rem){.page-head.con-foto{grid-template-columns:1fr;gap:2rem}.page-head.con-foto .foto{justify-self:start;max-width:18rem}}
+@media (max-width:40rem){.page-head.con-foto .foto{max-width:15rem;margin:0 auto;justify-self:center;box-shadow:-.45rem .45rem 0 var(--granate)}}
+.page-head.con-foto .retrato{max-width:24rem;width:100%;justify-self:end}
+@media (max-width:48rem){.page-head.con-foto .retrato{justify-self:start;max-width:18rem}}
+@media (max-width:40rem){.page-head.con-foto .retrato{max-width:15rem;margin:0 auto;justify-self:center;aspect-ratio:5/6}}
