@@ -64,7 +64,7 @@ k3h:"Grammar comes from mistakes",k3p:"The explanation comes up when the mistake
 o_h:"What my students say",o_nota:"★ 5 out of 5 · 12 reviews",o_lead:"Reviews from private-class students, translated into English where needed.",op1:"“Learning with her is a lot of fun because the atmosphere is relaxed and dynamic, and Clara is very creative: she always makes an effort to create games that motivate us to think.”",op2:"“She explains grammar to me and we have interesting conversations! It’s like meeting up with a friend, and at the same time I’m learning loads of things.”",op4:"“Clara teaches with empathy and joy. She shares a great deal of wisdom about the Spanish language.”",op5:"“If you want to learn Spanish, I definitely recommend Clara. Her classes are always fun and time flies before you know it.”",op6:"“Clara is great. She started teaching Spanish to our daughter. My daughter is very happy and after the classes she speaks it, sings songs and plays.”",
 r_h:"Book your class",
 r_lead:"Choose the day and time that suit you best. Bookings sync with my calendar, so you will only see free slots.",
-r_cb:"Choose your day and time",r_cp:"You will see my free slots instantly.",
+r_cb:"Choose a day and time",r_cp:"You will see my free slots instantly.",
 r1:"Pick a free slot in the calendar.",
 r2:"You will receive a confirmation email with the class details.",
 r3:"That same email explains how to pay and how to cancel.",
