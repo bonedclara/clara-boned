@@ -490,7 +490,7 @@ footer .mapa a:hover{text-decoration:underline}
 @media (max-width:48rem){.page-head.con-foto .retrato{justify-self:start;max-width:18rem}}
 @media (max-width:40rem){.page-head.con-foto .retrato{max-width:15rem;margin:0 auto;justify-self:center;aspect-ratio:5/6}}
 /* Mi método: iconos en círculo, sin bloques de color (distinto de Modalidades) */
-.metodo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.metodo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 .metodo>div{padding:2rem 1.75rem;min-width:0}
 .metodo>div+div{border-left:1px dashed var(--line)}
 .metodo .ico{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;margin-bottom:1.1rem;box-shadow:.3rem .3rem 0 var(--ink)}
@@ -499,7 +499,7 @@ footer .mapa a:hover{text-decoration:underline}
 .metodo .ico.ro{background:var(--rosa);color:var(--granate)}
 .metodo h3{font-size:1.45rem;margin-bottom:.5rem}
 .metodo p{margin:0;color:var(--muted)}
-@media (max-width:48rem){.metodo{grid-template-columns:1fr}.metodo>div{padding:1.5rem .25rem}.metodo>div+div{border-left:0;border-top:1px dashed var(--line)}}
+@media (max-width:48rem){.metodo{grid-template-columns:1fr}.metodo>div{padding:1.5rem .25rem}.metodo>div+div{border-left:0}}
 @media (max-width:40rem){.metodo .ico{width:3.3rem;height:3.3rem;margin-bottom:.8rem}.metodo h3{font-size:1.15rem}}
 /* foto recortada en «Así es una clase» */
 .clase-intro{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center;margin-bottom:2.25rem}
