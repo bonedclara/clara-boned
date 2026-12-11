@@ -486,3 +486,6 @@ footer .mapa a:hover{text-decoration:underline}
 .page-head.con-foto .foto{max-width:24rem;justify-self:end;width:100%}
 @media (max-width:48rem){.page-head.con-foto{grid-template-columns:1fr;gap:2rem}.page-head.con-foto .foto{justify-self:start;max-width:18rem}}
 @media (max-width:40rem){.page-head.con-foto .foto{max-width:15rem;margin:0 auto;justify-self:center;box-shadow:-.45rem .45rem 0 var(--granate)}}
+.page-head.con-foto .retrato{max-width:24rem;width:100%;justify-self:end}
+@media (max-width:48rem){.page-head.con-foto .retrato{justify-self:start;max-width:18rem}}
+@media (max-width:40rem){.page-head.con-foto .retrato{max-width:15rem;margin:0 auto;justify-self:center;aspect-ratio:5/6}}
