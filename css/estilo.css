@@ -524,3 +524,13 @@ footer .mapa a:hover{text-decoration:underline}
 .colabora-n{margin:0;color:var(--muted)}
 .colabora .btn{position:relative;z-index:1;flex:none}
 @media (max-width:40rem){.colabora{flex-direction:column;align-items:flex-start;padding:1.6rem 1.4rem}}
+/* Recursos: enlaces Instagram y Clases particulares como botones */
+.rec a.ir.boton{display:inline-flex;align-items:center;gap:.55rem;width:fit-content;margin-top:auto;padding:.6rem 1.1rem;border-radius:999px;font:600 .95rem var(--fb);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.rec{gap:.55rem}
+.rec a.ir.boton:hover{transform:translateY(-2px)}
+.rec a.ir.ig{background:linear-gradient(135deg,#F9CE34 0%,#EE2A7B 55%,#6228D7 100%);color:#fff;box-shadow:.22rem .22rem 0 var(--ink)}
+.rec a.ir.ig:hover{box-shadow:.32rem .32rem 0 var(--ink)}
+.rec a.ir.clases{background:var(--granate);color:#fff;box-shadow:.22rem .22rem 0 var(--sol)}
+.rec a.ir.clases:hover{box-shadow:.32rem .32rem 0 var(--sol)}
+.rec a.ir.clases i{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--sol);color:var(--granate);font-style:normal;transition:transform .18s ease}
+.rec a.ir.clases:hover i{transform:translateX(3px)}
