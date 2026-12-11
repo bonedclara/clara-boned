@@ -534,3 +534,25 @@ footer .mapa a:hover{text-decoration:underline}
 .rec a.ir.clases:hover{box-shadow:.32rem .32rem 0 var(--sol)}
 .rec a.ir.clases i{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--sol);color:var(--granate);font-style:normal;transition:transform .18s ease}
 .rec a.ir.clases:hover i{transform:translateX(3px)}
+/* Recursos: un toque de color por categoría */
+#guia{counter-reset:cat}
+#tramites{--c:var(--azul);--cf:#fff;--ct:#E3E7FB}
+#vivienda{--c:var(--verde);--cf:#fff;--ct:var(--t-verde)}
+#moverse{--c:var(--sol);--cf:var(--on-color);--ct:var(--t-sol)}
+#vida{--c:var(--rosa);--cf:var(--granate);--ct:var(--t-rosa)}
+#aprender{--c:var(--granate);--cf:#fff;--ct:var(--t-rosa)}
+.rec-cat[id]>h3{display:flex;align-items:center;gap:.75rem;counter-increment:cat}
+.rec-cat[id]>h3::before{content:counter(cat);flex:none;display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--c);color:var(--cf);font:800 1.05rem var(--fb);box-shadow:.18rem .18rem 0 var(--ink)}
+.rec-cat[id]>p{padding-left:3.15rem}
+.rec-cat[id] .rec{border-top:5px solid var(--c)}
+.rec-cat[id] .rec .palabras{background:var(--ct);border-radius:.7rem;padding:.55rem .75rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #tramites{--ct:#1D2448}}
+:root[data-theme="dark"] #tramites{--ct:#1D2448}
+@media (max-width:40rem){.rec-cat[id]>p{padding-left:0}.rec-cat[id]>h3::before{width:2.1rem;height:2.1rem}}
+.page-head a[href="#tramites"],.page-head a[href="#vivienda"],.page-head a[href="#moverse"],.page-head a[href="#vida"],.page-head a[href="#aprender"]{display:inline-flex;align-items:center;gap:.45rem}
+.page-head a[href="#tramites"]::before,.page-head a[href="#vivienda"]::before,.page-head a[href="#moverse"]::before,.page-head a[href="#vida"]::before,.page-head a[href="#aprender"]::before{content:"";width:.6rem;height:.6rem;border-radius:50%;flex:none}
+.page-head a[href="#tramites"]::before{background:var(--azul)}
+.page-head a[href="#vivienda"]::before{background:var(--verde)}
+.page-head a[href="#moverse"]::before{background:var(--sol)}
+.page-head a[href="#vida"]::before{background:var(--rosa)}
+.page-head a[href="#aprender"]::before{background:var(--granate)}
