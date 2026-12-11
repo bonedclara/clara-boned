@@ -449,3 +449,13 @@ footer .mapa a:hover{text-decoration:underline}
 .enfoque h2,.dos h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1rem}
 @media (max-width:40rem){.enfoque h2,.dos h2{font-size:1.6rem;margin-bottom:.75rem}}
 .destacado .num{justify-self:start}
+/* reserva: columna verde a la altura de las tarjetas de la derecha */
+.reserva{align-items:stretch}
+.reserva .cal{display:flex;flex-direction:column;justify-content:space-between;gap:1.75rem;text-align:left;place-items:initial;padding:2.25rem}
+.reserva .cal-top .btns{justify-content:flex-start}
+.cal-pasos{border-top:1px solid rgba(255,255,255,.22);padding-top:1.5rem}
+.cal-pasos h3{font-size:1.2rem;color:var(--sol);margin-bottom:.75rem}
+.cal-pasos .pasos{margin:0;color:var(--on-band-muted)}
+.cal-pasos .pasos li::marker{color:var(--sol);font-weight:700}
+@media (max-width:40rem){.reserva .cal{padding:1.4rem;gap:1.25rem}.cal-pasos{padding-top:1.1rem}}
+.reserva .cal .note-on{margin:.9rem 0 0}
