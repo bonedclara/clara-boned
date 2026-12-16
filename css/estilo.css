@@ -534,6 +534,10 @@ footer .mapa a:hover{text-decoration:underline}
 .rec a.ir.clases:hover{box-shadow:.32rem .32rem 0 var(--sol)}
 .rec a.ir.clases i{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--sol);color:var(--granate);font-style:normal;transition:transform .18s ease}
 .rec a.ir.clases:hover i{transform:translateX(3px)}
+.rec a.ir.juego{background:var(--verde);color:#fff;box-shadow:.22rem .22rem 0 var(--rosa)}
+.rec a.ir.juego:hover{box-shadow:.32rem .32rem 0 var(--rosa)}
+.rec a.ir.juego i{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--rosa);color:var(--verde);font-style:normal;transition:transform .18s ease}
+.rec a.ir.juego:hover i{transform:translateX(3px)}
 /* Recursos: un toque de color por categoría */
 #guia{counter-reset:cat}
 #tramites{--c:var(--azul);--cf:#fff;--ct:#E3E7FB}
