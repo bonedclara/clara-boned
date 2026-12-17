@@ -88,7 +88,7 @@ f1:"© 2026 Clara Boned. Spanish classes.",f2:"Legal notice",f3:"Privacy policy"
 Object.assign(EN,{
 skip:"Skip to content",menu:"Menu",
 n_inicio:"Home",n_clases:"Classes",n_empresas:"Companies",n_cultura:"Culture",n_recursos:"Resources",n_sobre:"About me",n_contacto:"Contact",
-i_sv_h:"What do you need?",i_sv_lead:"I work with two kinds of students: people who live in Valencia and companies bringing over their international team.",
+i_sv_h:"For you or for your company?",i_sv_lead:"I work with two kinds of students: people who live in Valencia and companies bringing over their international team.",
 i_p_etq:"For you",i_p_h:"Private classes",i_p_p:"For foreigners of all levels who want to get by better in their daily life.",i_p_l1:"Newcomers, residents, students and families",i_p_l2:"In person in Valencia or online",i_p_l3:"From €25 per hour",i_p_b1:"Book a class",i_p_b2:"See private classes",
 i_e_etq:"For your company",i_e_h:"Spanish for companies",i_e_p:"For companies hiring international employees who want them to settle in faster, at work and outside it.",i_e_l1:"One-to-one and small-group classes",i_e_l2:"In your office or online, on your schedule",i_e_l3:"Progress report for HR",i_e_l4:"€50 per hour",i_e_b1:"Request information",i_e_b2:"See Spanish for companies",
 i_en_h:"A method that works: you learn without even noticing",i_en_p1:"You learn Spanish to communicate in real situations: at work, at the doctor’s, at the market or having a drink with friends.",i_en_p2:"And along the way you get to know the local culture better: the customs, the expressions and the way people speak in Valencia.",i_en_b:"Discover my method",i_ops:"★ 5 out of 5 · 12 reviews",
