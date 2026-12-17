@@ -81,7 +81,7 @@ pq_h:"Packages",pq_tag:"Recommended",pq1h:"Landing in Valencia",pq1w:"1 newly ar
 e_href:"mailto:hola@espanolconclara.com?subject=Spanish%20training%20for%20companies",
 ct_h:"Contact",ct_p:"Do you want private classes or a proposal for your company? Write to me and I’ll reply with a plan.",ct_b1:"Send an email",
 ig_h:"Follow me on Instagram",ig_p:"Useful phrases, words of the day and Valencian culture to practise every week.",ig1e:"Spanish in Valencia",ig1t:"5 phrases you’ll use this week",ig1a:"¿Me pones un café con leche?",ig1b:"¿Qué me recomiendas?",ig2e:"Word of the day",ig2d:"The time you spend at the table, chatting, after a meal.",ig3e:"Spanish for companies",ig3t:"Your international team speaks Spanish",ig3c:"Own method",
-ig1c:"Your first week in Valencia, in 5 phrases. Save it and practise. #learnspanish",ig2c:"Word of the day: sobremesa. Did you know it? #spanishculture",ig3cap:"Spanish classes for international teams in Valencia. #spanishforbusiness",
+ig1c:"Your first week in Valencia, in 5 phrases. Save it and practise. #learnspanish",ig2c:"Word of the day: sobremesa. Did you know it? #spanishculture",ig3cap:"What’s your personality in Spanish? #learnspanish",
 ch_fab:"Any questions?",ch_close:"Close",ch_h:"Have a question?",ch_p:"Write to me and I’ll reply as soon as I can.",ch_n:"Name",ch_e:"Your email",ch_m:"Message",ch_s:"Send message",ch_note:"I’ll only use your details to reply to you.",
 f1:"© 2026 Clara Boned. Spanish classes.",f2:"Legal notice",f3:"Privacy policy"
 };
