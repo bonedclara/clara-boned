@@ -570,3 +570,15 @@ footer .mapa a:hover{text-decoration:underline}
 .hero h1 .hl{white-space:nowrap;font-size:.86em}
 html[lang="en"] .hero h1 .hl{font-size:.62em}
 .hero h1 .nw{white-space:nowrap}
+.citas{display:grid;gap:1rem}
+.citas .cita{padding:1.4rem 1.6rem}
+.citas .cita blockquote{font-size:1.02rem;margin-bottom:.6rem}
+.cita.c-sol{background:var(--t-sol)}
+.cita.c-verde{background:var(--t-verde)}
+.citas-mas{font-weight:600;justify-self:start}
+.citas .cita{position:relative;padding-top:2.2rem}
+.citas .cita::before{content:"“";position:absolute;top:.2rem;left:1.3rem;font:800 3.4rem/1 "Bricolage Grotesque",serif;color:var(--granate);opacity:.55}
+.citas .cita blockquote{font-style:italic;font-weight:400}
+.citas .cita figcaption{font-style:normal;font-size:.92rem}
+.citas .cita figcaption::before{content:"— "}
+.citas-mas{color:inherit;text-decoration-color:var(--sol)}
