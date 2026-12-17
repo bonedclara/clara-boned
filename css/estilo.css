@@ -604,3 +604,4 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .metodo-c .citas .cita:nth-child(n){grid-column:auto;margin-top:0}
 .metodo-c .citas .cita:nth-child(odd){margin-right:2.2rem}
 .metodo-c .citas .cita:nth-child(even){margin-left:2.2rem}}
+.mk-link{color:inherit;text-decoration:none}
