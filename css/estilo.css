@@ -590,3 +590,17 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .metodo-c .citas{grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:2.5rem 0 2rem;text-align:left;align-items:stretch}
 .metodo-c .btns{justify-content:center;align-items:center;gap:1.5rem}
 @media (max-width:48rem){.metodo-c .citas{grid-template-columns:1fr}}
+.cita.c-blanco{background:var(--surface,#fff);border:1px solid var(--line)}
+.metodo-c .citas{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem 1.25rem;align-items:start}
+.metodo-c .citas .cita{transition:transform .2s}
+.metodo-c .citas .cita:hover{transform:rotate(0) scale(1.02)}
+.metodo-c .citas .cita:nth-child(1){grid-column:1/7;transform:rotate(-2deg)}
+.metodo-c .citas .cita:nth-child(2){grid-column:7/12;margin-top:3rem;transform:rotate(2.2deg)}
+.metodo-c .citas .cita:nth-child(2) blockquote{font-size:1.2rem}
+.metodo-c .citas .cita:nth-child(3){grid-column:2/6;margin-top:-1rem;transform:rotate(1.3deg)}
+.metodo-c .citas .cita:nth-child(3) blockquote{font-size:.95rem}
+.metodo-c .citas .cita:nth-child(4){grid-column:6/13;margin-top:1.5rem;transform:rotate(-1.2deg)}
+@media (max-width:48rem){.metodo-c .citas{grid-template-columns:1fr;gap:1.4rem}
+.metodo-c .citas .cita:nth-child(n){grid-column:auto;margin-top:0}
+.metodo-c .citas .cita:nth-child(odd){margin-right:2.2rem}
+.metodo-c .citas .cita:nth-child(even){margin-left:2.2rem}}
