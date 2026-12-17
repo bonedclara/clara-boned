@@ -578,7 +578,15 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .citas-mas{font-weight:600;justify-self:start}
 .citas .cita{position:relative;padding-top:2.2rem}
 .citas .cita::before{content:"“";position:absolute;top:.2rem;left:1.3rem;font:800 3.4rem/1 "Bricolage Grotesque",serif;color:var(--granate);opacity:.55}
-.citas .cita blockquote{font-style:italic;font-weight:400}
+.citas .cita blockquote{font-style:normal;font-weight:400}
 .citas .cita figcaption{font-style:normal;font-size:.92rem}
 .citas .cita figcaption::before{content:"— "}
 .citas-mas{color:inherit;text-decoration-color:var(--sol)}
+.metodo-c{text-align:center}
+.metodo-c h2{margin-bottom:.4rem}
+.metodo-c h2::after{margin-left:auto;margin-right:auto}
+.metodo-c .voz{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.1;color:var(--granate);margin:.4rem 0 1.4rem}
+.metodo-c .lead{max-width:40rem;margin:0 auto .8rem}
+.metodo-c .citas{grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:2.5rem 0 2rem;text-align:left;align-items:stretch}
+.metodo-c .btns{justify-content:center;align-items:center;gap:1.5rem}
+@media (max-width:48rem){.metodo-c .citas{grid-template-columns:1fr}}
