@@ -605,3 +605,8 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .metodo-c .citas .cita:nth-child(odd){margin-right:2.2rem}
 .metodo-c .citas .cita:nth-child(even){margin-left:2.2rem}}
 .mk-link{color:inherit;text-decoration:none}
+.insta h2,.insta>.wrap>.lead{text-align:center}
+.insta h2::after{margin-left:auto;margin-right:auto}
+.insta>.wrap>.lead{max-width:40rem;margin-left:auto;margin-right:auto}
+.insta .ig-post .ig-card{aspect-ratio:1/1;padding:1.25rem}
+.insta>.wrap{display:flex;flex-direction:column}.insta>.wrap>.btn{align-self:center}
