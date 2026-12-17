@@ -622,3 +622,10 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 #metodo .metodo p{font-size:.92rem;line-height:1.5}
 @media (max-width:40rem){#metodo .metodo>div+div{border-left:0;border-top:1px dashed var(--line)}}
 .metodo-c .lead[data-i="i_en_p1"]{margin-bottom:0}
+.metodo-c .citas{max-width:50rem;margin-left:auto;margin-right:auto;gap:1.1rem 1rem}
+.metodo-c .citas .cita{padding:1.6rem 1.25rem 1.1rem}
+.metodo-c .citas .cita::before{font-size:2.6rem;left:1rem}
+.metodo-c .citas .cita blockquote{font-size:.9rem;line-height:1.5}
+.metodo-c .citas .cita:nth-child(2) blockquote{font-size:1.02rem}
+.metodo-c .citas .cita:nth-child(3) blockquote{font-size:.85rem}
+.metodo-c .citas .cita figcaption{font-size:.82rem}
