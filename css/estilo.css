@@ -610,3 +610,14 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .insta>.wrap>.lead{max-width:40rem;margin-left:auto;margin-right:auto}
 .insta .ig-post .ig-card{aspect-ratio:1/1;padding:1.25rem}
 .insta>.wrap{display:flex;flex-direction:column}.insta>.wrap>.btn{align-self:center}
+#metodo{padding-top:3rem;padding-bottom:3rem}
+#metodo .wrap{text-align:center}
+#metodo h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+#metodo h2::after{margin-left:auto;margin-right:auto}
+#metodo .lead{max-width:36rem;margin:0 auto 1.5rem;font-size:1.02rem}
+#metodo .metodo>div{padding:.75rem 1.25rem}
+#metodo .metodo .ico{width:2.8rem;height:2.8rem;margin:0 auto .6rem;box-shadow:.2rem .2rem 0 var(--ink)}
+#metodo .metodo .ico svg{width:20px;height:20px}
+#metodo .metodo h3{font-size:1.1rem;margin-bottom:.3rem}
+#metodo .metodo p{font-size:.92rem;line-height:1.5}
+@media (max-width:40rem){#metodo .metodo>div+div{border-left:0;border-top:1px dashed var(--line)}}
