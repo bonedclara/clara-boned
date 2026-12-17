@@ -569,3 +569,4 @@ footer .mapa a:hover{text-decoration:underline}
 .page-head a[href="#aprender"]::before{background:var(--granate)}
 .hero h1 .hl{white-space:nowrap;font-size:.86em}
 html[lang="en"] .hero h1 .hl{font-size:.62em}
+.hero h1 .nw{white-space:nowrap}
