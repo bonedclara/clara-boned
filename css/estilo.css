@@ -621,3 +621,4 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 #metodo .metodo h3{font-size:1.1rem;margin-bottom:.3rem}
 #metodo .metodo p{font-size:.92rem;line-height:1.5}
 @media (max-width:40rem){#metodo .metodo>div+div{border-left:0;border-top:1px dashed var(--line)}}
+.metodo-c .lead[data-i="i_en_p1"]{margin-bottom:0}
