@@ -29,7 +29,7 @@ btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 9 
 nt:"Online-only classes from 16 Dec to 9 Jan",
 nb:"From <strong>16 December to 9 January</strong> I will teach <strong>online only</strong>, via Google Meet. If you usually come to in-person classes, you can book your online class here.",
 ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",bg:"Message me on Instagram",bc:"Send me a message",
-h1:"Dynamic Spanish, tailored to you, with <span class=\"hl\">cultural immersion</span>.",
+h1:"Learn Spanish at your own pace, <span class=\"hl\">from the book to the street</span>.",
 hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind. I’m Clara, a passionate and <mark class=\"mk\">qualified</mark> Spanish teacher.",
 btn_priv:"Book your private class",b2:"Classes for companies",
 alt_retrato:"Clara Boned, Spanish teacher",alt_sobre:"Clara Boned smiling, wearing green glasses",alt_aula:"Clara Boned with a laptop in a training room",alt_clase:"Clara Boned with a laptop, preparing a class",
