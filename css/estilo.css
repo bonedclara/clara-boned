@@ -621,3 +621,36 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 #metodo .metodo h3{font-size:1.1rem;margin-bottom:.3rem}
 #metodo .metodo p{font-size:.92rem;line-height:1.5}
 @media (max-width:40rem){#metodo .metodo>div+div{border-left:0;border-top:1px dashed var(--line)}}
+.metodo-c .lead[data-i="i_en_p1"]{margin-bottom:0}
+.metodo-c .citas{max-width:50rem;margin-left:auto;margin-right:auto;gap:1.1rem 1rem}
+.metodo-c .citas .cita{padding:1.6rem 1.25rem 1.1rem}
+.metodo-c .citas .cita::before{font-size:2.6rem;left:1rem}
+.metodo-c .citas .cita blockquote{font-size:.9rem;line-height:1.5}
+.metodo-c .citas .cita:nth-child(2) blockquote{font-size:1.02rem}
+.metodo-c .citas .cita:nth-child(3) blockquote{font-size:.85rem}
+.metodo-c .citas .cita figcaption{font-size:.82rem}
+.ig-card.ig-video{position:relative;padding:0;background:#14213D}
+.ig-card.ig-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ig-reel-ico{position:absolute;top:.7rem;right:.7rem;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+
+/* Clases particulares: cabecera centrada con fotos */
+.page-head.cp-head{max-width:none;text-align:center;padding:2.5rem 0 3.5rem}
+.cp-head h1{max-width:46rem;margin:0 auto}
+.cp-head .lead{max-width:40rem;margin-left:auto;margin-right:auto}
+.cp-head .btns{justify-content:center}
+.cp-fotos{display:flex;justify-content:center;align-items:flex-end;gap:1.4rem;margin:3rem auto 0;max-width:52rem}
+.cp-f{position:relative;margin:0;flex:1;max-width:15rem;border-radius:1.4rem;overflow:hidden;box-shadow:0 .9rem 2rem rgba(20,33,61,.14)}
+.cp-f img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.cp-f.f1{transform:rotate(-4deg) translateY(1rem)}
+.cp-f.f2{max-width:18rem;flex:1.2;border:.4rem solid var(--sol)}
+.cp-f.f3{transform:rotate(4deg) translateY(1rem)}
+.cp-f figcaption{position:absolute;left:50%;bottom:.8rem;transform:translateX(-50%);white-space:nowrap;font:700 .85rem var(--fb);padding:.35rem .9rem;border-radius:999px;color:var(--on-color)}
+.cp-f.f1 figcaption{background:var(--rosa)}
+.cp-f.f2 figcaption{background:var(--sol)}
+.cp-f.f3 figcaption{background:#fff}
+@media (max-width:40rem){.page-head.cp-head{padding:1.2rem 0 2.5rem}.cp-fotos{gap:.6rem;margin-top:2rem}.cp-f{border-radius:1rem}.cp-f.f2{border-width:.25rem}.cp-f figcaption{font-size:.68rem;padding:.25rem .6rem;bottom:.5rem}}
+.clase-foto.retr::before{display:none}
+.clase-foto.retr .mask{border-radius:50% 50% 1.4rem 1.4rem/38% 38% 1.4rem 1.4rem;box-shadow:.6rem .6rem 0 var(--sol)}
+.clase-foto.retr .mask::before{display:none}
+.clase-foto.retr img{inset:0;left:0;bottom:auto;transform:none;width:100%;height:100%;object-fit:cover}
+footer .mapa .ig{margin-left:auto}
