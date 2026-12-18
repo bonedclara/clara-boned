@@ -637,8 +637,12 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 /* Clases particulares: cabecera centrada con fotos */
 .page-head.cp-head{max-width:none;text-align:center;padding:2.5rem 0 3.5rem}
 .cp-head h1{max-width:46rem;margin:0 auto}
-.cp-head h1 .nw{white-space:nowrap}
-@media (max-width:22.5rem){.page-head.cp-head h1{font-size:1.75rem}}
+.cp-head h1 .nw{white-space:nowrap;display:inline-block;margin-top:.2em}
+.page-head.cp-head h1{font-size:clamp(1.9rem,4.2vw,2.8rem)}
+.cp-head h1 .hl-sol,.cp-head h1 .hl-rosa{display:inline-block;padding:0 .3em .05em;border-radius:.35em;line-height:1.15;transform:rotate(-1.5deg)}
+.cp-head h1 .hl-sol{background:var(--sol)}
+.cp-head h1 .hl-rosa{background:var(--rosa);transform:rotate(1.5deg)}
+@media (max-width:40rem){.page-head.cp-head h1{font-size:1.75rem}}@media (max-width:22.5rem){.page-head.cp-head h1{font-size:1.5rem}}
 .cp-head .lead{max-width:40rem;margin-left:auto;margin-right:auto}
 .cp-head .btns{justify-content:center}
 .cp-fotos{display:flex;justify-content:center;align-items:flex-end;gap:1.4rem;margin:3rem auto 0;max-width:52rem}
