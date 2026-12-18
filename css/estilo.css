@@ -710,3 +710,9 @@ details.rec-cat .rec{background:var(--bg)}
 #guia .wrap{max-width:62rem}
 @media (max-width:40rem){details.rec-cat{padding:0 .9rem}details.rec-cat>summary h3{font-size:1.15rem}}
 #moverse .recs{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}
+/* Cultura: cabecera centrada y título más pequeño */
+.page-head.vc-head{text-align:center;max-width:none}
+.page-head.vc-head h1{font-size:clamp(1.9rem,4.2vw,2.8rem);max-width:40rem;margin-left:auto;margin-right:auto}
+.vc-head .lead{max-width:40rem;margin-left:auto;margin-right:auto}
+.vc-head .btns{justify-content:center}
+@media (max-width:40rem){.page-head.vc-head h1{font-size:1.65rem}}
