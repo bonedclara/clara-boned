@@ -660,3 +660,12 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .clase-foto.retr .mask::before{display:none}
 .clase-foto.retr img{inset:0;left:0;bottom:auto;transform:none;width:100%;height:100%;object-fit:contain;object-position:bottom}
 footer .mapa .ig{margin-left:auto}
+
+#metodo .metodo.dibujos{gap:1.5rem;max-width:62rem;margin:0 auto}
+#metodo .metodo.dibujos>div{border:0;border-radius:1.6rem;padding:1.4rem 1.4rem 1.6rem;box-shadow:.3rem .3rem 0 var(--ink);position:relative}
+#metodo .metodo.dibujos>div:nth-child(1){background:#DCE1FB;transform:rotate(-1.5deg)}
+#metodo .metodo.dibujos>div:nth-child(2){background:#FFF3BF;transform:rotate(1deg);margin-top:1rem}
+#metodo .metodo.dibujos>div:nth-child(3){background:#FCE2E6;transform:rotate(-1deg)}
+#metodo .metodo.dibujos .dib{display:block;width:100%;max-width:10rem;height:auto;margin:0 auto .8rem}
+#metodo .metodo.dibujos p{color:var(--on-color);opacity:.8}
+@media (max-width:48rem){#metodo .metodo.dibujos{gap:1.1rem;max-width:26rem}#metodo .metodo.dibujos>div:nth-child(2){margin-top:0}#metodo .metodo.dibujos>div+div{border-top:0}#metodo .metodo.dibujos .dib{max-width:8rem}}
