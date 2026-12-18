@@ -725,3 +725,8 @@ details.rec-cat .rec{background:var(--bg)}
 .md-res i{font-style:normal;transition:transform .18s ease}
 .md-link:hover .md-res i{transform:translateX(3px)}
 #modalidades{padding-top:2.5rem}
+/* Clases: 2 modalidades + nota de más personas */
+#modalidades .cols.color{grid-template-columns:repeat(2,minmax(0,1fr))}
+.md-nota{margin:1.1rem 0 1.8rem;padding:.8rem 1.1rem;border-left:4px solid var(--rosa);background:var(--t-rosa);border-radius:0 .8rem .8rem 0;font-size:.98rem;color:var(--ink)}
+.md-nota b{color:var(--granate)}
+@media (max-width:48rem){#modalidades .cols.color{grid-template-columns:1fr}}
