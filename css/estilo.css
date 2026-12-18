@@ -674,3 +674,4 @@ footer .mapa .ig{margin-left:auto}
 #metodo h2{font:700 clamp(2.6rem,5vw,3.4rem)/1 "Caveat",cursive;letter-spacing:.01em}
 #metodo .metodo p{text-wrap:balance;max-width:16rem;margin-left:auto;margin-right:auto}
 #metodo .lead{font-size:1.2rem;margin-bottom:.4rem}
+.cp-f .cp-link{display:block;color:inherit;text-decoration:none}.cp-f{transition:transform .2s ease}.cp-f:hover{transform:rotate(0) translateY(.4rem) scale(1.03)}
