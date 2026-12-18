@@ -744,3 +744,15 @@ nav .menu a.cta{background:transparent;color:var(--granate);font-weight:700;marg
 nav .menu a.cta:hover{background:var(--t-rosa);color:var(--granate)}
 nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)}
 @media (max-width:48rem){nav .menu a.cta{margin:0;text-align:inherit}}
+/* Clases: ejemplo de clase más compacto */
+#clase .dialogo{gap:.4rem}
+#clase .ctx{font-size:.9rem;line-height:1.5;margin-bottom:.3rem}
+#clase .turno{max-width:85%;padding:.5rem .9rem;font-size:.92rem;line-height:1.45;border-radius:1rem}
+#clase .turno small{display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;margin:0 .45rem 0 0;vertical-align:baseline}
+#clase .turno .av{width:20px;height:20px}
+#clase .explica{padding:1.2rem 1.3rem;align-self:start}
+#clase .explica h3{font-size:1.1rem;margin-bottom:.6rem}
+#clase .explica dt{margin-top:.6rem;font-size:.92rem}
+#clase .explica dd{font-size:.88rem;line-height:1.45}
+@media (max-width:48rem){#clase .turno{max-width:92%}}
+#clase .turno small{vertical-align:-.3em}
