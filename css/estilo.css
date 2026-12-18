@@ -789,3 +789,5 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 @media (max-width:48rem){.paq-head{flex-direction:column;align-items:flex-start;gap:0}.paq-globo{align-self:flex-end;max-width:14rem;width:auto;margin:-.5rem .3rem 2rem 0}}
 .md-nota.globo::before{display:none!important}
 .cols.color>.md-nota.globo{border-radius:.7rem}
+a.enlace-fino{color:inherit;text-decoration:underline;text-decoration-color:var(--sol);text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a.enlace-fino:hover{color:var(--sol)}
