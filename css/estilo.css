@@ -724,3 +724,4 @@ details.rec-cat .rec{background:var(--bg)}
 .md-res::after{content:"";position:absolute;inset:0;border-radius:1.25rem}
 .md-res i{font-style:normal;transition:transform .18s ease}
 .md-link:hover .md-res i{transform:translateX(3px)}
+#modalidades{padding-top:2.5rem}
