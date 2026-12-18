@@ -756,3 +756,4 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 #clase .explica dd{font-size:.88rem;line-height:1.45}
 @media (max-width:48rem){#clase .turno{max-width:92%}}
 #clase .turno small{vertical-align:-.3em}
+.clase-intro .lead[data-i="c_lead"]{margin-bottom:.8rem}
