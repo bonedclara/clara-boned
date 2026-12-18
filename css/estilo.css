@@ -798,3 +798,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){.puente{font-size:1.45rem}.puente .flechita{display:none}}
 @media (max-width:40rem){.insta .ig-post:has(.ig-video){order:-1}}
 @media (max-width:40rem){#enfoque .citas .cita:nth-child(n+3){display:none}}
+@media (max-width:40rem){.hero-r{display:grid;padding-bottom:1rem}.hero-r>*{grid-area:1/1}.hero-r .retrato{width:62%;justify-self:end;align-self:start;aspect-ratio:4/5;transform:rotate(2deg);box-shadow:.4rem .4rem 0 var(--sol)}.hero-r .palabra{position:relative;left:auto;bottom:auto;justify-self:start;align-self:end;width:58%;margin:2.5rem 0 0;transform:rotate(-2deg);padding:.8rem .9rem}.hero-r .palabra h2{font-size:1.35rem}.hero-r .palabra p,.hero-r .palabra em{font-size:.82rem}}
+@media (max-width:40rem){.hero-r .palabra{width:52%;padding:.65rem .75rem;margin-top:3.5rem}.hero-r .palabra small{font-size:.62rem}.hero-r .palabra h2{font-size:1.1rem;margin:.1rem 0 .3rem}.hero-r .palabra p,.hero-r .palabra em{font-size:.72rem;line-height:1.35;margin:0 0 .4rem}.hero-r .palabra .btn{font-size:.72rem;padding:.4rem .75rem}}
