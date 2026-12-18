@@ -779,3 +779,5 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 @media (max-width:48rem){#formacion .cols.tint.six{grid-template-columns:1fr}}
 #por-que .cols.tint{grid-row:1/span 2}#por-que .wrap>h2{align-self:end}#por-que .wrap>.lead{align-self:start}#por-que .wrap{row-gap:0}@media (max-width:48rem){#por-que .cols.tint{grid-row:auto}#por-que .wrap{row-gap:1.2rem}}
 .tag-fundae{display:inline-block;margin-top:.55rem;padding:.25rem .7rem;border-radius:999px;background:var(--sol);color:var(--on-color);font:700 .8rem var(--fb);letter-spacing:.02em}
+.emp-hero{padding-bottom:2.5rem}.emp-hero .btns{margin-bottom:0}@media (max-width:48rem){.emp-hero{padding-bottom:2rem}}
+.emp-hero .emp{margin-bottom:0}
