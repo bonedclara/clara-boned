@@ -673,3 +673,5 @@ footer .mapa .ig{margin-left:auto}
 #metodo h2{margin-bottom:.15rem}#metodo .lead{margin-top:0}
 #metodo h2{font:700 clamp(2.6rem,5vw,3.4rem)/1 "Caveat",cursive;letter-spacing:.01em}
 #metodo .metodo p{text-wrap:balance;max-width:16rem;margin-left:auto;margin-right:auto}
+@media (min-width:48.01rem){#metodo .metodo.dibujos{align-items:start}#metodo .metodo.dibujos>div:nth-child(1){margin-top:0;transform:rotate(-2deg)}#metodo .metodo.dibujos>div:nth-child(2){margin-top:3.5rem;transform:rotate(1.5deg)}#metodo .metodo.dibujos>div:nth-child(3){margin-top:1.2rem;transform:rotate(-1deg)}}
+@media (max-width:48rem){#metodo .metodo.dibujos>div:nth-child(1){margin-right:3rem;transform:rotate(-2deg)}#metodo .metodo.dibujos>div:nth-child(2){margin-left:3rem;transform:rotate(1.5deg)}#metodo .metodo.dibujos>div:nth-child(3){margin-right:2rem;transform:rotate(-1deg)}}
