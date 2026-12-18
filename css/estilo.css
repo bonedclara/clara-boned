@@ -678,3 +678,11 @@ footer .mapa .ig{margin-left:auto}
 .page-head.rc-head{text-align:center;max-width:none}.page-head.rc-head h1{font-size:clamp(1.9rem,4.2vw,2.8rem);max-width:40rem;margin-left:auto;margin-right:auto}.rc-head .lead{max-width:40rem;margin-left:auto;margin-right:auto}.rc-head .indice{justify-content:center}
 @media (max-width:40rem){.page-head.rc-head h1{font-size:1.65rem}}
 .rc-head h1{margin-bottom:1.5rem}
+#recomendado{padding-top:2rem;padding-bottom:2rem}
+#recomendado .destacado{max-width:46rem;margin:0 auto;background:#E3EDE6;color:var(--ink);box-shadow:none;padding:1.1rem 1.4rem;gap:1rem;border-radius:1.1rem;align-items:start}
+#recomendado .destacado .num{font-size:.68rem;padding:.2rem .6rem}
+#recomendado .destacado h3{font-size:1.15rem;color:var(--ink);margin-bottom:.25rem}
+#recomendado .destacado p{color:var(--muted);font-size:.9rem;margin-bottom:.6rem}
+#recomendado .destacado .btn{font-size:.88rem;padding:.5rem 1rem;background:transparent;color:var(--verde);box-shadow:inset 0 0 0 1.5px var(--verde)}
+#recomendado .destacado .btn:hover{background:var(--verde);color:#fff}
+@media (max-width:48rem){#recomendado .destacado{padding:1rem 1.1rem;gap:.5rem}}
