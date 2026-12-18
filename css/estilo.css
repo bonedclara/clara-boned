@@ -796,3 +796,4 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 .puente{display:flex;justify-content:center;align-items:flex-end;gap:.6rem;margin:0 0 1.2rem;font:italic 1.9rem/1.1 'Instrument Serif',serif;color:var(--granate);text-align:center}
 .puente .flechita{flex:none}
 @media (max-width:40rem){.puente{font-size:1.45rem}.puente .flechita{display:none}}
+@media (max-width:40rem){.insta .ig-post:has(.ig-video){order:-1}}
