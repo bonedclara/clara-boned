@@ -229,3 +229,7 @@ document.getElementById("notice-go").addEventListener("click",close);
 n.addEventListener("click",function(e){if(e.target===n)close()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!n.hidden)close()});
 })();
+/* Recursos: abrir la pestaña al llegar por enlace (#tramites, etc.) */
+(function(){function abre(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS"){d.open=true;}}
+window.addEventListener("hashchange",abre);abre();
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true;});});})();
