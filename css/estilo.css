@@ -615,7 +615,7 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 #metodo .wrap{text-align:center}
 #metodo h2{font-size:clamp(1.6rem,3vw,2.1rem)}
 #metodo h2::after{margin-left:auto;margin-right:auto}
-#metodo .lead{max-width:36rem;margin:0 auto 1.5rem;font-size:1.02rem}
+#metodo .lead{max-width:46rem;margin:0 auto 1.5rem;font-size:1.02rem}
 #metodo .metodo>div{padding:.75rem 1.25rem}
 #metodo .metodo .ico{width:2.8rem;height:2.8rem;margin:0 auto .6rem;box-shadow:.2rem .2rem 0 var(--ink)}
 #metodo .metodo .ico svg{width:20px;height:20px}
