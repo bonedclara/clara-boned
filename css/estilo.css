@@ -645,11 +645,11 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .cp-f{position:relative;margin:0;flex:1;max-width:15rem;border-radius:1.4rem;overflow:hidden;box-shadow:0 .9rem 2rem rgba(20,33,61,.14)}
 .cp-f img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .cp-f.f1{transform:rotate(-4deg) translateY(1rem)}
-.cp-f.f2{max-width:18rem;flex:1.2;border:.4rem solid var(--sol)}
+.cp-f.f2{transform:rotate(4deg) translateY(1rem)}
 .cp-f figcaption{position:absolute;left:50%;bottom:.8rem;transform:translateX(-50%);white-space:nowrap;font:700 .85rem var(--fb);padding:.35rem .9rem;border-radius:999px;color:var(--on-color)}
 .cp-f.f1 figcaption{background:var(--rosa)}
 .cp-f.f2 figcaption{background:var(--sol)}
-@media (max-width:40rem){.page-head.cp-head{padding:1.2rem 0 2.5rem}.cp-fotos{gap:.6rem;margin-top:2rem}.cp-f{border-radius:1rem}.cp-f.f2{border-width:.25rem}.cp-f figcaption{font-size:.68rem;padding:.25rem .6rem;bottom:.5rem}}
+@media (max-width:40rem){.page-head.cp-head{padding:1.2rem 0 2.5rem}.cp-fotos{gap:.6rem;margin-top:2rem}.cp-f{border-radius:1rem}.cp-f figcaption{font-size:.68rem;padding:.25rem .6rem;bottom:.5rem}}
 .clase-foto.retr::before{display:none}
 .clase-foto.retr .mask{border-radius:0;box-shadow:none;overflow:visible}
 .clase-foto.retr .mask::before{display:none}
