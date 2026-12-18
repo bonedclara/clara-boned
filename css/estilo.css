@@ -787,3 +787,5 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 .paq-globo{flex:none;width:12.5rem;margin:0 .6rem 1.5rem 0;padding:.9rem 1rem;background:var(--t-rosa);color:var(--on-color);border-radius:.7rem;text-align:center;font-size:.86rem;line-height:1.4;transform:rotate(2deg);box-shadow:.2rem .2rem 0 var(--rosa)}
 .paq-globo b{display:block;font:700 1rem var(--fd);color:var(--granate);margin-bottom:.35rem}
 @media (max-width:48rem){.paq-head{flex-direction:column;align-items:flex-start;gap:0}.paq-globo{align-self:flex-end;max-width:14rem;width:auto;margin:-.5rem .3rem 2rem 0}}
+.md-nota.globo::before{display:none!important}
+.cols.color>.md-nota.globo{border-radius:.7rem}
