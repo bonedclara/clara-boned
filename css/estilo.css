@@ -709,3 +709,4 @@ details.rec-cat[open]{box-shadow:.3rem .3rem 0 var(--c);padding-bottom:1.3rem}
 details.rec-cat .rec{background:var(--bg)}
 #guia .wrap{max-width:62rem}
 @media (max-width:40rem){details.rec-cat{padding:0 .9rem}details.rec-cat>summary h3{font-size:1.15rem}}
+#moverse .recs{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}
