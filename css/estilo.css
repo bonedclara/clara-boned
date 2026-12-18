@@ -669,4 +669,4 @@ footer .mapa .ig{margin-left:auto}
 #metodo .metodo.dibujos>div:nth-child(2) h3{color:var(--verde)}
 #metodo .metodo.dibujos>div:nth-child(3) h3{color:var(--granate)}
 @media (max-width:48rem){#metodo .metodo.dibujos{gap:1.6rem;max-width:26rem}#metodo .metodo.dibujos>div+div{border-top:0}#metodo .metodo.dibujos .dib{max-width:8rem}}
-.clase-foto.retr{aspect-ratio:715/1004;max-width:17rem;justify-self:start}@media (max-width:48rem){.clase-foto.retr{max-width:20rem;justify-self:center}}
+.clase-foto.retr{aspect-ratio:715/1004;max-width:17rem;justify-self:start;margin-left:1.75rem}@media (max-width:48rem){.clase-foto.retr{max-width:20rem;justify-self:center;margin-left:0}}
