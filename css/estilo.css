@@ -791,3 +791,4 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 .cols.color>.md-nota.globo{border-radius:.7rem}
 a.enlace-fino{color:inherit;text-decoration:underline;text-decoration-color:var(--sol);text-decoration-thickness:1.5px;text-underline-offset:.22em}
 a.enlace-fino:hover{color:var(--sol)}
+a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color:var(--granate)}
