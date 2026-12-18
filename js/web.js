@@ -45,7 +45,7 @@ s_p3:"My classes stand out because they are <mark class=\"mk\">very dynamic</mar
 s_p4:"I understand English, so if you get stuck I can help with a word or a quick explanation. But <mark class=\"mk\">we’ll speak Spanish as much of the time as possible</mark>: it’s the best way to learn.",
 c_len:"If you need support, I speak English, but in class we speak Spanish as much as possible.",
 s_b1:"See what a class is like ↓",s_b2:"What my students say",
-m_h:"My method",m_lead:"My own method,<br>designed so that learning Spanish is <mark class=\"mk\">useful from the very first class</mark>.",
+m_h:"My method",m_lead:"My own method,<br>designed so that learning Spanish is <mark class=\"mk\">useful from the very first class</mark>.",cp_mh:"My own method,",cp_ml:"designed so that learning Spanish<br>is <mark class=\"mk\">useful from the very first class</mark>.",
 m1h:"Dynamic",m1p:"Active classes where you speak, take part and practise, instead of just listening to explanations.",
 m2h:"Tailored to you",m2p:"Every student has different goals and needs, and the content of the classes adapts to them.",
 m3h:"With cultural immersion",m3p:"Learning is always tied to culture: a language is understood better when it is lived.",
