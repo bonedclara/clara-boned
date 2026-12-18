@@ -738,3 +738,4 @@ details.rec-cat .rec{background:var(--bg)}
 .md-nota.globo b{font-size:1.2rem;margin-bottom:.4rem}
 @media (max-width:48rem){#modalidades .cols.color{grid-template-columns:1fr}.cols.color>.md-nota.globo{max-width:18rem}.md-nota.globo::before{border-right-color:transparent;border-bottom-color:var(--t-rosa)}}
 .cols.color>.md-nota.globo{box-shadow:.25rem .25rem 0 var(--rosa)}
+.page-head.cp-head .lead{max-width:52rem;margin-left:auto;margin-right:auto}
