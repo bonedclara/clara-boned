@@ -732,3 +732,9 @@ details.rec-cat .rec{background:var(--bg)}
 .md-nota.globo::before{content:"";position:absolute;left:-.85rem;top:50%;margin-top:-.6rem;border:.6rem solid transparent;border-right:.95rem solid var(--rosa);border-left:0}
 .md-nota.globo b{display:block;font:700 1.05rem var(--fd);color:var(--granate);margin-bottom:.25rem}
 @media (max-width:48rem){#modalidades .cols.color{grid-template-columns:1fr}.cols.color>.md-nota.globo{justify-self:end;max-width:16rem;margin:.6rem .3rem 0 0}.md-nota.globo::before{left:auto;right:2rem;top:-.85rem;margin:0;border:.6rem solid transparent;border-bottom:.95rem solid var(--rosa);border-top:0}}
+#modalidades .cols.color{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 14.5rem}
+.cols.color>.md-nota.globo{background:var(--t-rosa);font-size:1rem;padding:1.4rem 1.4rem;text-align:center}
+.md-nota.globo::before{border-right-color:var(--t-rosa)}
+.md-nota.globo b{font-size:1.2rem;margin-bottom:.4rem}
+@media (max-width:48rem){#modalidades .cols.color{grid-template-columns:1fr}.cols.color>.md-nota.globo{max-width:18rem}.md-nota.globo::before{border-right-color:transparent;border-bottom-color:var(--t-rosa)}}
+.cols.color>.md-nota.globo{box-shadow:.25rem .25rem 0 var(--rosa)}
