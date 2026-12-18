@@ -664,9 +664,9 @@ footer .mapa .ig{margin-left:auto}
 #metodo .metodo.dibujos{gap:1.5rem;max-width:62rem;margin:0 auto}
 #metodo .metodo.dibujos>div{border:0;padding:.5rem 1rem}
 #metodo .metodo.dibujos .dib{display:block;width:100%;max-width:10rem;height:auto;margin:0 auto .8rem}
-#metodo .metodo.dibujos h3{font-size:1.35rem}
-#metodo .metodo.dibujos>div:nth-child(1) h3{color:var(--azul)}
-#metodo .metodo.dibujos>div:nth-child(2) h3{color:var(--verde)}
-#metodo .metodo.dibujos>div:nth-child(3) h3{color:var(--granate)}
+#metodo .metodo.dibujos h3{font:700 2.1rem/1.05 "Caveat",cursive;letter-spacing:.01em}
+#metodo .metodo.dibujos>div:nth-child(1) h3{color:var(--azul);transform:rotate(-2deg)}
+#metodo .metodo.dibujos>div:nth-child(2) h3{color:var(--sol);text-shadow:1px 1px 0 var(--ink),-.5px -.5px 0 var(--ink),.5px -.5px 0 var(--ink),-.5px .5px 0 var(--ink);transform:rotate(1.5deg)}
+#metodo .metodo.dibujos>div:nth-child(3) h3{color:var(--rojo);transform:rotate(-1.5deg)}
 @media (max-width:48rem){#metodo .metodo.dibujos{gap:1.6rem;max-width:26rem}#metodo .metodo.dibujos>div+div{border-top:0}#metodo .metodo.dibujos .dib{max-width:8rem}}
 .clase-foto.retr{aspect-ratio:715/1004;max-width:17rem;justify-self:start;margin-left:1.75rem}@media (max-width:48rem){.clase-foto.retr{max-width:20rem;justify-self:center;margin-left:0}}
