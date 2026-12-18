@@ -739,3 +739,8 @@ details.rec-cat .rec{background:var(--bg)}
 @media (max-width:48rem){#modalidades .cols.color{grid-template-columns:1fr}.cols.color>.md-nota.globo{max-width:18rem}.md-nota.globo::before{border-right-color:transparent;border-bottom-color:var(--t-rosa)}}
 .cols.color>.md-nota.globo{box-shadow:.25rem .25rem 0 var(--rosa)}
 .page-head.cp-head .lead{max-width:52rem;margin-left:auto;margin-right:auto}
+/* Menú: «Contacto» solo en letra granate, sin fondo */
+nav .menu a.cta{background:transparent;color:var(--granate);font-weight:700;margin-left:0}
+nav .menu a.cta:hover{background:var(--t-rosa);color:var(--granate)}
+nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)}
+@media (max-width:48rem){nav .menu a.cta{margin:0;text-align:inherit}}
