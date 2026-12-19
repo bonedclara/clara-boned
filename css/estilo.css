@@ -897,5 +897,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 /* Empresas #quien: foto redonda junto al título */
 .quien-cab{display:flex;align-items:center;gap:1.4rem;margin-bottom:1.2rem}
 .quien-cab h2{margin:0}
-.quien-foto{flex:none;width:8.5rem;height:8.5rem;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--t-rosa);box-shadow:.3rem .3rem 0 var(--sol)}
+.quien-foto{flex:none;width:8.5rem;height:8.5rem;border-radius:50%;object-fit:cover;object-position:50% 0;padding:.8rem .2rem 0;box-sizing:border-box;background:var(--t-rosa);box-shadow:.3rem .3rem 0 var(--sol)}
 @media (max-width:40rem){.quien-cab{gap:1rem}.quien-foto{width:6rem;height:6rem}}
