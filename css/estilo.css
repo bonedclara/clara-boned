@@ -818,3 +818,6 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 }
 /* Clases: cajita «¿Con más personas?» más pequeña en móvil */
 @media (max-width:40rem){.cols.color>.md-nota.globo{max-width:13rem;padding:.8rem .9rem;font-size:.85rem;line-height:1.35}.md-nota.globo b{font-size:1rem;margin-bottom:.2rem}}
+/* Clases: «Mi método propio» en horizontal (3 columnas) también en móvil */
+@media (max-width:48rem){#metodo .metodo.dibujos{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;max-width:none}#metodo .metodo.dibujos>div{padding:.25rem 0}#metodo .metodo.dibujos .dib{max-width:6rem;margin-bottom:.4rem}#metodo .metodo.dibujos h3{font-size:1.45rem}#metodo .metodo.dibujos p{font-size:.78rem;line-height:1.35}}
+@media (max-width:22.5rem){#metodo .metodo.dibujos h3{font-size:1.25rem}#metodo .metodo.dibujos p{font-size:.72rem}}
