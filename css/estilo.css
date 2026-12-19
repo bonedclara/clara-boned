@@ -823,3 +823,14 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:22.5rem){#metodo .metodo.dibujos h3{font-size:1.25rem}#metodo .metodo.dibujos p{font-size:.72rem}}
 /* Clases: en móvil, foto pequeña a la derecha del título «Así es una clase con Clara» */
 @media (max-width:48rem){.clase-intro{grid-template-columns:1fr auto;column-gap:1rem;row-gap:0;align-items:end}.clase-intro>div{display:contents}.clase-intro h2{grid-column:1;grid-row:1;align-self:center;margin-bottom:0}.clase-intro .clase-foto.retr{grid-column:2;grid-row:1;width:9.5rem;max-width:9.5rem;justify-self:end}.clase-intro .lead{grid-column:1/-1;margin-top:1rem}.clase-intro .lead+.lead{margin-top:0}}
+/* Clases: nota «escrita a mano» con flechita encima del ejemplo de clase */
+#clase .nota-mano{display:flex;width:fit-content;padding-top:.4rem;align-items:flex-end;gap:.3rem;margin:2.2rem 0 .6rem;font:700 1.45rem/1.1 "Caveat",cursive;color:var(--granate);transform:rotate(-1.5deg);transform-origin:left}
+#clase .nota-mano svg{flex:none;margin-bottom:-.6rem}
+@media (max-width:40rem){#clase .nota-mano{font-size:1.3rem}}
+/* Clases: los 3 puntos del método como pasos conectados al ejemplo */
+#clase .cols.m-pasos{position:relative;counter-reset:p}
+#clase .cols.m-pasos::before{content:"";position:absolute;left:calc(2.1rem - 1px);top:1rem;bottom:1rem;border-left:2.5px dashed var(--granate);opacity:.55}
+@media (min-width:48.01rem){#clase .cols.m-pasos::before{left:1rem;right:1rem;top:2.6rem;bottom:auto;border-left:0;border-top:2.5px dashed var(--granate)}}
+#clase .cols.m-pasos>div{position:relative}
+#clase .cols.m-pasos .paso{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--granate);color:#fff;font:700 1rem var(--fd);margin-bottom:.6rem}
+@media (max-width:48rem){#clase .cols.m-pasos{gap:1.3rem}}
