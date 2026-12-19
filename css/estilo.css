@@ -834,3 +834,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 #clase .cols.m-pasos>div{position:relative}
 #clase .cols.m-pasos .paso{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--granate);color:#fff;font:700 1rem var(--fd);margin-bottom:.6rem}
 @media (max-width:48rem){#clase .cols.m-pasos{gap:1.3rem}}
+/* Clases (móvil): número al lado del título en la misma línea */
+@media (max-width:48rem){#clase .cols.m-pasos>div{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;align-items:center}#clase .cols.m-pasos .paso{width:1.7rem;height:1.7rem;font-size:.9rem;margin:0}#clase .cols.m-pasos h3{margin:0}#clase .cols.m-pasos p{grid-column:1/-1;margin-top:.35rem}#clase .cols.m-pasos::before{left:calc(1.95rem - 1px)}}
