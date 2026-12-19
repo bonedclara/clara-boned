@@ -235,3 +235,8 @@ window.addEventListener("hashchange",abre);abre();
 document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true;});});})();
 /* Portada: abrir/cerrar tarjetas de servicios en móvil */
 document.querySelectorAll(".serv-cab").forEach(function(c){c.addEventListener("click",function(){var s=c.parentNode,b=c.querySelector(".serv-tog"),a=s.classList.toggle("abierta");if(b)b.setAttribute("aria-expanded",a?"true":"false");});});
+/* Animaciones al hacer scroll: algunos apartados aparecen con movimiento */
+(function(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var grupos=[[".servicios .serv",""],[".metodo-c .citas .cita","pop"],["#modalidades .md-link",""],["#modalidades .md-nota","pop"],["#modalidades .fuera",""],["#clase .dialogo .turno.clara","izq"],["#clase .dialogo .turno.alumno","der"],["#clase .explica",""],["#clase .m-pasos>div",""],["#clase .op-dest","pop"],["#por-que .cols>div",""],["#paquetes .paq-w",""]];
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visto");io.unobserve(e.target);}});},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+grupos.forEach(function(g){document.querySelectorAll(g[0]).forEach(function(el,i){if(el.getBoundingClientRect().top<innerHeight*.85)return;el.classList.add("anim");if(g[1])el.classList.add(g[1]);el.style.setProperty("--d",(Math.min(i,4)*.12)+"s");io.observe(el);});});})();
