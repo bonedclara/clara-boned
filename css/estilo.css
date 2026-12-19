@@ -816,3 +816,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 .serv-cuerpo{display:none}
 .serv.abierta .serv-cuerpo{display:flex;flex-direction:column;gap:.9rem;padding-top:1rem}
 }
+/* Clases: cajita «¿Con más personas?» más pequeña en móvil */
+@media (max-width:40rem){.cols.color>.md-nota.globo{max-width:13rem;padding:.8rem .9rem;font-size:.85rem;line-height:1.35}.md-nota.globo b{font-size:1rem;margin-bottom:.2rem}}
