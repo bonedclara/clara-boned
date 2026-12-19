@@ -847,3 +847,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){.page-head.cp-head{padding-bottom:1.5rem}#modalidades{padding-top:1rem}}
 /* Clases (móvil): «Así es una clase» más arriba, foto montada sobre la caja verde de arriba */
 @media (max-width:40rem){#modalidades{padding-bottom:1.5rem}#clase{padding-top:1.5rem}#clase .clase-intro .clase-foto.retr{position:relative;z-index:2;margin-top:-4.5rem}}
+/* Clases (móvil): opinión de Mihwa más pequeña */
+@media (max-width:40rem){#clase .op-dest{margin-top:2.2rem;padding:1.5rem 1.1rem 1.1rem;gap:.6rem;border-radius:1.1rem}#clase .op-dest::before{width:2.4rem;height:2.4rem;top:-1.2rem;font-size:2rem;line-height:2.7rem}#clase .op-dest .nota{font-size:.8rem}#clase .op-dest blockquote{font-size:.98rem;line-height:1.4}#clase .op-dest figcaption{font-size:.88rem}#clase .op-dest .btn{padding:.55rem 1.1rem;font-size:.88rem}}
