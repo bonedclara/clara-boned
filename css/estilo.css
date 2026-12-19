@@ -855,7 +855,7 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 .anim.izq{translate:-2rem 0}.anim.der{translate:2rem 0}.anim.pop{translate:0 0;scale:.85}
 .anim.visto{opacity:1;translate:0 0;scale:1}
 /* Clases: fotos en las tarjetas Presencial / Online (estilo postal) */
-#modalidades .md-foto{display:block;width:100%;height:15rem;min-height:0;flex:none;object-fit:cover;object-position:center 8%;border-radius:.9rem;margin-bottom:1rem;background:rgba(255,255,255,.15)}
+#modalidades .md-foto{display:block;width:100%;height:15rem;min-height:0;flex:none;object-fit:cover;object-position:center 40%;border-radius:.9rem;margin-bottom:1rem;background:rgba(255,255,255,.15)}
 #modalidades .md-link:nth-child(2) .md-foto{object-position:center 38%}
 @media (max-width:40rem){#modalidades .md-foto{height:13rem;margin-bottom:.8rem}}
 /* Clases (ordenador): tarjetas a todo el ancho y pegatina «¿Con más personas?» arriba, montada sobre la esquina */
