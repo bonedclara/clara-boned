@@ -888,5 +888,8 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){#como-trabajamos .pasos-n{gap:.6rem}#como-trabajamos .pasos-n li{padding:.9rem 1rem}#como-trabajamos .pasos-n li::before{width:1.9rem;height:1.9rem;font-size:.95rem}#como-trabajamos .pasos-n b{font-size:1.05rem}#como-trabajamos .pasos-n li{row-gap:.15rem;align-items:start}#como-trabajamos .pasos-n li::before{grid-row:1 / span 2}#como-trabajamos .pasos-n b{margin-top:.3rem}#como-trabajamos .pasos-n span{grid-column:2}#como-trabajamos .pasos-n span{font-size:.92rem}}
 /* Empresas: menos espacio entre Programas y «Cómo trabajo» */
 #paquetes{padding-bottom:2.25rem}#paquetes .paq-inc{margin-bottom:0}
-#como-trabajamos{padding-top:3rem}
-@media (max-width:40rem){#paquetes{padding-bottom:1.5rem}#como-trabajamos{padding-top:1.75rem}}
+#formacion{padding-top:3rem}
+@media (max-width:40rem){#paquetes{padding-bottom:1.5rem}#formacion{padding-top:1.75rem}}
+
+/* Empresas: FUNDAE en una línea bajo los precios */
+#paquetes .paq-inc{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}#paquetes .paq-inc .tag-fundae{margin:0}
