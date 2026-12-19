@@ -52,7 +52,7 @@ m3h:"With cultural immersion",m3p:"A language makes more sense when you live it.
 c_h:"What a class with Clara is like",
 c_lead:"I prepare every class with you in mind. I design a real context so that the grammar explanation comes up naturally, <mark class=\"mk\">instead of basing the class on theory</mark>.",
 aria_dlg:"Example dialogue",
-c_nota:"That’s my method: I start from something real",c_ctx:"Valencia, early November. Clara already knows her student and has planned the class to practise “ya”, “todavía no” and “ya no”. To do it, she starts from something real that you can see on the street.",
+c_nota:"This is what my method is about",c_ctx:"Valencia, early November. Clara already knows her student and has planned the class to practise “ya”, “todavía no” and “ya no”. To do it, she starts from something real that you can see on the street.",
 est:"Student",
 c_exh:"What Clara explains",
 c_ya:"The action has already happened, sometimes earlier than expected. “Ya están puestas las luces.” (The lights are already up.)",
