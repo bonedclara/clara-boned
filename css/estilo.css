@@ -843,3 +843,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 #clase .cols.m-pasos h3{color:var(--granate)}
 /* Clases (móvil): «¿Con más personas?» arriba, como pegatina sobre la esquina de la primera tarjeta */
 @media (max-width:40rem){#modalidades .cols.color>.md-nota.globo{order:-1;position:relative;z-index:1;justify-self:end;max-width:12.5rem;margin:0 .2rem -2.6rem 0;padding:.6rem .75rem;font-size:.78rem;line-height:1.3}#modalidades .md-nota.globo b{font-size:.92rem;margin-bottom:.1rem}#modalidades .cols.color>.md-link:first-of-type{padding-top:2.9rem}}
+/* Clases (móvil): subir la pegatina y las tarjetas de modalidades */
+@media (max-width:40rem){.page-head.cp-head{padding-bottom:1.5rem}#modalidades{padding-top:1rem}}
