@@ -821,3 +821,5 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 /* Clases: «Mi método propio» en horizontal (3 columnas) también en móvil */
 @media (max-width:48rem){#metodo .metodo.dibujos{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;max-width:none}#metodo .metodo.dibujos>div{padding:.25rem 0}#metodo .metodo.dibujos .dib{max-width:6rem;margin-bottom:.4rem}#metodo .metodo.dibujos h3{font-size:1.45rem}#metodo .metodo.dibujos p{font-size:.78rem;line-height:1.35}}
 @media (max-width:22.5rem){#metodo .metodo.dibujos h3{font-size:1.25rem}#metodo .metodo.dibujos p{font-size:.72rem}}
+/* Clases: en móvil, foto pequeña a la derecha del título «Así es una clase con Clara» */
+@media (max-width:48rem){.clase-intro{grid-template-columns:1fr auto;column-gap:1rem;row-gap:0;align-items:end}.clase-intro>div{display:contents}.clase-intro h2{grid-column:1;grid-row:1;align-self:center;margin-bottom:0}.clase-intro .clase-foto.retr{grid-column:2;grid-row:1;width:9.5rem;max-width:9.5rem;justify-self:end}.clase-intro .lead{grid-column:1/-1;margin-top:1rem}.clase-intro .lead+.lead{margin-top:0}}
