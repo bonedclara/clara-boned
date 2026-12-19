@@ -827,3 +827,11 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 #clase .nota-mano{display:flex;width:fit-content;padding-top:.4rem;align-items:flex-end;gap:.3rem;margin:2.2rem 0 .6rem;font:700 1.45rem/1.1 "Caveat",cursive;color:var(--granate);transform:rotate(-1.5deg);transform-origin:left}
 #clase .nota-mano svg{flex:none;margin-bottom:-.6rem}
 @media (max-width:40rem){#clase .nota-mano{font-size:1.3rem}}
+/* Clases: los 3 puntos del método como pasos conectados al ejemplo */
+#clase .cols.m-pasos{position:relative;counter-reset:p}
+#clase .cols.m-pasos::before{content:"";position:absolute;left:calc(2.1rem - 1px);top:1rem;bottom:1rem;border-left:2.5px dashed var(--granate);opacity:.55}
+@media (min-width:48.01rem){#clase .cols.m-pasos::before{left:1rem;right:1rem;top:2.6rem;bottom:auto;border-left:0;border-top:2.5px dashed var(--granate)}}
+#clase .cols.m-pasos>div{position:relative}
+#clase .cols.m-pasos .paso{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--granate);color:#fff;font:700 1rem var(--fd);margin-bottom:.6rem}
+#clase .cols.m-pasos .en-ej{margin-top:.6rem;font:700 1.15rem/1.15 "Caveat",cursive;color:var(--granate)}
+@media (max-width:48rem){#clase .cols.m-pasos{gap:1.3rem}}
