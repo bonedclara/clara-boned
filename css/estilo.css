@@ -901,3 +901,20 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){.quien-cab{gap:1rem}.quien-foto{width:6rem;height:6rem}}
 /* Empresas #quien móvil: opinión más cerca del botón */
 @media (max-width:40rem){#quien .dos{gap:.6rem}#quien .quien-btn{margin:1rem 0 0}#quien .op-peq{margin-top:1.4rem}}
+
+/* Clases: Presencial/Online como polaroids (dic 2026) */
+#modalidades{padding-top:3rem}
+#modalidades .pol-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:46rem;margin:0 auto}
+#modalidades .pol{display:block;background:#fff;padding:.9rem .9rem 0;box-shadow:0 .6rem 1.6rem rgba(20,36,27,.18);text-decoration:none;transition:transform .2s ease;margin-bottom:1.8rem}
+#modalidades .p1{transform:rotate(-3deg)}#modalidades .p2{transform:rotate(2.5deg)}
+#modalidades .pol:hover{transform:rotate(0) translateY(-4px)}
+#modalidades .pol img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 30%}
+#modalidades .p2 img{object-position:center 15%}
+#modalidades .pol .pie{display:block;text-align:center;font:700 2.2rem/1 "Caveat",cursive;padding:.7rem 0 1rem}
+#modalidades .p1 .pie{color:var(--azul)}#modalidades .p2 .pie{color:var(--granate)}
+#modalidades .pol-item>p{margin:0 0 .6rem;color:var(--muted)}
+#modalidades .pol-res{font-weight:700;color:var(--granate);text-decoration:none;border-bottom:2px solid var(--sol)}
+#modalidades .pol-res i{font-style:normal}
+#modalidades .pol-nota{max-width:30rem;margin:2.2rem auto 0;text-align:center;font-size:.95rem;color:var(--muted)}
+#modalidades .pol-nota b{font:700 1.5rem "Caveat",cursive;color:var(--granate);margin-right:.3rem}
+@media (max-width:40rem){#modalidades{padding-top:1.8rem}#modalidades .pol-grid{gap:1.2rem}#modalidades .pol{padding:.5rem .5rem 0;margin-bottom:1.2rem}#modalidades .pol .pie{font-size:1.5rem;padding:.4rem 0 .6rem}#modalidades .pol-item>p{font-size:.82rem;line-height:1.4}#modalidades .pol-res{font-size:.85rem}#modalidades .pol-nota{font-size:.85rem;margin-top:1.6rem}}
