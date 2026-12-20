@@ -922,3 +922,4 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){.cp-head .btns{flex-wrap:nowrap;gap:.5rem}.cp-head .btns .btn{flex:1 1 0;min-width:0;padding:.7rem .6rem;font-size:.86rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal}}
 @media (max-width:40rem){#modalidades{padding-top:1.1rem}}
 @media (min-width:64rem){#modalidades .pol-grid{max-width:64rem;gap:3rem}#modalidades .pol-item{display:grid;grid-template-columns:15rem 1fr;column-gap:1.6rem;align-items:center}#modalidades .pol{grid-row:1/3;margin:0}#modalidades .pol-item>p{align-self:end;margin:0 0 .7rem;font-size:.95rem}#modalidades .pol-res{align-self:start;justify-self:start}#modalidades .pol .pie{font-size:1.7rem}}
+@media (min-width:40.01rem){#modalidades{padding-bottom:1.5rem}#clase{padding-top:1.5rem}#clase .clase-intro{align-items:start}#clase .clase-intro>div:first-child{padding-top:2rem}}
