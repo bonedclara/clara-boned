@@ -977,3 +977,8 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .rec-cat:not(#aprender) .rec a.ir.vm{--u:#C9A100}
 #moverse.rec-cat:not(#aprender) .rec a.ir{--u:#C9A100}
 #vida.rec-cat:not(#aprender) .rec a.ir{--u:#E0788A}
+/* Recursos: cuadro de colaboraciones en verde (cla eligió opción B) */
+.colabora{background:var(--verde);border:0;box-shadow:none;color:#fff}
+.colabora::after{background:var(--sol);opacity:1;width:5rem;height:5rem;right:-1.5rem;top:-1.5rem}
+.colabora .colabora-q{color:#fff}.colabora .colabora-n{color:var(--on-band-muted)}
+.colabora .btn.navy{background:var(--sol);color:var(--on-color)}
