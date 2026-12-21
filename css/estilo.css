@@ -1105,4 +1105,4 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* ¿Empezamos?: caja verde con botón rosa (cla, 21 dic) */
 .cierre-c .btn:not(.sec){background:#F5B7C0;color:#14213D}
 .cierre-c .btn.sec{border-color:#fff;color:#fff;background:none}
-.dudas a{transition:color .2s ease,text-decoration-color .2s ease}.dudas a:hover,.dudas a:focus-visible{color:var(--azul);text-decoration-color:var(--sol)}
+.dudas a{transition:color .2s ease,background-color .2s ease,text-decoration-color .2s ease;border-radius:.3em;padding:0 .15em;margin:0 -.15em}.dudas a:hover,.dudas a:focus-visible{color:var(--ink);background:var(--sol);text-decoration-color:transparent}
