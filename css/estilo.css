@@ -965,3 +965,15 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .pv-bar i{display:block;width:38%;height:100%;background:var(--rojo)}
 .pv-ig{display:grid!important;grid-template-columns:repeat(3,1fr);gap:3px;background:var(--line)}
 .pv-ig img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;min-height:0}
+/* Recursos: enlaces finos en lugar de botones grandes (Instrument Serif cursiva + subrayado de color) */
+.rec-cat:not(#aprender) .rec a.ir,.rec-cat:not(#aprender) .rec a.ir.boton,.rec-cat:not(#aprender) .rec a.ir.ig,.rec-cat:not(#aprender) .rec a.ir.clases,.rec-cat:not(#aprender) .rec a.ir.juego,.rec-cat:not(#aprender) .rec a.ir.yt,.rec-cat:not(#aprender) .rec a.ir.vm{--u:var(--c,var(--granate));display:inline-flex;align-items:center;gap:.4rem;width:fit-content;margin-top:auto;padding:.35rem 0 0;background:none;box-shadow:none;border-radius:0;color:var(--ink);font:400 1.22rem/1.2 "Instrument Serif",Georgia,serif;font-style:italic;letter-spacing:.005em;text-decoration:underline;text-decoration-color:var(--u);text-decoration-thickness:2px;text-underline-offset:.28em;transition:text-decoration-thickness .18s ease,text-underline-offset .18s ease,color .18s ease}
+.rec-cat:not(#aprender) .rec a.ir:hover,.rec-cat:not(#aprender) .rec a.ir.boton:hover,.rec-cat:not(#aprender) .rec a.ir.ig:hover,.rec-cat:not(#aprender) .rec a.ir.clases:hover,.rec-cat:not(#aprender) .rec a.ir.juego:hover,.rec-cat:not(#aprender) .rec a.ir.yt:hover,.rec-cat:not(#aprender) .rec a.ir.vm:hover{transform:none;box-shadow:none;text-decoration-thickness:3px;text-underline-offset:.36em}
+.rec-cat:not(#aprender) .rec a.ir svg{width:1rem;height:1rem;flex:none;color:var(--u)}
+.rec-cat:not(#aprender) .rec a.ir i,.rec-cat:not(#aprender) .rec a.ir.clases i,.rec-cat:not(#aprender) .rec a.ir.juego i,.rec-cat:not(#aprender) .rec a.ir.yt i,.rec-cat:not(#aprender) .rec a.ir.vm i{display:inline;width:auto;height:auto;background:none;border-radius:0;color:var(--u);font-style:normal;font-family:var(--fb);font-size:.95rem}
+.rec-cat:not(#aprender) .rec a.ir.juego{--u:var(--verde)}
+.rec-cat:not(#aprender) .rec a.ir.yt{--u:var(--rojo)}
+.rec-cat:not(#aprender) .rec a.ir.ig{--u:#EE2A7B}
+.rec-cat:not(#aprender) .rec a.ir.clases{--u:var(--granate)}
+.rec-cat:not(#aprender) .rec a.ir.vm{--u:#C9A100}
+#moverse.rec-cat:not(#aprender) .rec a.ir{--u:#C9A100}
+#vida.rec-cat:not(#aprender) .rec a.ir{--u:#E0788A}
