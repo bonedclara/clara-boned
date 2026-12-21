@@ -79,7 +79,7 @@ e2h:"Professional Spanish",e2p:"Vocabulary and workplace situations, taught with
 e3h:"Teaching experience",e3p:"Qualified teacher, with in-person university teaching in Valencia.",
 pq_h:"Packages",pq_tag:"Recommended",pq1h:"Landing in Valencia",pq1w:"1 newly arrived person",pq1p:"24 one-to-one 60-min classes over 3 months. Spanish for everyday life: the doctor, housing, paperwork and social life.",pq1x:"€1,200 <small>for 3 months</small>",pq2h:"International team",pq2w:"Groups of 3 to 6 people",pq2p:"Two 60-min classes a week for 3 months, grouped by level, in your office or online.",pq2x:"€1,200 <small>per group per quarter</small>",pq3h:"Spanish for work",pq3w:"B1 level or above",pq3p:"Meetings, emails, client calls and the vocabulary of your sector.",pq3x:"€500 <small>10-hour pack</small>",pq4h:"“Surviving Valencia” workshop",pq4w:"Onboarding and events, up to 15 people",pq4p:"2 hours of useful phrases and cultural tips for the first days in the city.",pq4x:"from €150 <small>per workshop</small>",pq_inc:"Always includes a level test, a tailored plan, a progress report for HR and a certificate of attendance. Base rate: €50 per hour. Ask your payroll advisor whether it can be funded with your FUNDAE training credit.",e_cal:"Book a 20-min call",e_btn:"Request a proposal",
 e_href:"mailto:hola@espanolconclara.com?subject=Spanish%20training%20for%20companies",
-ct_h:"Contact",ct_p:"Do you want private classes or a proposal for your company? Write to me and I’ll reply with a plan.",ct_b1:"Send an email",
+ct_h:"Contact",ct_p:"Tell me what you need and I’ll reply with a plan.",ct_b1:"Send an email",
 ig_h:"Follow me on Instagram",ig_p:"Useful phrases, words of the day and Valencian culture to practise every week.",ig1e:"Spanish in Valencia",ig1t:"5 phrases you’ll use this week",ig1a:"¿Me pones un café con leche?",ig1b:"¿Qué me recomiendas?",ig2e:"Word of the day",ig2d:"The time you spend at the table, chatting, after a meal.",ig3e:"Spanish for companies",ig3t:"Your international team speaks Spanish",ig3c:"Own method",
 ig1c:"Your first week in Valencia, in 5 phrases. Save it and practise. #learnspanish",ig2c:"Word of the day: sobremesa. Did you know it? #spanishculture",ig3cap:"What’s your personality in Spanish? #learnspanish",
 ch_fab:"Any questions?",ch_close:"Close",ch_h:"Have a question?",ch_p:"Write to me and I’ll reply as soon as I can.",ch_n:"Name",ch_e:"Your email",ch_m:"Message",ch_s:"Send message",ch_note:"I’ll only use your details to reply to you.",
@@ -120,7 +120,7 @@ rc_a_h:"Resources to learn Spanish",rc_a_p:"Practise every day, in and out of cl
 rc_av_q:"Are you a professional or a company helping newcomers to Valencia and think your resource fits here?",rc_av_n:"I only recommend what can really be useful to my students.",rc_av_b:"Write to me",
 s_b1b:"See what a class is like",sm_ex_h:"Experience and training",sm_ex4b:"International experience",sm_ex4s:"I’ve studied and lived in more than 5 countries",
 sm_mo_h:"Why I teach Spanish",sm_mo_k:"My method",sm_mo_voz:"Spanish from the very first minute.",sm_mo_p:"Dynamic classes, tailored to you, with cultural immersion.",sm_mo_a:"My method",sm_mo_p1:"I’ve lived and worked in other countries, so I know what it’s like to start from scratch in another language: not understanding the doctor, not knowing how to ask for something in a shop, or being left out of the conversation.",sm_mo_p2:"That’s why my classes focus on the Spanish you really need to feel at home in Valencia. What I enjoy most is watching my students gain confidence and start enjoying the city in Spanish.",sm_mo1h:"My method, in one sentence",sm_mo1p:"Dynamic classes, tailored to you, with cultural immersion. <a class=\"explica\" href=\"clases-particulares.html#clase\">Here’s how it works <span aria-hidden=\"true\">→</span></a>",sm_cta_h:"Shall we start?",
-ct_k:"Contact and booking",ct_h1:"Shall we talk?",ct_p_h:"Private classes",ct_p_p:"Choose a day and time in my calendar. You’ll only see free slots and you’ll get a confirmation email.",ct_p_a:"Prices, payment and cancellation →",ct_e_h:"Companies",ct_e_p:"Book a 20-minute call or write to me with the number of people, their approximate level and your schedules, and I’ll send you a proposal with a quote.",ct_e_a:"See programmes for companies →",ct_o_h:"Other ways to get in touch",ct_o1:"Email",ct_o2:"Quick message",ct_o2b:"Write to me from here"
+ct_h1:"Shall we talk?",ct_p_h:"Private classes",ct_m1:"Book a class →",ct_e_h:"Companies",ct_m2:"20-minute call →",ct_o_h:"You can also find me here",ct_seg:"Follow",ct_li:"Spanish for companies",ct_o1:"Email"
 });
 
 let lang="es",i=0,TITLE_ES=null;
@@ -158,16 +158,19 @@ if(inicial==="en")setLang("en");
 
 (function(){
 var fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel"),form=document.getElementById("chat-form"),st=document.getElementById("chat-status"),btn=document.getElementById("chat-send");
-if(!fab||!panel||!form)return;
+if(!form)return;
 var MAIL="hola@espanolconclara.com",FS="bonedclara@gmail.com";
 var T={es:{sending:"Enviando…",ok:"¡Mensaje enviado! Te respondo pronto.",need:"Rellena tu nombre, un correo válido y el mensaje.",fail:"No se ha podido enviar desde aquí. Pulsa para escribirme por correo: ",send:"Enviar mensaje",subj:"Mensaje desde la web"},
 en:{sending:"Sending…",ok:"Message sent! I’ll reply soon.",need:"Please fill in your name, a valid email and your message.",fail:"It couldn’t be sent from here. Tap to email me instead: ",send:"Send message",subj:"Message from the website"}};
 function L(){return document.documentElement.lang==="en"?T.en:T.es}
+/* en Contacto el formulario está en la página, sin botón flotante */
+if(fab&&panel){
 function open(){panel.hidden=false;fab.setAttribute("aria-expanded","true");var f=document.getElementById("ch-name");if(f)f.focus()}
 function close(){panel.hidden=true;fab.setAttribute("aria-expanded","false");fab.focus()}
 fab.addEventListener("click",function(){panel.hidden?open():close()});
 document.getElementById("chat-x").addEventListener("click",close);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!panel.hidden)close()});
+}
 form.addEventListener("submit",function(e){
 e.preventDefault();var t=L();st.textContent="";
 var d=new FormData(form);
