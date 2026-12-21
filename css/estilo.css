@@ -982,6 +982,25 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .colabora::after{background:var(--sol);opacity:1;width:5rem;height:5rem;right:-1.5rem;top:-1.5rem}
 .colabora .colabora-q{color:#fff}.colabora .colabora-n{color:var(--on-band-muted)}
 .colabora .btn.navy{background:var(--sol);color:var(--on-color)}
-/* Empresas: «De la primera llamada a la primera clase» un poco más arriba */
+@media (min-width:48.01rem){#clase .clase-intro{align-items:end!important}#clase .clase-intro>div:first-child{padding-top:0!important}#clase .clase-intro .clase-foto.retr{position:relative;z-index:2;max-width:20rem;margin-top:-6.5rem}#clase .cols.m-pasos>div{display:grid;grid-template-columns:auto 1fr;column-gap:.7rem;align-items:center}#clase .cols.m-pasos .paso{margin:0}#clase .cols.m-pasos h3{margin:0}#clase .cols.m-pasos p{grid-column:1/-1;margin-top:.5rem}}
+/* Clases: Presencial/Online = tarjetas con iconos (21 dic) */
+#modalidades .md-ic{display:grid;gap:1rem;max-width:52rem;margin:0 auto}
+#modalidades .md-c{display:grid;grid-template-columns:4.5rem 1fr auto;gap:1.4rem;align-items:center;padding:1.3rem 1.5rem;background:#fff;border:2px solid var(--ink);border-radius:1.2rem;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+#modalidades .md-c:hover{transform:translateY(-3px);box-shadow:.3rem .3rem 0 var(--ink)}
+#modalidades .md-c i{width:4.5rem;height:4.5rem;border-radius:50%;display:grid;place-items:center;padding:.9rem;color:var(--ink)}
+#modalidades .md-c i svg{width:100%;height:100%}
+#modalidades .c1 i{background:var(--rosa)}#modalidades .c2 i{background:var(--sol)}
+#modalidades .md-c h3{font:700 1.3rem var(--fd);margin:0 0 .2rem}
+#modalidades .md-c p{color:var(--muted);font-size:.95rem;line-height:1.45;margin:0}
+#modalidades .md-c ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:.6rem 0 0}
+#modalidades .md-c li{font-size:.78rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;background:var(--t-verde);color:var(--verde)}
+#modalidades .md-c .go{padding:.55rem 1.2rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;white-space:nowrap}
+@media (max-width:40rem){#modalidades .md-c{grid-template-columns:3.2rem 1fr;gap:.9rem;padding:1rem}#modalidades .md-c i{width:3.2rem;height:3.2rem;padding:.6rem;align-self:start}#modalidades .md-c .go{grid-column:2;justify-self:start;font-size:.85rem;padding:.4rem 1rem}#modalidades .md-c h3{font-size:1.1rem}#modalidades .md-c p{font-size:.85rem}}
+#modalidades .pol-nota{max-width:32rem}
+@media (min-width:40.01rem){#clase .op-dest{max-width:32rem;padding:1.7rem 1.6rem 1.5rem;gap:.7rem}#clase .op-dest blockquote{font-size:1.05rem}#clase .op-dest::before{width:2.6rem;height:2.6rem;top:-1.3rem;font-size:2.1rem;line-height:2.9rem}}
+#clase{padding-bottom:2rem}#reservar{padding-top:2.2rem}
+#reservar>.wrap>h2{text-align:center;font:700 clamp(2.6rem,5vw,3.6rem)/1 "Caveat",cursive;color:var(--granate);letter-spacing:0;margin-bottom:1.6rem}
+#reservar>.wrap>h2::after{margin-left:auto;margin-right:auto}
+/* Empresas: «De la primera llamada a la primera clase» y «Quién da las clases» un poco más arriba */
 #formacion{padding-bottom:2.25rem}#como-trabajamos{padding-top:2.25rem;padding-bottom:2.25rem}#quien{padding-top:2.25rem}
 @media (max-width:40rem){#formacion{padding-bottom:1.25rem}#como-trabajamos{padding-top:1.5rem;padding-bottom:1.25rem}#quien{padding-top:1.5rem}}
