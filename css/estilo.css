@@ -982,3 +982,6 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .colabora::after{background:var(--sol);opacity:1;width:5rem;height:5rem;right:-1.5rem;top:-1.5rem}
 .colabora .colabora-q{color:#fff}.colabora .colabora-n{color:var(--on-band-muted)}
 .colabora .btn.navy{background:var(--sol);color:var(--on-color)}
+/* Empresas: «De la primera llamada a la primera clase» un poco más arriba */
+#formacion{padding-bottom:2.25rem}#como-trabajamos{padding-top:2.25rem}
+@media (max-width:40rem){#formacion{padding-bottom:1.25rem}#como-trabajamos{padding-top:1.5rem}}
