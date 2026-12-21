@@ -906,7 +906,7 @@ footer{padding:3rem 0 1.5rem;margin-top:2rem;border-top:1px solid var(--line)}
 footer .wrap{display:block}
 .pie{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.25fr;gap:2rem}
 .pie-logo{font-family:var(--fd);font-weight:700;font-size:1.45rem;letter-spacing:-.02em;color:var(--ink)!important;text-decoration:none}
-.pie-logo span{color:var(--granate)}
+.pie-logo span{color:var(--sol)}
 .pie-marca p{margin:.6rem 0 0;max-width:19rem;line-height:1.55}
 .pie-col{display:flex;flex-direction:column;gap:.55rem}
 .pie-t{margin:0 0 .3rem;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--granate)}
