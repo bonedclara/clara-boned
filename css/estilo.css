@@ -204,7 +204,6 @@ footer a{color:var(--muted)}
 
 .contacto .ig{margin:.9rem 0 0;font-weight:600}
 .contacto .ig a{color:#fff;text-decoration:underline;text-underline-offset:.2em}
-footer .ig{display:inline-flex;align-items:center;font-weight:600}
 @media (max-width:48rem){.hero,.sobre,.reserva,.clase{grid-template-columns:1fr;gap:2rem}.emp{grid-template-columns:1fr;gap:2rem}.hero-r{padding-bottom:0}.palabra{position:relative;left:auto;width:auto;margin:-2.5rem 1rem 0}.foto{max-width:22rem}section{padding:3.5rem 0}.turno{max-width:100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .lang{display:flex;gap:.2rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.2rem}
@@ -444,9 +443,6 @@ nav .menu a.cta{margin:.3rem 0 0;text-align:center;border-radius:999px}
 .formacion li{background:var(--verde);color:#fff;border-radius:.9rem;padding:1.15rem 1.3rem}
 .formacion b{display:block;font-family:var(--fd);font-size:1.15rem;line-height:1.2;margin-bottom:.2rem}
 .formacion span{font-size:.93rem;color:#D3E3DA}
-footer .mapa{display:flex;flex-wrap:wrap;gap:.3rem 1rem;width:100%;padding-bottom:.75rem;margin-bottom:.25rem;border-bottom:1px solid var(--line)}
-footer .mapa a{text-decoration:none;font-weight:500}
-footer .mapa a:hover{text-decoration:underline}
 @media (max-width:48rem){.servicios,.enfoque,.mas,.dos,.contacto-dos{grid-template-columns:1fr}.destacado{grid-template-columns:1fr;gap:.8rem;padding:1.5rem}}
 @media (max-width:40rem){.page-head{padding:1rem 0 2rem}.page-head h1{font-size:2rem}.page-head .lead{font-size:1.02rem;margin:1rem 0 1.25rem}.serv,.contacto-dos>div{padding:1.4rem}.serv h3{font-size:1.45rem}.emp-hero{padding-top:1.5rem}.destacado{box-shadow:.45rem .45rem 0 var(--sol)}}
 .enfoque h2,.dos h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1rem}
@@ -659,7 +655,6 @@ html[lang="en"] .hero h1 .hl{font-size:.62em}
 .clase-foto.retr .mask{border-radius:0;box-shadow:none;overflow:visible}
 .clase-foto.retr .mask::before{display:none}
 .clase-foto.retr img{inset:0;left:0;bottom:auto;transform:none;width:100%;height:100%;object-fit:contain;object-position:bottom}
-footer .mapa .ig{margin-left:auto}
 
 #metodo .metodo.dibujos{gap:1.5rem;max-width:62rem;margin:0 auto}
 #metodo .metodo.dibujos>div{border:0;padding:.5rem 1rem}
@@ -923,3 +918,16 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){#modalidades{padding-top:1.1rem}}
 @media (min-width:64rem){#modalidades .pol-grid{max-width:64rem;gap:3rem}#modalidades .pol-item{display:grid;grid-template-columns:15rem 1fr;column-gap:1.6rem;align-items:center}#modalidades .pol{grid-row:1/3;margin:0}#modalidades .pol-item>p{align-self:end;margin:0 0 .7rem;font-size:.95rem}#modalidades .pol-res{align-self:start;justify-self:start}#modalidades .pol .pie{font-size:1.7rem}}
 @media (min-width:40.01rem){#modalidades{padding-bottom:1.5rem}#clase{padding-top:1.5rem}#clase .clase-intro{align-items:start}#clase .clase-intro>div:first-child{padding-top:2rem}}
+/* Pie de página en columnas */
+footer{padding:3rem 0 1.5rem;margin-top:2rem;border-top:1px solid var(--line)}
+footer .wrap{display:block}
+.pie{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.25fr;gap:2rem}
+.pie-logo{font-family:var(--fd);font-weight:700;font-size:1.45rem;letter-spacing:-.02em;color:var(--ink)!important;text-decoration:none}
+.pie-logo span{color:var(--granate)}
+.pie-marca p{margin:.6rem 0 0;max-width:19rem;line-height:1.55}
+.pie-col{display:flex;flex-direction:column;gap:.55rem}
+.pie-t{margin:0 0 .3rem;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--granate)}
+.pie-col a{color:var(--ink);text-decoration:none;width:fit-content}
+.pie-col a:hover{text-decoration:underline;text-decoration-color:var(--sol);text-decoration-thickness:3px;text-underline-offset:3px}
+.pie-base{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-top:2.25rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem}
+@media (max-width:48rem){.pie{grid-template-columns:1fr 1fr;gap:1.75rem 1rem}.pie-marca{grid-column:1/-1}.pie-col:last-child{grid-column:1/-1}footer{padding:2.25rem 0 1.25rem}}
