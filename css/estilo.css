@@ -1050,3 +1050,6 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .cierre-c{background:none;padding:0 0 3.5rem;margin-top:-4rem;position:relative;z-index:2}
 .cierre-c .wrap{background:var(--granate);color:#fff;border-radius:1.5rem;padding:2.5rem 1.5rem;max-width:44rem;box-shadow:0 1rem 2.5rem rgba(122,29,48,.25)}
 @media (max-width:40rem){.cierre-c{padding:0 1rem 2.5rem}.cierre-c .wrap{padding:2rem 1.2rem}}
+/* Contacto: las dos cajas más arriba */
+#reservar .contacto-dos{margin-top:-2.5rem}
+@media (max-width:40rem){#reservar .contacto-dos{margin-top:-1.25rem}}
