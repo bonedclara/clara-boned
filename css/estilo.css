@@ -1032,7 +1032,7 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* Sobre mí: «¿Empezamos?» en caja granate que pisa el final de las opiniones (opción B) */
 #motivacion+#opiniones{padding-bottom:6rem}
 .cierre-c{background:none;padding:0 0 3.5rem;margin-top:-4rem;position:relative;z-index:2}
-.cierre-c .wrap{background:var(--granate);color:#fff;border-radius:1.5rem;padding:2.5rem 1.5rem;max-width:44rem;box-shadow:0 1rem 2.5rem rgba(122,29,48,.25)}
+.cierre-c .wrap{background:#25563F;color:#fff;border-radius:1.5rem;padding:2.5rem 1.5rem;max-width:44rem;box-shadow:0 1rem 2.5rem rgba(37,86,63,.25)}
 @media (max-width:40rem){.cierre-c{padding:0 1rem 2.5rem}.cierre-c .wrap{padding:2rem 1.2rem}}
 /* Contacto: caja con formulario, dos accesos pequeños y redes */
 .ct-sec{padding:1.5rem 0 3rem}
@@ -1098,3 +1098,10 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 #opiniones .op::before,.citas .cita blockquote::before{content:"★★★★★"}
 .citas .cita blockquote::before{font-style:normal;font-size:.85rem;margin-bottom:.5rem}
 #motivacion+#opiniones h2{margin-bottom:1.5rem}
+/* Sobre mí: experiencia como franja fina sin título, unida a Sobre mí y Por qué enseño */
+#experiencia{background:var(--surface);padding:0}
+#experiencia .wrap{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-top:1.2rem;padding-bottom:1.2rem;max-width:60rem}
+#sobre-mi{padding-bottom:2.2rem}#motivacion{padding-top:2.6rem}
+/* ¿Empezamos?: caja verde con botón rosa (cla, 21 dic) */
+.cierre-c .btn:not(.sec){background:#F5B7C0;color:#14213D}
+.cierre-c .btn.sec{border-color:#fff;color:#fff;background:none}
