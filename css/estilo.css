@@ -998,3 +998,6 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 @media (max-width:40rem){#modalidades .md-c{grid-template-columns:3.2rem 1fr;gap:.9rem;padding:1rem}#modalidades .md-c i{width:3.2rem;height:3.2rem;padding:.6rem;align-self:start}#modalidades .md-c .go{grid-column:2;justify-self:start;font-size:.85rem;padding:.4rem 1rem}#modalidades .md-c h3{font-size:1.1rem}#modalidades .md-c p{font-size:.85rem}}
 #modalidades .pol-nota{max-width:32rem}
 @media (min-width:40.01rem){#clase .op-dest{max-width:32rem;padding:1.7rem 1.6rem 1.5rem;gap:.7rem}#clase .op-dest blockquote{font-size:1.05rem}#clase .op-dest::before{width:2.6rem;height:2.6rem;top:-1.3rem;font-size:2.1rem;line-height:2.9rem}}
+#clase{padding-bottom:2rem}#reservar{padding-top:2.2rem}
+#reservar>.wrap>h2{text-align:center;font:700 clamp(2.6rem,5vw,3.6rem)/1 "Caveat",cursive;color:var(--granate);letter-spacing:0;margin-bottom:1.6rem}
+#reservar>.wrap>h2::after{margin-left:auto;margin-right:auto}
