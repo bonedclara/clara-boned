@@ -1036,3 +1036,12 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .cierre-c .btns{justify-content:center}
 /* Sobre mí: palabras destacadas en cursiva granate */
 em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--granate);letter-spacing:0}
+/* Sobre mí: «Lo que dicen mis alumnos» un poco más pequeño */
+#motivacion+#opiniones h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+#motivacion+#opiniones .ops{max-width:58rem;margin-left:auto;margin-right:auto;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+#motivacion+#opiniones .op{padding:1.15rem;gap:.8rem;border-radius:1rem}
+#motivacion+#opiniones .op blockquote{font-size:.9rem;line-height:1.55}
+#motivacion+#opiniones .op figcaption{font-size:.9rem}
+#motivacion+#opiniones .ini{width:1.9rem;height:1.9rem;font-size:.85rem}
+#motivacion+#opiniones .ops-head{margin-bottom:1.5rem}
+@media (max-width:40rem){#motivacion+#opiniones .ops{margin-left:-1.1rem;margin-right:-1.1rem;max-width:none}#motivacion+#opiniones .op blockquote{font-size:.85rem}}
