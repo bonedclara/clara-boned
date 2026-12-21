@@ -144,23 +144,25 @@ footer a{color:var(--muted)}
 
 #chat-fab{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;align-items:center;gap:.55rem;background:var(--granate);color:#fff;border:0;border-radius:999px;padding:.85rem 1.2rem;font-family:inherit;font-weight:600;font-size:1rem;line-height:1;cursor:pointer;box-shadow:0 .5rem 1.4rem rgba(20,36,27,.3)}
 #chat-fab:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--sol),0 .5rem 1.4rem rgba(20,36,27,.3)}
-#chat-fab:focus-visible,#chat-panel button:focus-visible,#chat-panel input:focus-visible,#chat-panel textarea:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
-#chat-panel{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(max(1rem,env(safe-area-inset-bottom,0px)) + 4rem);z-index:51;width:min(22rem,calc(100vw - 2rem));max-height:calc(100vh - 7rem);overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-top:5px solid var(--granate);border-radius:1rem;padding:1.2rem;box-shadow:0 1rem 2.5rem rgba(20,36,27,.28)}
+#chat-fab:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+#chat-panel button:focus-visible,#chat-panel input:focus-visible,#chat-panel textarea:focus-visible{outline:3px solid var(--granate);outline-offset:2px}
+#chat-panel{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(max(1rem,env(safe-area-inset-bottom,0px)) + 4rem);z-index:51;width:min(22rem,calc(100vw - 2rem));max-height:calc(100vh - 7rem);overflow:auto;background:var(--rosa);color:var(--on-color);border:0;border-radius:1rem;padding:1.2rem;box-shadow:0 1rem 2.5rem rgba(20,36,27,.28)}
 #chat-panel[hidden]{display:none}
-#chat-panel h2{margin:0 2rem .3rem 0;font-size:1.25rem;line-height:1.2}
+#chat-panel h2{color:var(--granate);margin:0 2rem .3rem 0;font-size:1.25rem;line-height:1.2}
 #chat-panel h2::after{display:none}
-#chat-panel p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem}
+#chat-panel p{margin:0 0 .9rem;color:var(--on-color);font-size:.92rem}
 #chat-panel label{display:block;font-weight:600;font-size:.88rem;margin:.6rem 0 .25rem}
-#chat-panel input,#chat-panel textarea{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.6rem;padding:.6rem .7rem}
+#chat-panel input,#chat-panel textarea{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;color:var(--on-color);background:#fff;border:1px solid transparent;border-radius:.6rem;padding:.6rem .7rem;color-scheme:light}
 #chat-panel textarea{min-height:6rem;resize:vertical}
-#chat-panel .chat-x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
-#chat-panel .chat-x:hover{background:var(--line)}
-#chat-panel .chat-send{margin-top:.9rem;width:100%;border:0;border-radius:999px;background:var(--sol);color:#14241B;font-family:inherit;font-weight:700;font-size:1rem;padding:.9rem 1rem;cursor:pointer}
+#chat-panel .chat-x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;color:var(--on-color);font-size:1.5rem;line-height:1;cursor:pointer}
+#chat-panel .chat-x:hover{background:rgba(122,29,48,.14)}
+#chat-panel .chat-send{margin-top:.9rem;width:100%;border:0;border-radius:999px;background:var(--granate);color:#fff;font-family:inherit;font-weight:700;font-size:1rem;padding:.9rem 1rem;cursor:pointer}
 #chat-panel .chat-send:disabled{opacity:.6;cursor:wait}
 #chat-panel .chat-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #chat-panel .chat-note{font-size:.78rem;margin:.7rem 0 0}
 #chat-status{margin:.8rem 0 0;font-weight:600;font-size:.92rem}
 #chat-status a{color:var(--link,var(--granate));text-decoration:underline}
+#chat-panel #chat-status a{color:var(--granate)}
 .paq-h{font-size:1.5rem;margin:2.5rem 0 1rem;color:var(--on-band)}
 .paq{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin-bottom:1.25rem}
 .paq>div{position:relative;background:rgba(255,255,255,.08);border-radius:1.25rem;padding:1.4rem;min-width:0;display:flex;flex-direction:column}
