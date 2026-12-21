@@ -1089,3 +1089,6 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .ct-red-grid{grid-template-columns:1fr;grid-template-rows:none;gap:.7rem}
 .ct-ig{grid-row:auto}
 .ct-red{padding:.8rem 1.1rem}}
+/* Sobre mí: «Experiencia y formación» un poco más pequeña */
+.ex-cursiva .formacion b{font-size:clamp(1.6rem,3vw,2.1rem)}
+.ex-cursiva .formacion span{font-size:.92rem}
