@@ -1034,3 +1034,5 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .cierre-c .wrap{text-align:center}
 .cierre-c h2::after{margin-left:auto;margin-right:auto}
 .cierre-c .btns{justify-content:center}
+/* Sobre mí: palabras destacadas en cursiva granate */
+em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--granate);letter-spacing:0}
