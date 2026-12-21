@@ -1013,3 +1013,13 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .ex-cursiva .formacion b{font:400 italic clamp(2rem,4vw,2.8rem)/1.05 "Instrument Serif",Georgia,serif;color:var(--granate);margin-bottom:.5rem}
 .ex-cursiva .formacion span{color:var(--muted);font-size:.98rem}
 @media (max-width:40rem){.ex-cursiva .formacion li+li{border-left:0;border-top:1px solid var(--line)}}
+/* Sobre mí: «Mi método» sin caja, en cursiva, centrado con el texto de la izquierda */
+#motivacion .dos{align-items:center}
+.metodo-frase{padding:0 0 0 2rem;border-left:3px solid var(--sol)}
+.mf-k{margin:0 0 .4rem!important;color:var(--granate);font:700 .78rem var(--fb);letter-spacing:.14em;text-transform:uppercase}
+.mf-voz{margin:0 0 .8rem!important;font:400 italic clamp(2.2rem,4.2vw,3.2rem)/1.05 "Instrument Serif",Georgia,serif;color:var(--granate);text-wrap:balance}
+.mf-p{color:var(--muted);margin:0 0 1rem!important}
+.mf-link{display:inline-flex;gap:.4rem;align-items:center;color:var(--ink);font:400 italic 1.25rem "Instrument Serif",Georgia,serif;text-decoration:underline;text-decoration-color:var(--sol);text-decoration-thickness:3px;text-underline-offset:.3em;transition:text-underline-offset .18s ease}
+.mf-link:hover{text-underline-offset:.4em}
+.mf-link i{font:400 normal 1rem var(--fb);color:var(--granate)}
+@media (max-width:40rem){.metodo-frase{padding-left:1.1rem}}
