@@ -1045,3 +1045,8 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 #motivacion+#opiniones .ini{width:1.9rem;height:1.9rem;font-size:.85rem}
 #motivacion+#opiniones .ops-head{margin-bottom:1.5rem}
 @media (max-width:40rem){#motivacion+#opiniones .ops{margin-left:-1.1rem;margin-right:-1.1rem;max-width:none}#motivacion+#opiniones .op blockquote{font-size:.85rem}}
+/* Sobre mí: «¿Empezamos?» en caja granate que pisa el final de las opiniones (opción B) */
+#motivacion+#opiniones{padding-bottom:6rem}
+.cierre-c{background:none;padding:0 0 3.5rem;margin-top:-4rem;position:relative;z-index:2}
+.cierre-c .wrap{background:var(--granate);color:#fff;border-radius:1.5rem;padding:2.5rem 1.5rem;max-width:44rem;box-shadow:0 1rem 2.5rem rgba(122,29,48,.25)}
+@media (max-width:40rem){.cierre-c{padding:0 1rem 2.5rem}.cierre-c .wrap{padding:2rem 1.2rem}}
