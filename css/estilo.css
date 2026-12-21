@@ -1107,3 +1107,5 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .cierre-c .btn.sec{border-color:#fff;color:#fff;background:none}
 .dudas a{transition:color .2s ease,background-color .2s ease,text-decoration-color .2s ease;border-radius:.3em;padding:0 .15em;margin:0 -.15em}.dudas a:hover,.dudas a:focus-visible{color:var(--ink);background:var(--sol);text-decoration-color:transparent}
 @media (max-width:40rem){.cp-head .btns .btn{flex:0 1 auto;padding:.7rem 1.4rem}}
+#clase .explica{background:var(--verde)}#clase .explica h3{color:#fff}#clase .explica dt{color:var(--sol)}#clase .explica dd{color:#E1EEE6}
+@media (max-width:40rem){#clase .explica{border-left-color:var(--sol)}#clase .explica h3{color:#fff}#clase .explica h3::before{background:var(--sol);color:var(--verde)}}
