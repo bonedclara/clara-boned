@@ -982,3 +982,4 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .colabora::after{background:var(--sol);opacity:1;width:5rem;height:5rem;right:-1.5rem;top:-1.5rem}
 .colabora .colabora-q{color:#fff}.colabora .colabora-n{color:var(--on-band-muted)}
 .colabora .btn.navy{background:var(--sol);color:var(--on-color)}
+@media (min-width:48.01rem){#clase .clase-intro{align-items:end!important}#clase .clase-intro>div:first-child{padding-top:0!important}#clase .clase-intro .clase-foto.retr{position:relative;z-index:2;max-width:20rem;margin-top:-6.5rem}#clase .cols.m-pasos>div{display:grid;grid-template-columns:auto 1fr;column-gap:.7rem;align-items:center}#clase .cols.m-pasos .paso{margin:0}#clase .cols.m-pasos h3{margin:0}#clase .cols.m-pasos p{grid-column:1/-1;margin-top:.5rem}}
