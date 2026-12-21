@@ -1023,3 +1023,14 @@ details.frases[open]>summary .flecha{transform:rotate(180deg)}
 .mf-link:hover{text-underline-offset:.4em}
 .mf-link i{font:400 normal 1rem var(--fb);color:var(--granate)}
 @media (max-width:40rem){.metodo-frase{padding-left:1.1rem}}
+/* Sobre mí: «Lo que dicen mis alumnos» más arriba y título centrado */
+#motivacion{padding-bottom:2.5rem}
+.page-sobre #opiniones,#motivacion+#opiniones{padding-top:2.5rem}
+#motivacion+#opiniones h2{text-align:center}
+#motivacion+#opiniones h2::after{margin-left:auto;margin-right:auto}
+#motivacion+#opiniones .ops-head{justify-content:center;text-align:center}
+@media (max-width:40rem){#motivacion{padding-bottom:1.5rem}#motivacion+#opiniones{padding-top:1.5rem}.metodo-frase{margin-top:-.5rem}}
+/* Sobre mí: «¿Empezamos?» centrado */
+.cierre-c .wrap{text-align:center}
+.cierre-c h2::after{margin-left:auto;margin-right:auto}
+.cierre-c .btns{justify-content:center}
