@@ -1150,10 +1150,14 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 #modalidades .pol-nota2{margin-top:.7rem}
 /* Clases: precio en las tarjetas */
 #modalidades .md-c li.pr{background:var(--sol);color:var(--on-color);font-weight:700}
-/* Inicio: línea del bono de Navidad (se oculta sola el 16 de enero de 2027) */
-.bono-linea{margin:1.1rem 0 0;font-size:.98rem;line-height:1.5}
-.bono-linea[hidden]{display:none}
-.bono-linea a{color:var(--granate);font-weight:600;white-space:nowrap}
+/* Inicio: aviso del bono de Navidad, como un vale (se oculta solo el 16 de enero de 2027) */
+.bono-av{position:relative;display:flex;align-items:center;justify-content:space-between;gap:.6rem 1.25rem;max-width:29rem;margin:2.2rem 0 0;padding:1.25rem 1.25rem 1rem;background:var(--rosa);color:#14241B;border:2px dashed var(--granate);border-radius:1rem;transform:rotate(-1deg)}
+.bono-av[hidden]{display:none}
+.bono-et{position:absolute;top:-.95rem;left:1rem;background:var(--granate);color:#fff;font:700 .85rem/1 var(--fb);padding:.45rem .8rem;border-radius:999px}
+.hero .bono-av p,.bono-av p{margin:0;font-size:1rem;line-height:1.4;color:inherit}
+.bono-av b{display:block;font:700 1.2rem/1.2 var(--fd);color:var(--granate)}
+.bono-av a{flex:none;border-radius:999px;background:#14241B;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:.55rem 1.05rem}
+@media (max-width:30rem){.bono-av{padding:1.15rem .9rem .85rem;gap:.6rem}.bono-av b{font-size:1.05rem}.hero .bono-av p{font-size:.9rem}.bono-av a{font-size:.85rem;padding:.5rem .8rem}}
 /* enlace en cursiva granate, sin subrayado (se subraya al pasar el ratón) */
 a.cur-ir{text-decoration:none;color:var(--granate)}
 a.cur-ir:hover{text-decoration:underline;text-underline-offset:.2em}

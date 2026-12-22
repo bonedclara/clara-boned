@@ -4,7 +4,7 @@ const EN={
 title:"Clara Boned, Spanish teacher",
 n1:"About me",n2:"Method",n3:"What a class is like",n4:"Reviews",n5:"Booking",n6:"Companies",n7:"Contact",
 btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 10 January, classes are online only.",
-bl_t:"<b>Looking for a gift?</b> Christmas voucher: 5 classes for €100.",fr_l:"Notices",fr_on:"<b>Online-only classes</b> until 10 January",fr_bo:"<b>Christmas voucher:</b> 5 classes for €100<i>, until 15 January</i>",av_bono:"Get the voucher",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",
+bl_l:"Christmas gift voucher",bl_e:"Only until 15 January",bl_t:"<b>Christmas voucher</b> 5 classes for €100. No expiry.",fr_l:"Notices",fr_on:"<b>Online-only classes</b> until 10 January",fr_bo:"<b>Christmas voucher:</b> 5 classes for €100<i>, until 15 January</i>",av_bono:"Get the voucher",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",
 
 ng:"Book an online class",no:"Got it",close:"Close",bt:"Give (or treat yourself to) Spanish classes this Christmas",
 h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>",
