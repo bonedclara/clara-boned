@@ -450,14 +450,6 @@ nav .menu a.cta{margin:.3rem 0 0;text-align:center;border-radius:999px}
 .destacado .num{justify-self:start}
 /* reserva: columna verde a la altura de las tarjetas de la derecha */
 .reserva{align-items:stretch}
-.reserva .cal{display:flex;flex-direction:column;justify-content:space-between;gap:1.75rem;text-align:left;place-items:initial;padding:2.25rem}
-.reserva .cal-top .btns{justify-content:flex-start}
-.cal-pasos{border-top:1px solid rgba(255,255,255,.22);padding-top:1.5rem}
-.cal-pasos h3{font-size:1.2rem;color:var(--sol);margin-bottom:.75rem}
-.cal-pasos .pasos{margin:0;color:var(--on-band-muted)}
-.cal-pasos .pasos li::marker{color:var(--sol);font-weight:700}
-@media (max-width:40rem){.reserva .cal{padding:1.4rem;gap:1.25rem}.cal-pasos{padding-top:1.1rem}}
-.reserva .cal .note-on{margin:.9rem 0 0}
 /* opinión destacada al final de «Así es una clase» */
 .op-dest{position:relative;margin:2.75rem auto 0;max-width:46rem;background:var(--t-rosa);border-radius:1.5rem;padding:2.25rem 2rem 2rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem}
 .op-dest::before{content:"“";position:absolute;top:-1.6rem;left:50%;transform:translateX(-50%);width:3.2rem;height:3.2rem;border-radius:50%;background:var(--granate);color:#fff;font:700 2.6rem/3.6rem var(--fd)}
@@ -1173,8 +1165,6 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .agenda-cal.listo .agenda-espera{display:none}
 .agenda-fuera{text-align:center;margin:.75rem 0 0;font-size:.95rem;color:var(--muted)}
 .agenda-fuera a{color:var(--granate)}
-.reserva .cal-pasos{border-top:0;padding-top:0}
 .agenda+.reserva{grid-template-columns:1fr;gap:1rem}
-.agenda+.reserva .cal{min-height:0;padding:1.5rem 1.75rem}
-@media (min-width:48.01rem){.agenda+.reserva .cal-pasos .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:2.25rem;padding-left:1.25rem}.agenda+.reserva>div:last-child{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.agenda+.reserva .politica{margin:0}}
+@media (min-width:48.01rem){.agenda+.reserva>div:last-child{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.agenda+.reserva .politica{margin:0}}
 @media (max-width:40rem){.agenda-top{padding:1.1rem;justify-content:center;text-align:center}.agenda-t{font-size:1.3rem;flex-basis:100%}.agenda-tipos{margin:0}.agenda-tipos a{padding:.55rem .95rem;font-size:.95rem}.agenda-cal{padding:.4rem;min-height:34rem}}
