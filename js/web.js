@@ -34,7 +34,7 @@ hp:"I’ll guide you in learning Spanish by talking about what we live every day
 btn_priv:"Book your private class",b2:"Classes for companies",
 alt_retrato:"Clara Boned, Spanish teacher",alt_sobre:"Clara Boned smiling, wearing green glasses",alt_aula:"Clara Boned with a laptop in a training room",alt_clase:"Clara Boned with a laptop, preparing a class",
 wd:"Word of the day",wo:"Another word",
-t1b:"Qualified teacher",t1s:"Teacher training",
+t1b:"Qualified teacher",t1s:"Teacher training and university teaching experience",
 t2b:"Own method",t2s:"Dynamic and cultural",
 t3b:"5 years teaching Spanish",t3s:"Spanish as a foreign language",
 t4b:"University teacher",t4s:"In-person teaching in Valencia",
