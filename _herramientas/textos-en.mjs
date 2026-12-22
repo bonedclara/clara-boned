@@ -46,7 +46,7 @@ r_cb:"Choose a day and time",r_cp:"You will see my free slots instantly.",
 
 
 
-pt_h:"Prices",pt_p:"Private class: €25 per hour. Each additional student pays €5 more. Companies: €50 per hour.",
+pt_h:"Prices",pt_p:"Private class: €25 per hour. Each additional student pays €5 more.",
 pp_h:"Payment",pp_p:"You pay after the class, by Revolut, PayPal, bank transfer or cash. The payment details come in the confirmation email.",
 pc_h:"Cancellation",pc_p:"You can cancel or reschedule your class up to 24 hours before.",
 e_h:"Spanish for companies",
