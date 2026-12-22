@@ -103,7 +103,6 @@ function marca(){hayAviso=false;try{sessionStorage.setItem("avisoReserva","1")}c
 function cierra(){if(caja.hidden)return;caja.hidden=true;marca();var f=sigue;sigue=null;if(origen)origen.focus({preventScroll:true});if(f)f()}
 if(caja){
 document.getElementById("aviso-x").addEventListener("click",cierra);
-document.getElementById("aviso-ok").addEventListener("click",cierra);
 caja.addEventListener("click",function(e){if(e.target===caja)cierra()});
 /* «Reservar bono»: abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
 document.getElementById("av-bono-btn").addEventListener("click",function(e){
@@ -157,7 +156,7 @@ var hacer;
 if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};
 else if(cal)hacer=function(){window.open(a.href,"_blank","noopener")};
 else hacer=function(){location.href=a.href};
-if(hayAviso&&!visto()){e.preventDefault();sigue=hacer;origen=a;caja.hidden=false;document.getElementById("aviso-ok").focus({preventScroll:true})}
+if(hayAviso&&!visto()){e.preventDefault();sigue=hacer;origen=a;caja.hidden=false;document.getElementById("aviso-x").focus({preventScroll:true})}
 else if(hueco){e.preventDefault();hacer()}
 });
 })();
