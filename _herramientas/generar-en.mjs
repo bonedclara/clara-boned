@@ -44,6 +44,12 @@ function pagina(es){
     .replace(/<title>.*?<\/title>/,()=>`<title>${titulo}</title>`)
     .replace(/(<meta name="description" content=")[^"]*"/,(_,a)=>a+atributo(desc)+'"')
     .replace(/(<link rel="canonical" href=")[^"]*"/,(_,a)=>a+url(en,true)+'"')
+    .replace(/(<meta property="og:locale" content=")[^"]*"/,(_,a)=>a+'en_GB"')
+    .replace(/(<meta property="og:title" content=")[^"]*"/,(_,a)=>a+atributo(titulo)+'"')
+    .replace(/(<meta property="og:description" content=")[^"]*"/,(_,a)=>a+atributo(desc)+'"')
+    .replace(/(<meta property="og:url" content=")[^"]*"/,(_,a)=>a+url(en,true)+'"')
+    .replace("img/compartir-es.jpg","img/compartir-en.jpg")
+    .replace(/(<meta property="og:image:alt" content=")[^"]*"/,(_,a)=>a+'Clara Boned, Spanish classes online and in Valencia"')
     .replace(/<script>\/\* primera visita[\s\S]*?<\/script>\n?/,"");
   /* botón ES/EN */
   h=h.replace(/<a href="[^"]*" data-lang="es"([^>]*?) aria-current="true">/,(_,r)=>`<a href="@@../${es==="index.html"?"":es}" data-lang="es"${r}>`)
