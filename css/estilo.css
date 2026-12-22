@@ -153,7 +153,7 @@ footer a{color:var(--muted)}
 #chat-panel p{margin:0 0 .9rem;color:var(--on-color);font-size:.92rem}
 #chat-panel label{display:block;font-weight:600;font-size:.88rem;margin:.6rem 0 .25rem}
 #chat-panel input,#chat-panel textarea{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;color:var(--on-color);background:#fff;border:1px solid transparent;border-radius:.6rem;padding:.6rem .7rem;color-scheme:light}
-#chat-panel textarea{min-height:6rem;resize:vertical}
+#chat-panel textarea{min-height:7.5rem;resize:vertical}
 #chat-panel .chat-x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;color:var(--on-color);font-size:1.5rem;line-height:1;cursor:pointer}
 #chat-panel .chat-x:hover{background:rgba(122,29,48,.14)}
 #chat-panel .chat-send{margin-top:.9rem;width:100%;border:0;border-radius:999px;background:var(--granate);color:#fff;font-family:inherit;font-weight:700;font-size:1rem;padding:.9rem 1rem;cursor:pointer}
@@ -168,6 +168,8 @@ footer a{color:var(--muted)}
 .paq>div{position:relative;background:rgba(255,255,255,.08);border-radius:1.25rem;padding:1.4rem;min-width:0;display:flex;flex-direction:column}
 .paq>div.star{box-shadow:inset 0 0 0 2px var(--sol)}
 .paq h4{font:700 1.2rem var(--fd);color:var(--sol);margin:0 0 .25rem}
+.paq .paq-ir{color:inherit;text-decoration:none}
+.paq .paq-ir:hover,.paq .paq-ir:focus-visible{text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:2.5px;text-underline-offset:.22em}
 .paq p{margin:0 0 .6rem;color:var(--on-band-muted);font-size:.95rem}
 .paq .paq-w{color:var(--rosa);font-weight:600;font-size:.85rem}
 .paq .paq-x{margin:auto 0 0;padding-top:.4rem;font:800 1.45rem var(--fd);color:#fff}
