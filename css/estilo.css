@@ -211,10 +211,10 @@ footer a{color:var(--muted)}
 @media (max-width:48rem){.hero,.sobre,.reserva,.clase{grid-template-columns:1fr;gap:2rem}.emp{grid-template-columns:1fr;gap:2rem}.hero-r{padding-bottom:0}.palabra{position:relative;left:auto;width:auto;margin:-2.5rem 1rem 0}.foto{max-width:22rem}section{padding:3.5rem 0}.turno{max-width:100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .lang{display:flex;gap:.2rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.2rem}
-.lang button{border:0;background:transparent;color:var(--ink);font:600 .85rem var(--fb);padding:.3rem .85rem;border-radius:999px;cursor:pointer}
-.lang button{display:inline-flex;align-items:center;gap:.35rem}
-.lang button img{display:block;height:12px;width:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-.lang button[aria-pressed="true"]{background:var(--sol);color:var(--on-color)}
+.lang a{text-decoration:none;border:0;background:transparent;color:var(--ink);font:600 .85rem var(--fb);padding:.3rem .85rem;border-radius:999px;cursor:pointer}
+.lang a{display:inline-flex;align-items:center;gap:.35rem}
+.lang a img{display:block;height:12px;width:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.lang a[aria-current]{background:var(--sol);color:var(--on-color)}
 /* efectos al pasar el cursor: solo en lo clicable */
 .btn{transition:transform .18s ease,box-shadow .18s ease}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--granate)}
@@ -224,9 +224,9 @@ footer a{color:var(--muted)}
 .btn.sec:active{box-shadow:inset 0 0 0 2px var(--ink)}
 .contacto .btn.sec:hover{box-shadow:inset 0 0 0 2px #fff,4px 4px 0 #14241B}
 .contacto .btn.sec:active{box-shadow:inset 0 0 0 2px #fff}
-.lang button{transition:transform .15s}
-.lang button:hover{transform:translateY(-1px)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}.btn:hover,.lang button:hover{transform:none}}
+.lang a{transition:transform .15s}
+.lang a:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.btn:hover,.lang a:hover{transform:none}}
 /* decoración discreta */
 header.wrap,main{overflow-x:clip}
 .hero{position:relative}
@@ -236,7 +236,7 @@ section h2::after{content:"";display:block;width:3.25rem;height:4px;margin-top:.
 main>section{position:relative}
 /* versión móvil más compacta */
 @media (max-width:40rem){
-.lang button{padding:.4rem .7rem}.lang button img{height:14px}.lang button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lang a{padding:.4rem .7rem}.lang a img{height:14px}.lang a span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 body{font-size:1rem;line-height:1.55}
 .wrap{padding:0 1.1rem}
 nav{padding:.8rem 0;gap:.4rem 1rem}
