@@ -91,7 +91,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden
 
 /* Reservas de clases particulares: aviso al pulsar cualquier botón de reservar (una vez por visita) y calendario de Cal.com dentro de Clases */
 (function(){
-var hoy=new Date(),finOnline=new Date(2027,0,10),finBono=new Date(2027,0,16);
+var hoy=new Date(),finOnline=new Date(2027,0,11),finBono=new Date(2027,0,16);
 var caja=document.getElementById("aviso"),online=document.getElementById("av-online"),bono=document.getElementById("av-bono");
 var nota=document.getElementById("nota-online");
 if(online)online.hidden=hoy>=finOnline;

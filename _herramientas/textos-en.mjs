@@ -3,9 +3,9 @@
 const EN={
 title:"Clara Boned, Spanish teacher",
 n1:"About me",n2:"Method",n3:"What a class is like",n4:"Reviews",n5:"Booking",n6:"Companies",n7:"Contact",
-btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 9 January, classes are online only.",
-av_h:"Before you book",av_bono:"Get the voucher",av_ok:"Continue booking",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",nt:"Online-only classes from 16 Dec to 9 Jan",
-nb:"From <strong>16 December to 9 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
+btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 10 January, classes are online only.",
+av_h:"Before you book",av_bono:"Get the voucher",av_ok:"Continue booking",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",nt:"Online-only classes from 16 Dec to 10 Jan",
+nb:"From <strong>16 December to 10 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
 ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",
 h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>",
 hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"mk-link\" href=\"sobre-mi.html\"><mark class=\"mk\">qualified</mark></a> Spanish teacher.",
