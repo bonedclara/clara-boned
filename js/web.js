@@ -10,7 +10,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classLi
 /* enlaces antiguos de la web de una sola página (espanolconclara.com/#empresas, etc.) */
 (function(){
 var p=location.pathname,h=location.hash.slice(1);
-if(!h||!(p==="/"||p===""||/\/index\.html$/.test(p)))return;
+if(!h||!(p==="/"||p===""||/^\/index\.html$/.test(p)))return;
 var m={"sobre-mi":"sobre-mi.html","metodo":"clases-particulares.html#clase","clase":"clases-particulares.html#clase","opiniones":"sobre-mi.html#opiniones","reservas":"clases-particulares.html#reservar","empresas":"empresas.html","contacto":"contacto.html"};
 if(m[h])location.replace(m[h]);
 })();
@@ -22,140 +22,23 @@ const palabras=[
 ["aprovechar","Sacar el mayor partido de algo.","“Aprovecha el día, que va a llover.”","To make the most of something.","“Aprovecha el día, que va a llover.” (Make the most of the day, it’s going to rain.)"],
 ["quedar","Acordar un encuentro con alguien.","“¿Quedamos a las ocho?”","To arrange to meet someone.","“¿Quedamos a las ocho?” (Shall we meet at eight?)"]
 ];
-const EN={
-title:"Clara Boned, Spanish teacher",
-n1:"About me",n2:"Method",n3:"What a class is like",n4:"Reviews",n5:"Booking",n6:"Companies",n7:"Contact",
-btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 9 January, classes are online only.",
-av_h:"Before you book",av_bono:"Get the voucher",av_ok:"Continue booking",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",nt:"Online-only classes from 16 Dec to 9 Jan",
-nb:"From <strong>16 December to 9 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
-ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",
-h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>.",
-hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"mk-link\" href=\"sobre-mi.html\"><mark class=\"mk\">qualified</mark></a> Spanish teacher.",
-btn_priv:"Book your private class",b2:"Classes for companies",
-alt_retrato:"Clara Boned, Spanish teacher",alt_sobre:"Clara Boned smiling, wearing green glasses",alt_aula:"Clara Boned with a laptop in a training room",alt_clase:"Clara Boned with a laptop, preparing a class",
-wd:"Word of the day",wo:"Another word",
-t1b:"Qualified teacher",t1s:"Teacher training and university teaching experience",
-t2b:"Own method",t2s:"Dynamic and cultural",
-t3b:"5 years teaching Spanish",t3s:"Spanish as a foreign language",
-t4b:"University teacher",t4s:"In-person teaching in Valencia",
-s_h:"A little about me",
-s_p1:"I’m a <em class=\"cur\">qualified teacher</em>, I’ve been teaching Spanish as a foreign language for five years and I’ve created <em class=\"cur\">my own method</em>.",
-s_p2:"I currently teach Spanish as a foreign language in person at a university in Valencia, and I also help people who have just arrived in Valencia get by in Spanish, both at work and in their personal lives.",
-s_p3:"We’ll talk about your interests and practise while I teach and correct you. We’ll also chat about what’s going on in the city, so you learn grammar and vocabulary at the same time.",
-s_p4:"I understand English, so if you get stuck I can help with a word or a quick explanation. But we’ll speak <em class=\"cur\">Spanish all the time</em>, as much as possible: it’s the best way to learn.",
-c_len:"If you need support, I speak English, but in class we speak Spanish as much as possible.",
-s_b1:"See what a class is like ↓",s_b2:"What my students say",
-m_h:"My method",m_lead:"My own method,<br>designed so that learning Spanish is <mark class=\"mk\">useful from the very first class</mark>.",cp_mh:"My own method,",cp_ml:"designed so that learning Spanish<br>is <mark class=\"mk\">useful from the very first class</mark>.",
-m1h:"Dynamic",m1p:"You speak and practise from the very first minute.",
-m2h:"Tailored to you",m2p:"Classes are tailored to your goals.",
-m3h:"With cultural immersion",m3p:"A language makes more sense when you live it.",
-c_h:"What a class with Clara is like",
-c_lead:"I prepare every class with you in mind. I design a real context so that the grammar explanation comes up naturally, <em class=\"cur\">instead of basing the class on theory</em>.",
-aria_dlg:"Example dialogue",
-alt_md1:"Façade of the Central Market in Valencia",alt_md2:"Clara with her laptop, ready for an online class",c_nota:"What you just saw is my method",c_ctx:"Valencia, early November. Clara already knows her student and has planned the class to practise “ya”, “todavía no” and “ya no”. To do it, she starts from something real that you can see on the street.",
-est:"Student",
-c_exh:"What Clara explains",
-c_ya:"The action has already happened, sometimes earlier than expected. “Ya están puestas las luces.” (The lights are already up.)",
-c_tn:"The action has not happened, but it is expected to. “En mi país todavía no ponen luces.” (In my country they don’t put lights up yet.)",
-c_yn:"Something that used to happen and has stopped. “Ya no ponen luces en noviembre” means that they used to put them up before.",
-k1h:"It starts from real life",k1p:"The starting point is something you have seen or experienced in the city, not a list of exercises.",
-k2h:"Constant correction",k2p:"I correct you in the moment, without interrupting the conversation, so you keep talking.",
-k3h:"Grammar comes from mistakes",k3p:"The explanation comes up when the mistake makes it necessary, and you practise it right away.",
-o_h:"What my students say",o_nota:"★ 5 out of 5",o_lead:"Reviews from private-class students, translated into English where needed.",op1:"“Learning with her is a lot of fun because the atmosphere is relaxed and dynamic, and Clara is very creative: she always makes an effort to create games that motivate us to think.”",op2:"“She explains grammar to me and we have interesting conversations! It’s like meeting up with a friend, and at the same time I’m learning loads of things.”",op4:"“Clara teaches with empathy and joy. She shares a great deal of wisdom about the Spanish language.”",op5:"“If you want to learn Spanish, I definitely recommend Clara. Her classes are always fun and time flies before you know it.”",op6:"“Clara is great. She started teaching Spanish to our daughter. My daughter is very happy and after the classes she speaks it, sings songs and plays.”",
-r_h:"Book your class here:",
-r_lead:"Choose the day and time that suit you best. Bookings sync with my calendar, so you will only see free slots.",
-r_cb:"Choose a day and time",r_cp:"You will see my free slots instantly.",
-r1:"Pick a free slot in the calendar.",
-r2:"You will receive a confirmation email with the class details.",
-r3:"That same email explains how to pay and how to cancel.",
-pt_h:"Prices",pt_p:"Private class: €25 per hour. Each additional student pays €5 more. Companies: €50 per hour.",
-pp_h:"Payment",pp_p:"You pay after the class, by Revolut, PayPal, bank transfer or cash. The payment details come in the confirmation email.",
-pc_h:"Cancellation",pc_p:"You can cancel or reschedule your class up to 24 hours before.",
-e_h:"Spanish for companies",
-e_lead:"Spanish classes for the people your company brings to Valencia, in your office or online. When someone gets by in Spanish, they settle in faster, work better and have more reasons to stay.",
-e_q:"Your team already works in English. What they need is the Spanish of real day-to-day life in Valencia: booking a doctor’s appointment, talking to the landlord, having coffee with colleagues.",
-e1h:"Tailor-made training",e1p:"I assess your team’s level and goals and design a specific programme.",
-e2h:"Professional Spanish",e2p:"Vocabulary and workplace situations, taught within the cultural context in which they are used.",
-e3h:"Teaching experience",e3p:"Qualified teacher, with in-person university teaching in Valencia.",
-pq_h:"Packages",pq_tag:"Recommended",pq1h:"Landing in Valencia",pq1w:"1 newly arrived person",pq1p:"24 one-to-one 60-min classes over 3 months. Spanish for everyday life: the doctor, housing, paperwork and social life.",pq1x:"€1,200 <small>for 3 months</small>",pq2h:"International team",pq2w:"Groups of 3 to 6 people",pq2p:"Two 60-min classes a week for 3 months, grouped by level, in your office or online.",pq2x:"€1,200 <small>per group per quarter</small>",pq3h:"Spanish for work",pq3w:"B1 level or above",pq3p:"Meetings, emails, client calls and the vocabulary of your sector.",pq3x:"€500 <small>10-hour pack</small>",pq4h:"“Surviving Valencia” workshop",pq4w:"Onboarding and events, up to 25 people",pq4p:"2 hours of useful phrases and cultural tips for the first days in the city.",pq4x:"from €150 <small>per workshop</small>",pq_inc:"Always includes a level test, a tailored plan, a progress report for HR and a certificate of attendance. Base rate: €50 per hour. Ask your payroll advisor whether it can be funded with your FUNDAE training credit.",e_cal:"Book a 20-min call",e_btn:"Request a proposal",
-e_href:"mailto:hola@espanolconclara.com?subject=Spanish%20training%20for%20companies",
-ct_h:"Contact",ct_p:"Tell me what you need and I’ll reply with a plan.",ct_b1:"Send an email",
-ig_h:"Follow me on Instagram",ig_p:"Useful phrases, words of the day and Valencian culture to practise every week.",ig1e:"Spanish in Valencia",ig1t:"5 phrases you’ll use this week",ig1a:"¿Me pones un café con leche?",ig1b:"¿Qué me recomiendas?",ig2e:"Word of the day",ig2d:"The time you spend at the table, chatting, after a meal.",ig3e:"Spanish for companies",ig3t:"Your international team speaks Spanish",ig3c:"Own method",
-ig1c:"Your first week in Valencia, in 5 phrases. Save it and practise. #learnspanish",ig2c:"Word of the day: sobremesa. Did you know it? #spanishculture",ig3cap:"What’s your personality in Spanish? #learnspanish",
-ch_fab:"Any questions?",ch_close:"Close",ch_h:"Have a question?",ch_p:"Write to me and I’ll reply as soon as I can.",ch_n:"Name",ch_e:"Your email",ch_m:"Message",ch_s:"Send message",ch_note:"I’ll only use your details to reply to you.",
-f1:"© 2026 Clara Boned. Spanish classes.",f_lema:"Spanish classes online and in Valencia,<br>at your own pace and for real life.",f_c1:"Classes",f_cp:"Private classes",f_res:"Book a class",f_c2:"Get to know me",f_op:"Reviews",f_c3:"Write to me",f2:"Legal notice",f3:"Privacy policy"
-};
-Object.assign(EN,{
-skip:"Skip to content",menu:"Menu",
-n_inicio:"Home",n_clases:"Classes",n_empresas:"Companies",n_cultura:"Culture",n_recursos:"Resources",n_sobre:"About me",n_contacto:"Contact",
-i_sv_h:"For you or for your company?",i_sv_lead:"I work with two kinds of students: people who live in Valencia and companies bringing over their international team.",
-i_p_etq:"For you",i_p_h:"Private classes",i_p_p:"For foreigners of all levels who want to get by better in their daily life.",i_p_l1:"Newcomers, residents, students and families",i_p_l2:"In person in Valencia or online",i_p_l3:"€25 per hour",i_p_l4:"Extra student: +€5 per hour",i_p_b1:"Book a class",i_p_b2:"See private classes",
-i_e_etq:"For your company",i_e_h:"Spanish for companies",i_e_p:"For companies bringing in international talent who want their team to communicate with confidence.",i_e_l1:"One-to-one and small-group classes",i_e_l2:"In your office or online, on your schedule",i_e_l3:"Progress report for HR",i_e_l4:"<a class=\"enlace-fino\" href=\"empresas.html#paquetes\">4 programmes</a> or one-off sessions at €50",i_e_l5:"Eligible for FUNDAE funding",i_e_b1:"Request information",sv_tog:"Show more",i_e_b2:"See Spanish for companies",
-i_en_h:"A method that works",i_en_voz:"“you learn without even noticing”",i_en_p1:"You learn Spanish to communicate in real situations.",i_en_p2:"And along the way you get to know the local culture better: the customs, the expressions and the way people speak in Valencia.",i_en_b:"Discover my method",i_ops:"See more reviews",
-i_m_h:"Valencia, outside the classroom too",i_m1h:"Spanish and culture in Valencia",i_m1p:"Classes outside the classroom: we practise in cafés, markets and shops, and walk around the city speaking Spanish.",i_m1a:"See how they work →",i_m2h:"Just arrived in Valencia?",i_m2p:"A short guide to paperwork, housing, transport, daily life and tips for learning Spanish in the city.",i_m2a:"See resources for living in Valencia →",
-cp_k:"Private classes",cp_h1:"Spanish classes <span class=\"nw\"><span class=\"hl-sol\">online</span> <span class=\"hl-rosa\">in Valencia</span></span>",cp_lead:"For foreigners of all levels. You learn the Spanish you need to get by in your daily life, at your own pace and with someone who knows you.",cp_b2:"What a class is like",cp_f1:"In person in Valencia",cp_f2:"Online",cp_f3:"At your own pace",alt_cp_aula:"Bright classroom in Valencia",alt_cp_online:"Clara Boned with a laptop",alt_cp_aula2:"Classroom in Valencia",
-cp_pq_h:"Who are they for?",cp_pq1h:"If you’ve just arrived",cp_pq1p:"To start getting around the city with confidence: the doctor, the bank, the landlord or the supermarket.",cp_pq2h:"If you already live here",cp_pq2p:"To take the next step: understand conversations better, gain fluency and stop switching to English.",cp_pq3h:"Students and families",cp_pq3p:"For students who want to make the most of their stay, and for families, children included, who want to learn together.",
-cp_md_h:"Formats",cp_md_lead:"Choose how you want to learn. Whatever the format, the content is tailored to you.",cp_md_res:"Book",cp_pol1:"in Valencia",cp_pol2:"online",cp_ch1:"60 min",cp_ch2:"Café or your home",cp_ch3:"Google Meet",cp_md_nota:"<b>More people?</b> As a couple, with family or friends: each extra student pays just €5 more per hour.",cp_md1h:"In person in Valencia",cp_md1p:"In-person 60-minute classes in Valencia, over a good coffee or at your home.",cp_md2h:"Online",cp_md2p:"60-minute classes on Google Meet, wherever you are. Ideal if you travel, live far from the centre or haven’t arrived in Valencia yet.",cp_md3h:"With more people",cp_md3p:"Want to learn as a couple, as a family or with friends? Each additional student pays only €5 more per hour.",cp_md_a:"Fancy learning outside the classroom? See the classes around Valencia →",
-cp_ce_h:"How to start",cp_fu_b:"Fancy learning on a walk around Valencia or in a particular place?",cp_fu_s:"I prepare routes for learning Spanish in specific places: a museum you want to visit, doing the shopping, walking your dog or going to the gym.",cp_fu_btn:"Classes around Valencia →",cp_dudas:"Any questions?<br><a href=\"contacto.html\" data-open-chat>Write to me</a> and we’ll see what you need.",
-ep_k:"Spanish for companies",ep_h1:"Spanish for international teams",ep_lead:"Spanish classes for the people your company brings to Valencia, in your office or online. So they settle into the team and the city faster.",
-ep_pq_h:"Onboarding doesn’t end at the office",ep_pq_lead:"From the first email to a local client to the first coffee with colleagues: I prepare your team to use Spanish inside and outside the office.",ep_pq1h:"They settle in faster",ep_pq1p:"They understand what’s going on around them, in the office and outside it, and stop depending on others for the basics.",ep_pq2h:"They work better",ep_pq2p:"They communicate more confidently with local colleagues, suppliers and clients.",ep_pq3h:"They have more reasons to stay",ep_pq3p:"People who feel at home in Valencia are keener to stay with the company and in the city.",
-ep_f_h:"What the training is like",ep_f_lead:"Programmes adapted to each team’s level, needs and schedule.",ep_f2h:"One-to-one or small groups",ep_f2p:"One-to-one classes or small groups, grouped by level, so everyone gets to speak.",ep_f3h:"Schedules that fit",ep_f3p:"In your office or online, at the time that least disrupts your work.",ep_f5h:"Language and culture, together",ep_f5p:"They learn how people really speak in Valencia: the timetables, the customs and what textbooks leave out.",
-ep_pk_h:"Programmes and prices",ep_pk_lead:"Four programmes available.<br>If you need something different, I’ll prepare a <a class=\"enlace-fino\" href=\"contacto.html\" data-open-chat>tailor-made proposal</a>.",pq_inc2:"Always includes a level test, a tailored plan, a progress report for HR and a certificate of attendance. Schedules that fit your work and a dynamic, practical method with cultural immersion.",
-ep_ct_h:"From the first call to the first class",ep_ct1b:"20-minute call",ep_ct1s:"You tell me how many people there are, their level and what you need.",ep_ct2b:"Proposal",ep_ct2s:"I send you a plan with format, schedule and budget.",ep_ct3b:"Level test",ep_ct3s:"Each person takes a test and gets an adapted plan.",ep_ct4b:"Classes and follow-up",ep_ct4s:"Progress report for HR halfway through and at the end, plus a certificate of attendance.",
-ep_f1_fundae:"FUNDAE-eligible",ep_fu2:"I provide the invoice, attendance sheets and course programme.",ep_f6h:"Professional Spanish and culture",ep_f6p:"Workplace vocabulary and how people really speak in Valencia: customs, timetables and what textbooks leave out.",ep_f7h:"A dynamic, practical method",ep_f7p:"They speak from the very first class, with real situations from their daily lives.",ep_b_prog:"See programmes and prices",ep_pk_suelta:"<b>One-off sessions</b> €50 per hour,<br>no fixed programme.",i_p_l6:"Preparation for official exams",i_p_l5:"Or a <a class=\"enlace-fino g\" href=\"espanol-y-cultura-valencia.html\">class out and about</a>: a walk around Valencia or an activity of your choice",ig_puente:"and outside class, we keep learning",ep_fu_h:"Subsidised training?",ep_fu_p:"Ask your payroll advisor whether these classes can be paid for with your company’s FUNDAE training credit. I provide the invoice, attendance sheets and course programme.",
-ep_q_h:"Who teaches the classes",ep_q_p1:"I’m Clara Boned, a qualified teacher of Spanish as a foreign language, with in-person university teaching in Valencia.",ep_q_p2:"I’ve studied and lived in more than 5 countries: I know what it’s like to start from scratch in another language.",ep_q_a:"More about me",
-ep_cta_h:"Do you run HR or an international team?",ep_cta_p:"Let’s talk for 20 minutes and see what your team needs. If you prefer, write to me with the number of people, their approximate level and your schedules, and I’ll send you a proposal with a quote.",ep_cta_b2:"Request a proposal by email",
-vc_k:"Spanish and culture in Valencia",vc_h1:"The city is <span class=\"hl\">your classroom</span> too",vc_lead:"Some classes leave the classroom. We practise Spanish where you will really use it: in a café, at the market, in a shop or walking around the neighbourhood.",vc_b1:"I want a class around Valencia",vc_b2:"Valencian expressions",
-vc_fa_h:"Classes outside the classroom",vc_fa_lead:"Everyday situations turned into real practice, with your teacher beside you to help and correct you.",vc_fa1h:"At the café",vc_fa1p:"Order like a local, understand the menu and chat with the waiter. Cortado, café con leche or an almuerzo?",vc_fa2h:"At the market",vc_fa2p:"Ask for prices, order by the kilo or by the piece, and discover produce from the Valencian huerta.",vc_fa3h:"In shops",vc_fa3p:"Try something on, exchange a purchase, explain what you need at the pharmacy or the hardware shop.",vc_fa4h:"City walks",vc_fa4p:"Walks through neighbourhoods like Ciutat Vella, Ruzafa or Cabanyal, talking about their history, their festivals and daily life.",
-vc_cf_h:"How it works",vc_cf1b:"We prepare",vc_cf1s:"Before going out, we work on the vocabulary and phrases you will need.",vc_cf2b:"We go out",vc_cf2s:"You use them in a real situation. I’m with you to help if you get stuck.",vc_cf3b:"We review",vc_cf3s:"We talk about what happened, correct mistakes and note down new expressions.",vc_cf_p:"These classes are for individuals and also for company teams: the <a href=\"empresas.html#paquetes\">“Surviving Valencia”</a> workshop is perfect for a new hire’s first days.",
-vc_ex_h:"Valencian expressions and customs",vc_ex_lead:"What the textbooks leave out and you’ll hear from day one.",vc_ex1:"The most Valencian word: to get someone’s attention, to show surprise, or both at once. “¡Che, qué calor hace hoy!” (Wow, it’s hot today!)",vc_ex2t:"El almuerzo",vc_ex2:"In Valencia, almuerzo is a mid-morning break: a sandwich, something to nibble and a coffee. In Valencian, l’esmorzar.",vc_ex3t:"La sobremesa",vc_ex3:"The time you spend chatting at the table after a meal. Sometimes it lasts longer than the meal.",vc_ex4t:"Horchata and fartons",vc_ex4:"Horchata is made from tiger nuts grown in the huerta, especially in Alboraya. Drink it ice-cold, with fartons for dipping.",vc_ex5t:"Paella: careful!",vc_ex5:"Valencian paella has chicken, rabbit, green beans and garrofó (a large white bean). No seafood. And the crispy layer at the bottom is the socarrat.",vc_ex6t:"Fallas and the cremà",vc_ex6:"In March the city fills with giant monuments that are burned on the night of the 19th. They have been UNESCO Intangible Heritage since 2016.",vc_ex7t:"Timetables",vc_ex7:"Lunch is around two and dinner from nine. Meeting “after lunch” can mean four o’clock.",vc_ex8t:"Two kisses",vc_ex8:"When you meet someone in an informal setting, people usually greet with two kisses. At work, a handshake is better.",
-vc_cta_h:"Shall we go out and practise?",vc_cta_p:"Write to me, tell me your level and what you’d like to practise, and we’ll organise your class around Valencia.",vc_cta_b1:"Write to me",vc_cta_b2:"See private classes",
-rc_k:"Resources for living in Valencia",rc_h1:"Your little guide to settling in Valencia",rc_lead:"Practical information and recommendations for people who have just arrived or are planning their move. I keep adding to this guide with what my students ask me.",rc_i1:"Paperwork",rc_i2:"Housing",rc_i3:"Transport",rc_i4:"Live Valencia",rc_i5:"Learning Spanish",
-rc_d_tag:"Recommended service",rc_d_h:"Moving to Valencia?",rc_d_p:"If you’ve just arrived or are planning your move, you can count on ValenciaMove, relocation specialists for expats, to help you settle into the city.",rc_d_b:"See ValenciaMove’s relocation services",
-rc_t_h:"Paperwork",rc_t_p:"The papers for your first weeks. Always check the official website before you go.",rc_t1h:"Register your address",rc_t1p:"Register your address at the town hall. You need it for almost everything: do it early.",rc_t1w:"<b>Say:</b> «Quiero pedir cita para empadronarme» (I’d like an appointment to register).",rc_t1a:"Valencia City Council →",rc_t2h:"Get your NIE or TIE",rc_t2p:"Your foreigner ID number. The document depends on your country. By appointment.",rc_t2w:"<b>Key phrase:</b> cita previa de extranjería (immigration appointment).",rc_t2a:"Immigration appointments →",rc_t3h:"Get your health card (SIP)",rc_t3p:"To use public healthcare. Ask for it at your health centre.",rc_t3w:"<b>Say:</b> «Vengo a pedir la tarjeta SIP» (I’m here to apply for the SIP card).",rc_t3a:"Regional Health Department →",
-rc_v_h:"Housing",rc_v_p:"Finding a home comes first.",rc_v1h:"Moving to Valencia?",rc_v1p:"ValenciaMove helps you with housing, paperwork and settling in.",rc_v1a:"See ValenciaMove",rc_v2h:"Learn the rental vocabulary",rc_v2p:"Understand these words before you sign.",rc_v2w:"<b>fianza</b> (deposit) · <b>casero</b> (landlord) · <b>gastos incluidos</b> (bills included) · <b>contrato</b> (contract) · <b>inmobiliaria</b> (estate agency)",rc_v3h:"Choose a neighbourhood",rc_v3p:"Ruzafa, El Carmen, Benimaclet or Cabanyal: take a walk around each before deciding.",rc_v3a:"City walks →",
-rc_m_h:"Transport",rc_m_p:"It’s flat: bike, bus or metro.",rc_m0h:"Register your card with EMT",rc_m0p:"Add your bank card (or phone) on the EMT website and pay for the bus with it. Each trip costs the lowest fare, currently about €0.50, and from your 41st trip of the month it’s free.",rc_m0a:"How MovimEMT works →",rc_m1p:"City buses. Download the «EMT Valencia» app to see live how many minutes until the next bus at your stop.",rc_m1a:"EMT Valencia →",rc_m2p:"Metro and tram, also to the airport and the beach. The «Metrovalencia oficial» app shows the next trains live.",rc_m2a:"Metrovalencia →",rc_m3p:"Public bikes with stations all over the city.",rc_m3a:"Valenbisi →",
-rc_vi_h:"Live Valencia",rc_vi_p:"To feel at home sooner.",rc_vi1h:"Shop at the market",rc_vi1p:"Mercado Central, Ruzafa or Cabanyal: fresh produce and plenty of Spanish practice.",rc_vi2h:"Check what’s on",rc_vi2p:"Festivals, exhibitions and concerts every week.",rc_vi2a:"Visit Valencia →",rc_vi3h:"Discover the customs",rc_vi3p:"Almuerzo, sobremesa, Fallas… I explain it all on my culture page.",rc_vi3a:"Spanish and culture in Valencia →",
-rc_a_h:"Resources to learn Spanish",rc_a_p:"Practise every day, in and out of class.",rc_a1h:"Order in Spanish",rc_a1p:"At the bar, the bakery or the market. Even if they answer in English.",rc_a2h:"Switch your phone to Spanish",rc_a2p:"You learn everyday vocabulary without noticing.",rc_a3h:"Follow me on Instagram",rc_a3p:"Useful phrases, words of the day and Valencian culture.",rc_a4h:"Book a class",rc_a4p:"Tailor-made classes to progress faster.",rc_a4a:"Private classes",rc_a5h:"Play and learn",rc_a5p:"A video game made in Valencia with local stories. You listen, speak and pick up street expressions. The first chapter is free.",rc_a5a:"Play for free",rc_a6h:"Listen to my podcast",rc_a6p:"Michael and I chat on Good Roll Podcast: real Spanish and English.",rc_a6a:"Listen on YouTube",rc_fr_s:"Useful phrases",rc_fr_ss:"6 phrases for when your mind goes blank",rc_fr_k:"Save these",rc_fr_h:"Phrases for when your mind <em>goes blank.</em>",rc_fr_p:"For your first weeks in Valencia: at the bar, at work or with your neighbours. Say them out loud a couple of times and keep them handy.",rc_pv_j:"Chapter 1 · free",
-rc_av_q:"Are you a professional or a company helping newcomers to Valencia and think your resource fits here?",rc_av_n:"I only recommend what can really be useful to my students.",rc_av_b:"Write to me",
-s_b1b:"See what a class is like",sm_ex_h:"Experience and training",sm_ex4b:"International experience",sm_ex4s:"I’ve studied and lived in more than 5 countries",
-sm_mo_h:"Why I teach Spanish",sm_mo_k:"My method",sm_mo_voz:"Spanish from the very first minute.",sm_mo_p:"Dynamic classes, tailored to you, with cultural immersion.",sm_mo_a:"My method",sm_mo_p1:"I’ve lived and worked in other countries, so I know what it’s like to <em class=\"cur\">start from scratch</em> in another language: not understanding the doctor, not knowing how to ask for something in a shop, or being left out of the conversation.",sm_mo_p2:"That’s why my classes focus on the Spanish you really need to <em class=\"cur\">feel at home in Valencia</em>. What I enjoy most is watching my students <em class=\"cur\">gain confidence</em> and start enjoying the city in Spanish.",sm_mo1h:"My method, in one sentence",sm_mo1p:"Dynamic classes, tailored to you, with cultural immersion. <a class=\"explica\" href=\"clases-particulares.html#clase\">Here’s how it works <span aria-hidden=\"true\">→</span></a>",sm_cta_h:"Shall we start?",
-ct_h1:"Shall we talk?",ct_p_h:"Private classes",ct_m1:"Book a class →",ct_e_h:"Companies",ct_m2:"20-minute call →",ct_o_h:"You can also find me here",ct_seg:"Follow",ct_li:"Spanish for companies",ct_o1:"Email"
-});
-
-let lang="es",i=0,TITLE_ES=null;
+/* idioma: cada versión es una página (/ en español, /en/ en inglés); el botón ES/EN lleva de una a otra y recuerda la elección */
+const enIngles=document.documentElement.lang==="en";
+let i=0;
 function pintaPalabra(){
-const p=palabras[i],en=lang==="en";
+const p=palabras[i];
 if(!document.getElementById("w-palabra"))return;
 document.getElementById("w-palabra").textContent=p[0];
-document.getElementById("w-def").textContent=en?p[3]:p[1];
-document.getElementById("w-ej").textContent=en?p[4]:p[2];
+document.getElementById("w-def").textContent=enIngles?p[3]:p[1];
+document.getElementById("w-ej").textContent=enIngles?p[4]:p[2];
 }
-function setLang(l){
-lang=l;
-const en=l==="en";
-document.documentElement.lang=l;
-document.querySelectorAll("[data-i]").forEach(el=>{if(el.dataset.es===undefined)el.dataset.es=el.innerHTML;el.innerHTML=en?EN[el.dataset.i]:el.dataset.es;});
-document.querySelectorAll("[data-i-alt]").forEach(el=>{if(el.dataset.esAlt===undefined)el.dataset.esAlt=el.alt;el.alt=en?EN[el.dataset.iAlt]:el.dataset.esAlt;});
-document.querySelectorAll("[data-i-aria]").forEach(el=>{if(el.dataset.esAria===undefined)el.dataset.esAria=el.getAttribute("aria-label");el.setAttribute("aria-label",en?EN[el.dataset.iAria]:el.dataset.esAria);});
-document.querySelectorAll("[data-i-href]").forEach(el=>{if(el.dataset.esHref===undefined)el.dataset.esHref=el.getAttribute("href");el.setAttribute("href",en?EN[el.dataset.iHref]:el.dataset.esHref);});
-if(TITLE_ES===null)TITLE_ES=document.title;
-document.title=en?(document.documentElement.dataset.titleEn||EN.title):TITLE_ES;
-document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
 pintaPalabra();
-try{localStorage.setItem("lang",l);}catch(e){}
-}
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+document.querySelectorAll(".lang a").forEach(a=>a.addEventListener("click",()=>{
+try{localStorage.setItem("lang",a.dataset.lang)}catch(e){}
+a.href=a.href.split("#")[0]+location.hash;
+}));
 var wOtra=document.getElementById("w-otra");
 if(wOtra)wOtra.addEventListener("click",()=>{i=(i+1)%palabras.length;pintaPalabra();});
-let inicial="es";
-try{
-const g=localStorage.getItem("lang");
-if(g==="en"||g==="es")inicial=g;
-/* español también para navegadores en catalán/valenciano, gallego y euskera; el resto, en inglés */
-else if(navigator.language&&!/^(es|ca|gl|eu)\b/i.test(navigator.language))inicial="en";
-}catch(e){}
-if(inicial==="en")setLang("en");
 
 (function(){
 var fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel"),form=document.getElementById("chat-form"),st=document.getElementById("chat-status"),btn=document.getElementById("chat-send");
@@ -204,7 +87,6 @@ document.querySelectorAll("[data-legal]").forEach(function(a){a.addEventListener
 document.getElementById("legal-x").addEventListener("click",close);
 box.addEventListener("click",function(e){if(e.target===box)close()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden)close()});
-document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){if(!box.hidden)setTimeout(render,0)})});
 })();
 
 /* Reservas de clases particulares: aviso al pulsar cualquier botón de reservar (una vez por visita) y calendario de Cal.com dentro de Clases */
@@ -270,7 +152,7 @@ document.addEventListener("click",function(e){
 if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
 var a=e.target.closest&&e.target.closest("a[href]");if(!a||a.id==="agenda-link")return;
 var h=a.getAttribute("href"),cal=h.match(/cal\.com\/clara-boned-7xeten\/clase-individual(-online)?$/);
-if(!cal&&!/(^|\/)clases-particulares\.html#reservar$|^#reservar$/.test(h))return;
+if(!cal&&!/(^|\/)(clases-particulares|private-spanish-classes)\.html#reservar$|^#reservar$/.test(h))return;
 var hacer;
 if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};
 else if(cal)hacer=function(){window.open(a.href,"_blank","noopener")};
