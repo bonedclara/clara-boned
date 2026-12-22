@@ -26,9 +26,9 @@ const EN={
 title:"Clara Boned, Spanish teacher",
 n1:"About me",n2:"Method",n3:"What a class is like",n4:"Reviews",n5:"Booking",n6:"Companies",n7:"Contact",
 btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 9 January, classes are online only.",
-nt:"Online-only classes from 16 Dec to 9 Jan",
-nb:"From <strong>16 December to 9 January</strong> I will teach <strong>online only</strong>, via Google Meet. If you usually come to in-person classes, you can book your online class here.",
-ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",bg:"Message me on Instagram",bc:"Send me a message",
+av_h:"Before you book",av_pide:"Would you like it?",av_o:"or",av_ok:"Continue booking",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",nt:"Online-only classes from 16 Dec to 9 Jan",
+nb:"From <strong>16 December to 9 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
+ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",bg:"Message me on Instagram",bc:"through the website",
 h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>.",
 hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"mk-link\" href=\"sobre-mi.html\"><mark class=\"mk\">qualified</mark></a> Spanish teacher.",
 btn_priv:"Book your private class",b2:"Classes for companies",
@@ -194,7 +194,7 @@ if(m&&(!m.value.trim()||m.value===m.dataset.auto))m.value=m.dataset.auto=documen
 if(p.hidden)f.click()});
 
 (function(){
-var D={"es": {"a": "<h2>Aviso legal</h2>\n<p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>\n<ul><li><b>Titular:</b> Clara Boned</li><li><b>NIF:</b> 48414847P</li><li><b>Domicilio:</b> Valencia, España</li><li><b>Correo electrónico:</b> hola@espanolconclara.com</li><li><b>Sitio web:</b> espanolconclara.com</li></ul>\n<h3>Objeto</h3><p>Este sitio presenta los servicios de clases particulares y de formación de español como lengua extranjera de Clara Boned, y permite contactar con ella.</p>\n<h3>Propiedad intelectual</h3><p>Los textos, el diseño, las imágenes y el método de enseñanza que aparecen en esta web son de Clara Boned, salvo que se indique lo contrario. Queda prohibida su reproducción, distribución o uso comercial sin autorización previa y por escrito. Las opiniones de alumnos se publican con su consentimiento.</p>\n<h3>Responsabilidad</h3><p>La titular se esfuerza por mantener la información actualizada, pero no garantiza que esté libre de errores. No se responsabiliza del contenido de webs de terceros enlazadas desde este sitio (por ejemplo, Instagram).</p>\n<h3>Legislación aplicable</h3><p>Este aviso se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la normativa vigente.</p>", "p": "<h2>Política de privacidad</h2>\n<p>Tu privacidad importa. Aquí te explico qué datos trato y para qué, conforme al Reglamento (UE) 2016/679 (RGPD) y a la Ley Orgánica 3/2018 (LOPDGDD).</p>\n<h3>Responsable</h3><p>Clara Boned · NIF 48414847P · Valencia, España · hola@espanolconclara.com</p>\n<h3>Qué datos trato y para qué</h3>\n<ul><li><b>Formulario «¿Tienes dudas?» y correo electrónico:</b> nombre, correo y mensaje, para responder a tu consulta.</li><li><b>Reserva de clases:</b> los datos que facilites al reservar o escribirme, para gestionar las clases.</li></ul>\n<h3>Base jurídica</h3><p>Tu consentimiento (art. 6.1.a RGPD) al enviarme el mensaje, y la aplicación de medidas precontractuales a petición tuya (art. 6.1.b) cuando solicitas información o clases.</p>\n<h3>Conservación</h3><p>Conservo los datos el tiempo necesario para atender tu consulta y, si hay relación de clases, mientras dure y durante los plazos legales aplicables.</p>\n<h3>Destinatarios</h3><p>No cedo tus datos a terceros salvo obligación legal. Para enviar los mensajes del formulario uso el servicio FormSubmit.co, y recibo los correos en Gmail (Google). El sitio se aloja en GitHub Pages y utiliza Google Fonts, por lo que estos proveedores pueden ver tu dirección IP al cargar la página. Algunos de estos proveedores están fuera de la UE y operan con garantías adecuadas (cláusulas contractuales tipo).</p>\n<h3>Cookies y almacenamiento</h3><p>Esta web no usa cookies de seguimiento ni de publicidad. Solo guarda en tu navegador tus preferencias de idioma y de tema (claro/oscuro), que no se envían a ningún servidor.</p>\n<h3>Tus derechos</h3><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a hola@espanolconclara.com. Si consideras que no se han respetado, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>"}, "en": {"a": "<h2>Legal notice</h2>\n<p>In accordance with Spanish Law 34/2002 on Information Society Services (LSSI-CE), the owner of this website is:</p>\n<ul><li><b>Owner:</b> Clara Boned</li><li><b>Tax ID (NIF):</b> 48414847P</li><li><b>Address:</b> Valencia, Spain</li><li><b>Email:</b> hola@espanolconclara.com</li><li><b>Website:</b> espanolconclara.com</li></ul>\n<h3>Purpose</h3><p>This site presents Clara Boned’s private Spanish classes and Spanish training for companies, and lets you get in touch with her.</p>\n<h3>Intellectual property</h3><p>The texts, design, images and teaching method on this website belong to Clara Boned unless stated otherwise. Reproduction, distribution or commercial use without prior written permission is not allowed. Student reviews are published with their consent.</p>\n<h3>Liability</h3><p>The owner works to keep the information up to date but does not guarantee it is error-free, and is not responsible for the content of third-party sites linked from here (for example, Instagram).</p>\n<h3>Applicable law</h3><p>This notice is governed by Spanish law. Any dispute will be submitted to the competent courts under current regulations.</p>", "p": "<h2>Privacy policy</h2>\n<p>Your privacy matters. Here is what data I process and why, under the EU General Data Protection Regulation (GDPR) and Spanish Organic Law 3/2018.</p>\n<h3>Controller</h3><p>Clara Boned · NIF 48414847P · Valencia, Spain · hola@espanolconclara.com</p>\n<h3>What data and why</h3>\n<ul><li><b>“Any questions?” form and email:</b> name, email and message, to reply to your enquiry.</li><li><b>Class bookings:</b> the details you provide when booking or writing to me, to manage the classes.</li></ul>\n<h3>Legal basis</h3><p>Your consent (Art. 6.1.a GDPR) when you send me a message, and pre-contractual steps at your request (Art. 6.1.b) when you ask for information or classes.</p>\n<h3>Retention</h3><p>I keep your data for as long as needed to handle your enquiry and, if we have classes together, for the duration of that relationship and the applicable legal periods.</p>\n<h3>Recipients</h3><p>I do not share your data with third parties except where legally required. Form messages are sent through FormSubmit.co and received in Gmail (Google). The site is hosted on GitHub Pages and uses Google Fonts, so these providers may see your IP address when the page loads. Some providers are outside the EU and operate with appropriate safeguards (standard contractual clauses).</p>\n<h3>Cookies and storage</h3><p>This website uses no tracking or advertising cookies. It only stores your language and theme (light/dark) preferences in your browser, and these are not sent to any server.</p>\n<h3>Your rights</h3><p>You may exercise your rights of access, rectification, erasure, objection, restriction and portability by writing to hola@espanolconclara.com. If you believe they have not been respected, you can complain to the Spanish Data Protection Agency (aepd.es).</p>"}};
+var D={"es": {"a": "<h2>Aviso legal</h2>\n<p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>\n<ul><li><b>Titular:</b> Clara Boned</li><li><b>NIF:</b> 48414847P</li><li><b>Domicilio:</b> Valencia, España</li><li><b>Correo electrónico:</b> hola@espanolconclara.com</li><li><b>Sitio web:</b> espanolconclara.com</li></ul>\n<h3>Objeto</h3><p>Este sitio presenta los servicios de clases particulares y de formación de español como lengua extranjera de Clara Boned, y permite contactar con ella.</p>\n<h3>Propiedad intelectual</h3><p>Los textos, el diseño, las imágenes y el método de enseñanza que aparecen en esta web son de Clara Boned, salvo que se indique lo contrario. Queda prohibida su reproducción, distribución o uso comercial sin autorización previa y por escrito. Las opiniones de alumnos se publican con su consentimiento.</p>\n<h3>Responsabilidad</h3><p>La titular se esfuerza por mantener la información actualizada, pero no garantiza que esté libre de errores. No se responsabiliza del contenido de webs de terceros enlazadas desde este sitio (por ejemplo, Instagram).</p>\n<h3>Legislación aplicable</h3><p>Este aviso se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la normativa vigente.</p>", "p": "<h2>Política de privacidad</h2>\n<p>Tu privacidad importa. Aquí te explico qué datos trato y para qué, conforme al Reglamento (UE) 2016/679 (RGPD) y a la Ley Orgánica 3/2018 (LOPDGDD).</p>\n<h3>Responsable</h3><p>Clara Boned · NIF 48414847P · Valencia, España · hola@espanolconclara.com</p>\n<h3>Qué datos trato y para qué</h3>\n<ul><li><b>Formulario «¿Tienes dudas?» y correo electrónico:</b> nombre, correo y mensaje, para responder a tu consulta.</li><li><b>Reserva de clases:</b> los datos que facilites al reservar o escribirme, para gestionar las clases.</li></ul>\n<h3>Base jurídica</h3><p>Tu consentimiento (art. 6.1.a RGPD) al enviarme el mensaje, y la aplicación de medidas precontractuales a petición tuya (art. 6.1.b) cuando solicitas información o clases.</p>\n<h3>Conservación</h3><p>Conservo los datos el tiempo necesario para atender tu consulta y, si hay relación de clases, mientras dure y durante los plazos legales aplicables.</p>\n<h3>Destinatarios</h3><p>No cedo tus datos a terceros salvo obligación legal. Las reservas se hacen con el calendario de Cal.com, que se carga dentro de la página de Clases. Para enviar los mensajes del formulario uso el servicio FormSubmit.co, y recibo los correos en Gmail (Google). El sitio se aloja en GitHub Pages y utiliza Google Fonts, por lo que estos proveedores pueden ver tu dirección IP al cargar la página. Algunos de estos proveedores están fuera de la UE y operan con garantías adecuadas (cláusulas contractuales tipo).</p>\n<h3>Cookies y almacenamiento</h3><p>Esta web no usa cookies de seguimiento ni de publicidad. Solo guarda en tu navegador tus preferencias de idioma y de tema (claro/oscuro), que no se envían a ningún servidor.</p>\n<h3>Tus derechos</h3><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a hola@espanolconclara.com. Si consideras que no se han respetado, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>"}, "en": {"a": "<h2>Legal notice</h2>\n<p>In accordance with Spanish Law 34/2002 on Information Society Services (LSSI-CE), the owner of this website is:</p>\n<ul><li><b>Owner:</b> Clara Boned</li><li><b>Tax ID (NIF):</b> 48414847P</li><li><b>Address:</b> Valencia, Spain</li><li><b>Email:</b> hola@espanolconclara.com</li><li><b>Website:</b> espanolconclara.com</li></ul>\n<h3>Purpose</h3><p>This site presents Clara Boned’s private Spanish classes and Spanish training for companies, and lets you get in touch with her.</p>\n<h3>Intellectual property</h3><p>The texts, design, images and teaching method on this website belong to Clara Boned unless stated otherwise. Reproduction, distribution or commercial use without prior written permission is not allowed. Student reviews are published with their consent.</p>\n<h3>Liability</h3><p>The owner works to keep the information up to date but does not guarantee it is error-free, and is not responsible for the content of third-party sites linked from here (for example, Instagram).</p>\n<h3>Applicable law</h3><p>This notice is governed by Spanish law. Any dispute will be submitted to the competent courts under current regulations.</p>", "p": "<h2>Privacy policy</h2>\n<p>Your privacy matters. Here is what data I process and why, under the EU General Data Protection Regulation (GDPR) and Spanish Organic Law 3/2018.</p>\n<h3>Controller</h3><p>Clara Boned · NIF 48414847P · Valencia, Spain · hola@espanolconclara.com</p>\n<h3>What data and why</h3>\n<ul><li><b>“Any questions?” form and email:</b> name, email and message, to reply to your enquiry.</li><li><b>Class bookings:</b> the details you provide when booking or writing to me, to manage the classes.</li></ul>\n<h3>Legal basis</h3><p>Your consent (Art. 6.1.a GDPR) when you send me a message, and pre-contractual steps at your request (Art. 6.1.b) when you ask for information or classes.</p>\n<h3>Retention</h3><p>I keep your data for as long as needed to handle your enquiry and, if we have classes together, for the duration of that relationship and the applicable legal periods.</p>\n<h3>Recipients</h3><p>I do not share your data with third parties except where legally required. Bookings are made with the Cal.com calendar, which loads inside the Classes page. Form messages are sent through FormSubmit.co and received in Gmail (Google). The site is hosted on GitHub Pages and uses Google Fonts, so these providers may see your IP address when the page loads. Some providers are outside the EU and operate with appropriate safeguards (standard contractual clauses).</p>\n<h3>Cookies and storage</h3><p>This website uses no tracking or advertising cookies. It only stores your language and theme (light/dark) preferences in your browser, and these are not sent to any server.</p>\n<h3>Your rights</h3><p>You may exercise your rights of access, rectification, erasure, objection, restriction and portability by writing to hola@espanolconclara.com. If you believe they have not been respected, you can complain to the Spanish Data Protection Agency (aepd.es).</p>"}};
 var box=document.getElementById("legal"),body=document.getElementById("legal-body"),cur="a",last=null;
 function lang(){return document.documentElement.lang==="en"?"en":"es"}
 function render(){body.innerHTML=D[lang()][cur]}
@@ -207,35 +207,72 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden
 document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){if(!box.hidden)setTimeout(render,0)})});
 })();
 
+/* Reservas de clases particulares: aviso al pulsar cualquier botón de reservar (una vez por visita) y calendario de Cal.com dentro de Clases */
 (function(){
-var b=document.getElementById("bono");if(!b)return;
-var end=new Date(2027,0,16);
-var seen=false;try{seen=sessionStorage.getItem("avisoBono")==="1"}catch(e){}
-if(new Date()>=end||seen)return;
-window.bonoOpen=true;
-function close(){b.hidden=true;window.bonoOpen=false;try{sessionStorage.setItem("avisoBono","1")}catch(e){}document.dispatchEvent(new Event("bono-closed"))}
-b.hidden=false;
-document.getElementById("bono-x").addEventListener("click",close);
-document.getElementById("bono-go").addEventListener("click",close);
-document.getElementById("bono-c").addEventListener("click",close);
-b.addEventListener("click",function(e){if(e.target===b)close()});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!b.hidden)close()});
-document.getElementById("bono-x").focus();
-})();
+var hoy=new Date(),finOnline=new Date(2027,0,10),finBono=new Date(2027,0,16);
+var caja=document.getElementById("aviso"),online=document.getElementById("av-online"),bono=document.getElementById("av-bono");
+var nota=document.getElementById("nota-online");
+if(online)online.hidden=hoy>=finOnline;
+if(bono)bono.hidden=hoy>=finBono;
+if(nota)nota.hidden=hoy>=finOnline;
+var hayAviso=!!caja&&(hoy<finOnline||hoy<finBono),sigue=null,origen=null;
+function visto(){try{return sessionStorage.getItem("avisoReserva")==="1"}catch(e){return false}}
+function marca(){hayAviso=false;try{sessionStorage.setItem("avisoReserva","1")}catch(e){}}
+function cierra(){if(caja.hidden)return;caja.hidden=true;marca();var f=sigue;sigue=null;if(origen)origen.focus({preventScroll:true});if(f)f()}
+if(caja){
+document.getElementById("aviso-x").addEventListener("click",cierra);
+document.getElementById("aviso-ok").addEventListener("click",cierra);
+caja.addEventListener("click",function(e){if(e.target===caja)cierra()});
+bono.querySelectorAll("a").forEach(function(a){a.addEventListener("click",marca)});
+document.addEventListener("keydown",function(e){if(caja.hidden)return;
+if(e.key==="Escape"){cierra();return}
+if(e.key!=="Tab")return;
+var t=[].filter.call(caja.querySelectorAll("a,button"),function(x){return x.offsetParent}),p=t[0],u=t[t.length-1];
+if(e.shiftKey&&document.activeElement===p){e.preventDefault();u.focus()}else if(!e.shiftKey&&document.activeElement===u){e.preventDefault();p.focus()}});
+}
 
-(function(){
-var n=document.getElementById("notice");if(!n)return;
-var end=new Date(2027,0,10);
-var seen=false;try{seen=sessionStorage.getItem("avisoOnline")==="1"}catch(e){}
-if(new Date()>=end||seen)return;
-function close(){n.hidden=true;try{sessionStorage.setItem("avisoOnline","1")}catch(e){}}
-function show(){n.hidden=false;document.getElementById("notice-ok").focus()}
-if(window.bonoOpen)document.addEventListener("bono-closed",function(){setTimeout(show,0)},{once:true});else show();
-document.getElementById("notice-x").addEventListener("click",close);
-document.getElementById("notice-ok").addEventListener("click",close);
-document.getElementById("notice-go").addEventListener("click",close);
-n.addEventListener("click",function(e){if(e.target===n)close()});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!n.hidden)close()});
+/* calendario */
+var hueco=document.getElementById("agenda-cal"),sec=document.getElementById("reservar"),USU="clara-boned-7xeten/";
+var RUTA={presencial:USU+"clase-individual",online:USU+"clase-individual-online"},actual=null,cargado=false;
+function carga(){
+(function(C,A,L){var p=function(a,ar){a.q.push(ar)},d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal,ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];var s=d.createElement("script");s.src=A;s.async=true;d.head.appendChild(s);cal.loaded=true}
+if(ar[0]===L){var api=function(){p(api,arguments)},n=ar[1];api.q=api.q||[];if(typeof n==="string"){cal.ns[n]=cal.ns[n]||api;p(cal.ns[n],ar);p(cal,["initNamespace",n])}else p(cal,ar);return}p(cal,ar)}})(window,"https://app.cal.com/embed/embed.js","init");
+}
+function pinta(tipo){
+if(!hueco)return;
+if(tipo===actual&&cargado)return;
+actual=tipo;
+document.querySelectorAll(".agenda-tipos a").forEach(function(a){var on=a.dataset.tipo===tipo;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
+document.getElementById("agenda-link").href="https://cal.com/"+RUTA[tipo];
+if(!cargado){carga();cargado=true}
+hueco.querySelectorAll(".agenda-marco").forEach(function(m){m.hidden=m.dataset.tipo!==tipo});
+if(!hueco.querySelector('.agenda-marco[data-tipo="'+tipo+'"]')){
+var m=document.createElement("div");m.className="agenda-marco";m.dataset.tipo=tipo;m.id="agenda-"+tipo;hueco.appendChild(m);
+Cal("init",tipo,{origin:"https://app.cal.com"});
+Cal.ns[tipo]("inline",{elementOrSelector:"#agenda-"+tipo,config:{layout:"month_view",theme:"light"},calLink:RUTA[tipo]});
+Cal.ns[tipo]("ui",{theme:"light",cssVarsPerTheme:{light:{"cal-brand":"#25563F"},dark:{"cal-brand":"#25563F"}},hideEventTypeDetails:matchMedia("(max-width:40rem)").matches,layout:"month_view"});
+Cal.ns[tipo]("on",{action:"linkReady",callback:function(){hueco.classList.add("listo")}});
+}}
+var inicial=hoy<finOnline?"online":"presencial";
+if(hueco){
+document.querySelectorAll(".agenda-tipos a").forEach(function(a){if(a.dataset.tipo===inicial)a.classList.add("on")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();if(!cargado)pinta(actual||inicial)}},{rootMargin:"500px 0px"});io.observe(hueco)}else pinta(inicial);
+}
+function baja(){sec.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+
+/* botones de reservar clase particular, en cualquier página */
+document.addEventListener("click",function(e){
+if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+var a=e.target.closest&&e.target.closest("a[href]");if(!a||a.id==="agenda-link")return;
+var h=a.getAttribute("href"),cal=h.match(/cal\.com\/clara-boned-7xeten\/clase-individual(-online)?$/);
+if(!cal&&!/(^|\/)clases-particulares\.html#reservar$|^#reservar$/.test(h))return;
+var hacer;
+if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};
+else if(cal)hacer=function(){window.open(a.href,"_blank","noopener")};
+else hacer=function(){location.href=a.href};
+if(hayAviso&&!visto()){e.preventDefault();sigue=hacer;origen=a;caja.hidden=false;document.getElementById("aviso-ok").focus({preventScroll:true})}
+else if(hueco){e.preventDefault();hacer()}
+});
 })();
 /* Recursos: abrir la pestaña al llegar por enlace (#tramites, etc.) */
 (function(){function abre(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS"){d.open=true;}}

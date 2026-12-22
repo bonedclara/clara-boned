@@ -301,15 +301,21 @@ footer{padding:1.25rem 0;font-size:.88rem}
 .notice-box p{font-size:1.05rem;line-height:1.5;margin:.4rem 0 1.25rem}
 .notice-x{position:absolute;top:.75rem;right:.75rem;width:2.25rem;height:2.25rem;border-radius:50%;border:0;background:rgba(255,255,255,.65);color:#14213D;font-size:1.4rem;line-height:1;cursor:pointer}
 .notice-box .btns{gap:.6rem}
-#bono{z-index:71}
-#bono .notice-box{background:var(--sol);max-width:31rem}
-#bono .notice-box h2{color:#14241B}
-#bono .notice-etq{display:inline-block;background:#14241B;color:#fff;font:700 .78rem var(--fb);letter-spacing:.08em;text-transform:uppercase;padding:.3rem .75rem;border-radius:999px;margin:0 0 .75rem}
-#bono .ticket{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--verde);color:#fff;border-radius:1rem;padding:1rem 1.25rem;margin:.25rem 0 1.1rem}
-#bono .ticket b{font-family:var(--fd);font-size:1.6rem;line-height:1.1}
-#bono .ticket span{background:#EE7752;color:#fff;font:700 1.25rem var(--fd);padding:.4rem .8rem;border-radius:.7rem;white-space:nowrap}
-#bono .notice-box p{margin:.4rem 0 .9rem}
-#bono .btn.navy{background:#14241B;color:#fff}
+#aviso .notice-box{background:#fff;max-width:31rem;max-height:calc(100dvh - 2rem);overflow:auto}
+#aviso .notice-box h2{color:#14241B;margin-bottom:1rem}
+.avr{border-radius:1rem;padding:1.1rem 1.2rem;margin-bottom:.8rem}
+.avr[hidden]{display:none}
+.avr h3{font:700 1.15rem/1.2 var(--fd);color:var(--granate);margin:0 0 .4rem}
+#aviso .avr p{font-size:1rem;line-height:1.45;margin:0}
+.avr-online{background:var(--rosa)}
+.avr-bono{background:var(--sol);color:#14241B}
+#aviso .avr .avr-etq{font:700 1.15rem/1.2 var(--fd);margin:0 0 .6rem}
+.avr .ticket{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--verde);color:#fff;border-radius:.8rem;padding:.6rem 1rem;margin:0 0 .7rem}
+.avr .ticket b{font:700 1.3rem/1.1 var(--fd)}
+.avr .ticket span{background:#EE7752;color:#fff;font:700 1.1rem var(--fd);padding:.3rem .7rem;border-radius:.6rem;white-space:nowrap}
+#aviso .avr .avr-pide{margin-top:.6rem}
+.avr-pide a{color:#14241B;font-weight:600}
+#aviso-ok{background:#14241B;color:#fff;width:100%;margin-top:.4rem}
 
 /* ===== Web en varias páginas: menú, cabeceras y bloques nuevos ===== */
 .skip{position:absolute;left:-9999px;top:.5rem;z-index:80;background:var(--sol);color:var(--on-color);padding:.5rem 1rem;border-radius:999px;font-weight:600}
@@ -1152,3 +1158,23 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 @keyframes entra{from{opacity:0;translate:0 1.5rem}}
 .sobre>*,.ct-caja,.ct-minis,.rc-head,#aprender{animation:entra .7s cubic-bezier(.2,.7,.2,1) backwards}
 .sobre>*+*,.ct-minis,#aprender{animation-delay:.12s}}
+
+/* Clases: calendario de Cal.com dentro de #reservar */
+.agenda{margin-bottom:2rem}
+.agenda-top{background:var(--band);color:var(--on-band);border-radius:1.5rem 1.5rem 0 0;padding:1.4rem 1.75rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.agenda-t{font:700 1.5rem/1.15 var(--fd);margin:0}
+.agenda-tipos{display:flex;gap:.5rem;margin-left:auto}
+.agenda-tipos a{border-radius:999px;padding:.6rem 1.2rem;font-weight:600;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.agenda-tipos a.on{background:var(--sol);color:var(--on-color);box-shadow:none}
+.agenda .note-on{margin:0;flex-basis:100%;color:var(--on-band-muted);font-size:.95rem}
+.agenda .note-on[hidden],.agenda-marco[hidden]{display:none}
+.agenda-cal{position:relative;background:#fff;border:2px solid var(--band);border-top:0;border-radius:0 0 1.5rem 1.5rem;min-height:30rem;padding:1rem;overflow:hidden}
+.agenda-espera{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:var(--muted)}
+.agenda-cal.listo .agenda-espera{display:none}
+.agenda-fuera{text-align:center;margin:.75rem 0 0;font-size:.95rem;color:var(--muted)}
+.agenda-fuera a{color:var(--granate)}
+.reserva .cal-pasos{border-top:0;padding-top:0}
+.agenda+.reserva{grid-template-columns:1fr;gap:1rem}
+.agenda+.reserva .cal{min-height:0;padding:1.5rem 1.75rem}
+@media (min-width:48.01rem){.agenda+.reserva .cal-pasos .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:2.25rem;padding-left:1.25rem}.agenda+.reserva>div:last-child{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.agenda+.reserva .politica{margin:0}}
+@media (max-width:40rem){.agenda-top{padding:1.1rem;justify-content:center;text-align:center}.agenda-t{font-size:1.3rem;flex-basis:100%}.agenda-tipos{margin:0}.agenda-tipos a{padding:.55rem .95rem;font-size:.95rem}.agenda-cal{padding:.4rem;min-height:34rem}}
