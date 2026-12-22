@@ -104,18 +104,20 @@ function cierra(){if(caja.hidden)return;caja.hidden=true;marca();var f=sigue;sig
 if(caja){
 document.getElementById("aviso-x").addEventListener("click",cierra);
 caja.addEventListener("click",function(e){if(e.target===caja)cierra()});
-/* «Reservar bono»: abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
-document.getElementById("av-bono-btn").addEventListener("click",function(e){
-var m=document.getElementById("ch-msg"),fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel");if(!m)return;
-e.preventDefault();e.stopPropagation();caja.hidden=true;sigue=null;marca();
-if(!m.value.trim()||m.value===m.dataset.auto)m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’d like to get the Christmas gift voucher (5 classes for €100). Thank you!":"¡Hola, Clara! Quiero reservar el bono regalo de Navidad (5 clases por 100 €). ¡Gracias!";
-if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"});document.getElementById("ch-name").focus({preventScroll:true})}});
 document.addEventListener("keydown",function(e){if(caja.hidden)return;
 if(e.key==="Escape"){cierra();return}
 if(e.key!=="Tab")return;
 var t=[].filter.call(caja.querySelectorAll("a,button"),function(x){return x.offsetParent}),p=t[0],u=t[t.length-1];
 if(e.shiftKey&&document.activeElement===p){e.preventDefault();u.focus()}else if(!e.shiftKey&&document.activeElement===u){e.preventDefault();p.focus()}});
 }
+
+/* «Reservar bono» (aviso y línea de Inicio): abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
+var linea=document.getElementById("bono-linea");if(linea)linea.hidden=hoy>=finBono;
+document.querySelectorAll("#av-bono-btn,.bono-ir").forEach(function(b){b.addEventListener("click",function(e){
+var m=document.getElementById("ch-msg"),fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel");if(!m)return;
+e.preventDefault();e.stopPropagation();if(caja&&!caja.hidden){caja.hidden=true;sigue=null;marca()}
+if(!m.value.trim()||m.value===m.dataset.auto)m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’d like to get the Christmas gift voucher (5 classes for €100). Thank you!":"¡Hola, Clara! Quiero reservar el bono regalo de Navidad (5 clases por 100 €). ¡Gracias!";
+if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"});document.getElementById("ch-name").focus({preventScroll:true})}})});
 
 /* calendario */
 var hueco=document.getElementById("agenda-cal"),sec=document.getElementById("reservar"),USU="clara-boned-7xeten/";
