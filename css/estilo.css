@@ -1168,3 +1168,6 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .agenda+.reserva{grid-template-columns:1fr;gap:1rem}
 @media (min-width:48.01rem){.agenda+.reserva>div:last-child{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.agenda+.reserva .politica{margin:0}}
 @media (max-width:40rem){.agenda-top{padding:1.1rem;justify-content:center;text-align:center}.agenda-t{font-size:1.3rem;flex-basis:100%}.agenda-tipos{margin:0}.agenda-tipos a{padding:.55rem .95rem;font-size:.95rem}.agenda-cal{padding:.4rem;min-height:34rem}}
+/* «Clases fuera del aula»: cuatro tarjetas en 2 × 2 */
+@media (min-width:48.01rem){.cols.six.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#modalidades .pol-nota2{margin-top:.7rem}
