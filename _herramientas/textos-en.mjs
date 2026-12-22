@@ -8,7 +8,7 @@ av_h:"Before you book",bl_t:"<b>Looking for a gift?</b> Christmas voucher: 5 cla
 nb:"From <strong>16 December to 10 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
 ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",
 h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>",
-hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"mk-link\" href=\"sobre-mi.html\"><mark class=\"mk\">qualified</mark></a> Spanish teacher.",
+hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"cur-ir\" href=\"sobre-mi.html\"><em class=\"cur\">qualified</em></a> Spanish teacher.",
 btn_priv:"Book your private class",b2:"Classes for companies",
 alt_retrato:"Clara Boned, Spanish teacher",alt_sobre:"Clara Boned smiling, wearing green glasses",alt_aula:"Clara Boned with a laptop in a training room",alt_clase:"Clara Boned with a laptop, preparing a class",
 wd:"Word of the day",wo:"Another word",
