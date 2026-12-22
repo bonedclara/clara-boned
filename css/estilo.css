@@ -1139,3 +1139,7 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* Portada: «¿Para ti o para tu empresa?» un poco más arriba */
 #servicios{padding-top:2rem}
 @media (max-width:40rem){#servicios{padding-top:.75rem}}
+/* Instagram: cada foto abre su propio post */
+.ct-ig a{color:inherit;text-decoration:none;display:block}
+.ct-ig-fotos a{transition:opacity .15s}.ct-ig-fotos a:hover{opacity:.85}
+.pv-ig a{display:block;min-height:0;height:100%}
