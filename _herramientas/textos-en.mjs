@@ -4,9 +4,9 @@ const EN={
 title:"Clara Boned, Spanish teacher",
 n1:"About me",n2:"Method",n3:"What a class is like",n4:"Reviews",n5:"Booking",n6:"Companies",n7:"Contact",
 btn_pres:"In-person class",btn_onl:"Online class",r_note:"From 16 December to 10 January, classes are online only.",
-av_h:"Before you book",bl_t:"<b>Looking for a gift?</b> Christmas voucher: 5 classes for €100.",av_bono:"Get the voucher",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",nt:"Online-only classes from 16 Dec to 10 Jan",
-nb:"From <strong>16 December to 10 January</strong> I will teach <strong>online only</strong>, via Google Meet.",
-ng:"Book an online class",no:"Got it",close:"Close",bq:"Christmas gift voucher",bt:"Give (or treat yourself to) Spanish classes this Christmas",bk:"5 classes",bb:"You can buy the voucher <strong>until 15 January</strong> and use it whenever you like: <strong>it never expires</strong>. Classes in Valencia and online.",
+bl_t:"<b>Looking for a gift?</b> Christmas voucher: 5 classes for €100.",fr_l:"Notices",fr_on:"<b>Online-only classes</b> until 10 January",fr_bo:"<b>Christmas voucher:</b> 5 classes for €100<i>, until 15 January</i>",av_bono:"Get the voucher",ag_esp:"Loading the calendar…",ag_q:"Can’t see the calendar?",ag_a:"Open it in a new tab",
+
+ng:"Book an online class",no:"Got it",close:"Close",bt:"Give (or treat yourself to) Spanish classes this Christmas",
 h1:"<span class=\"nw\">Learn Spanish</span><br>at your own pace,<br><span class=\"hl\">from the book to the street</span>",
 hp:"I’ll guide you in learning Spanish by talking about what we live every day in Valencia, with classes prepared with you in mind.<br>I’m Clara, a passionate and <a class=\"cur-ir\" href=\"sobre-mi.html\"><em class=\"cur\">qualified</em></a> Spanish teacher.",
 btn_priv:"Book your private class",b2:"Classes for companies",
