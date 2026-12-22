@@ -152,7 +152,8 @@ let inicial="es";
 try{
 const g=localStorage.getItem("lang");
 if(g==="en"||g==="es")inicial=g;
-else if((navigator.language||"").toLowerCase().indexOf("en")===0)inicial="en";
+/* español también para navegadores en catalán/valenciano, gallego y euskera; el resto, en inglés */
+else if(navigator.language&&!/^(es|ca|gl|eu)\b/i.test(navigator.language))inicial="en";
 }catch(e){}
 if(inicial==="en")setLang("en");
 
