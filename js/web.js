@@ -244,6 +244,12 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener
 document.querySelectorAll(".serv-cab").forEach(function(c){c.addEventListener("click",function(){var s=c.parentNode,b=c.querySelector(".serv-tog"),a=s.classList.toggle("abierta");if(b)b.setAttribute("aria-expanded",a?"true":"false");});});
 /* Animaciones al hacer scroll: algunos apartados aparecen con movimiento */
 (function(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-var grupos=[[".servicios .serv",""],[".metodo-c .citas .cita","pop"],["#modalidades .md-c",""],["#modalidades .pol-nota",""],["#modalidades .fuera",""],["#clase .dialogo .turno.clara","izq"],["#clase .dialogo .turno.alumno","der"],["#clase .explica",""],["#clase .m-pasos>div",""],["#clase .op-dest","pop"],["#por-que .cols>div",""],["#paquetes .paq-w",""]];
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visto");io.unobserve(e.target);}});},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+var grupos=[[".servicios .serv",""],[".metodo-c .citas .cita","pop"],["#modalidades .md-c",""],["#modalidades .pol-nota",""],["#modalidades .fuera",""],["#clase .dialogo .turno.clara","izq"],["#clase .dialogo .turno.alumno","der"],["#clase .explica",""],["#clase .m-pasos>div",""],["#clase .op-dest","pop"],["#por-que .cols>div:nth-child(odd)","izq"],["#por-que .cols>div:nth-child(even)","der"],["#paquetes .paq>div",""],["#formacion .cols>div",""],["#como-trabajamos .pasos-n li",""],["#quien .op-dest","pop"],["#propuesta .wrap",""],
+["#aprender .rec",""],["#guia details.rec-cat:not(#aprender)",""],["#guia .colabora","pop"],
+["#experiencia .formacion li",""],["#motivacion .wrap>*",""],["#motivacion~.cierre-c .wrap","pop"],
+["#contacto .ct-ig",""],["#contacto .ct-red",""],
+["#fuera-del-aula .cols>div",""],["#como-funciona .pasos-n li",""],["#expresiones .expr>div","pop"]];
+/* En móvil las opiniones de Sobre mí son un carrusel: se anima entero, no tarjeta a tarjeta */
+grupos.push([matchMedia("(max-width:48rem)").matches?"#motivacion~#opiniones .ops":"#motivacion~#opiniones .op","pop"]);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("visto");io.unobserve(t);setTimeout(function(){t.classList.remove("anim","visto","izq","der","pop");t.style.removeProperty("--d");},1500);}});},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
 grupos.forEach(function(g){document.querySelectorAll(g[0]).forEach(function(el,i){if(el.getBoundingClientRect().top<innerHeight*.85)return;el.classList.add("anim");if(g[1])el.classList.add(g[1]);el.style.setProperty("--d",(Math.min(i,4)*.12)+"s");io.observe(el);});});})();
