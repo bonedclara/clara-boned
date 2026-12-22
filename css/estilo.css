@@ -755,7 +755,7 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 #formacion .six>div:nth-child(2)::before{background:var(--sol)}
 #formacion .six>div:nth-child(3)::before{background:#BFDCCB}
 #formacion .six>div:nth-child(4)::before{background:var(--verde);color:#fff}
-#formacion .six h3{font:400 italic 1.9rem/1.08 "Instrument Serif",Georgia,serif;letter-spacing:0;margin-bottom:.35rem}
+#formacion .six h3{font:400 italic 1.6rem/1.1 "Instrument Serif",Georgia,serif;letter-spacing:0;margin-bottom:.35rem}
 #formacion .six p{margin:0}
 @media (max-width:48rem){#formacion .six{grid-template-columns:1fr}}
 /* Empresas: «De la primera llamada…» con los 4 pasos como un camino */
