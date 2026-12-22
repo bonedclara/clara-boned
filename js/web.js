@@ -89,7 +89,7 @@ box.addEventListener("click",function(e){if(e.target===box)close()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden)close()});
 })();
 
-/* Reservas de clases particulares: aviso al pulsar cualquier botón de reservar (una vez por visita) y calendario de Cal.com dentro de Clases */
+/* Reservas de clases particulares: franja de avisos al pulsar cualquier botón de reservar y calendario de Cal.com dentro de Clases */
 (function(){
 var hoy=new Date(),finOnline=new Date(2027,0,11),finBono=new Date(2027,0,16);
 var caja=document.getElementById("aviso"),online=document.getElementById("av-online"),bono=document.getElementById("av-bono");
@@ -97,25 +97,22 @@ var nota=document.getElementById("nota-online");
 if(online)online.hidden=hoy>=finOnline;
 if(bono)bono.hidden=hoy>=finBono;
 if(nota)nota.hidden=hoy>=finOnline;
-var hayAviso=!!caja&&(hoy<finOnline||hoy<finBono),sigue=null,origen=null;
-function visto(){try{return sessionStorage.getItem("avisoReserva")==="1"}catch(e){return false}}
-function marca(){hayAviso=false;try{sessionStorage.setItem("avisoReserva","1")}catch(e){}}
-function cierra(){if(caja.hidden)return;caja.hidden=true;marca();var f=sigue;sigue=null;if(origen)origen.focus({preventScroll:true});if(f)f()}
+/* franja fija con los avisos: sale al pulsar un botón de reservar y se queda en Clases hasta cerrarla */
+function lee(){try{return sessionStorage.getItem("franja")}catch(e){return null}}
+function guarda(v){try{sessionStorage.setItem("franja",v)}catch(e){}}
+function mide(){document.documentElement.style.setProperty("--franja",(caja.hidden?0:caja.offsetHeight)+"px")}
+function franja(){if(lee()==="0")return;guarda("1");if(caja&&(hoy<finOnline||hoy<finBono)){caja.hidden=false;mide()}}
 if(caja){
-document.getElementById("aviso-x").addEventListener("click",cierra);
-caja.addEventListener("click",function(e){if(e.target===caja)cierra()});
-document.addEventListener("keydown",function(e){if(caja.hidden)return;
-if(e.key==="Escape"){cierra();return}
-if(e.key!=="Tab")return;
-var t=[].filter.call(caja.querySelectorAll("a,button"),function(x){return x.offsetParent}),p=t[0],u=t[t.length-1];
-if(e.shiftKey&&document.activeElement===p){e.preventDefault();u.focus()}else if(!e.shiftKey&&document.activeElement===u){e.preventDefault();p.focus()}});
+if(lee()==="1")franja();
+addEventListener("resize",mide);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(mide);
+document.getElementById("aviso-x").addEventListener("click",function(){caja.hidden=true;guarda("0");mide()});
 }
 
-/* «Reservar bono» (aviso y línea de Inicio): abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
+/* «Reservar bono» (franja y línea de Inicio): abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
 var linea=document.getElementById("bono-linea");if(linea)linea.hidden=hoy>=finBono;
 document.querySelectorAll("#av-bono-btn,.bono-ir").forEach(function(b){b.addEventListener("click",function(e){
 var m=document.getElementById("ch-msg"),fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel");if(!m)return;
-e.preventDefault();e.stopPropagation();if(caja&&!caja.hidden){caja.hidden=true;sigue=null;marca()}
+e.preventDefault();e.stopPropagation();
 if(!m.value.trim()||m.value===m.dataset.auto)m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’d like to get the Christmas gift voucher (5 classes for €100). Thank you!":"¡Hola, Clara! Quiero reservar el bono regalo de Navidad (5 clases por 100 €). ¡Gracias!";
 if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"});document.getElementById("ch-name").focus({preventScroll:true})}})});
 
@@ -158,8 +155,8 @@ var hacer;
 if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};
 else if(cal)hacer=function(){window.open(a.href,"_blank","noopener")};
 else hacer=function(){location.href=a.href};
-if(hayAviso&&!visto()){e.preventDefault();sigue=hacer;origen=a;caja.hidden=false;document.getElementById("aviso-x").focus({preventScroll:true})}
-else if(hueco){e.preventDefault();hacer()}
+franja();
+if(hueco){e.preventDefault();hacer()}
 });
 })();
 /* Recursos: abrir la pestaña al llegar por enlace (#tramites, etc.) */
