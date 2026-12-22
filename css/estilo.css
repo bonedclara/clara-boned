@@ -1150,7 +1150,7 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 #modalidades .pol-nota2{margin-top:.7rem}
 /* Clases: precio en las tarjetas */
 #modalidades .md-c li.pr{background:var(--sol);color:var(--on-color);font-weight:700}
-/* Inicio: franja del bono de Navidad a todo el ancho, entre el menú y el título (se oculta sola el 16 de enero de 2027) */
+/* Inicio y Clases: franja del bono de Navidad a todo el ancho, entre el menú y el título (se oculta sola el 16 de enero de 2027) */
 .bono-fr{display:flex;align-items:center;justify-content:center;gap:.4rem 1.25rem;padding:.7rem 1.25rem;background:var(--rosa);color:#14241B}
 .bono-fr[hidden]{display:none}
 .bono-fr p{margin:0;font-size:1.05rem;line-height:1.35}

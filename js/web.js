@@ -94,13 +94,17 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden
 var hoy=new Date(),finOnline=new Date(2027,0,11),finBono=new Date(2027,0,16);
 var caja=document.getElementById("aviso"),online=document.getElementById("av-online"),bono=document.getElementById("av-bono");
 var nota=document.getElementById("nota-online");
+/* franja del bono (Inicio y Clases): en Clases se quita mientras se ve la franja de avisos, que ya lo anuncia */
+var linea=document.getElementById("bono-linea");
+function verLinea(){if(linea)linea.hidden=hoy>=finBono||!!(caja&&!caja.hidden)}
+verLinea();
 if(online)online.hidden=hoy>=finOnline;
 if(bono)bono.hidden=hoy>=finBono;
 if(nota)nota.hidden=hoy>=finOnline;
 /* franja fija con los avisos: sale al pulsar un botón de reservar y se queda en Clases hasta cerrarla */
 function lee(){try{return sessionStorage.getItem("franja")}catch(e){return null}}
 function guarda(v){try{sessionStorage.setItem("franja",v)}catch(e){}}
-function mide(){document.documentElement.style.setProperty("--franja",(caja.hidden?0:caja.offsetHeight)+"px")}
+function mide(){verLinea();document.documentElement.style.setProperty("--franja",(caja.hidden?0:caja.offsetHeight)+"px")}
 function franja(){if(lee()==="0")return;guarda("1");if(caja&&(hoy<finOnline||hoy<finBono)){caja.hidden=false;mide()}}
 if(caja){
 if(lee()==="1")franja();
@@ -108,8 +112,7 @@ addEventListener("resize",mide);if(document.fonts&&document.fonts.ready)document
 document.getElementById("aviso-x").addEventListener("click",function(){caja.hidden=true;guarda("0");mide()});
 }
 
-/* «Reservar bono» (franja y línea de Inicio): abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
-var linea=document.getElementById("bono-linea");if(linea)linea.hidden=hoy>=finBono;
+/* «Reservar bono» (las dos franjas): abre el formulario con el mensaje ya escrito (no pisa lo que la persona haya escrito) */
 document.querySelectorAll("#av-bono-btn,.bono-ir").forEach(function(b){b.addEventListener("click",function(e){
 var m=document.getElementById("ch-msg"),fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel");if(!m)return;
 e.preventDefault();e.stopPropagation();
