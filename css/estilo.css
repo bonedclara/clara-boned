@@ -863,7 +863,8 @@ a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color
 @media (max-width:40rem){#clase .op-dest{margin-top:2.2rem;padding:1.5rem 1.1rem 1.1rem;gap:.6rem;border-radius:1.1rem}#clase .op-dest::before{width:2.4rem;height:2.4rem;top:-1.2rem;font-size:2rem;line-height:2.7rem}#clase .op-dest .nota{font-size:.8rem}#clase .op-dest blockquote{font-size:.98rem;line-height:1.4}#clase .op-dest figcaption{font-size:.88rem}#clase .op-dest .btn{padding:.55rem 1.1rem;font-size:.88rem}}
 @media (max-width:40rem){#clase .op-dest{max-width:19rem;margin-top:1.8rem;padding:1.2rem .9rem .9rem;gap:.45rem}#clase .op-dest::before{width:2rem;height:2rem;top:-1rem;font-size:1.7rem;line-height:2.3rem}#clase .op-dest .nota{font-size:.72rem;padding:.2rem .6rem}#clase .op-dest blockquote{font-size:.86rem;line-height:1.38}#clase .op-dest figcaption{font-size:.8rem;gap:.4rem}#clase .op-dest .ini{width:1.6rem;height:1.6rem;font-size:.75rem}#clase .op-dest .btn{padding:.4rem .9rem;font-size:.8rem}}
 /* Animaciones suaves al hacer scroll (algunos apartados) */
-.anim{opacity:0;translate:0 1.5rem;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1),scale .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.anim{opacity:0;translate:0 1.5rem}
+.anim,.anim.visto{transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1),scale .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .anim.izq{translate:-2rem 0}.anim.der{translate:2rem 0}.anim.pop{translate:0 0;scale:.85}
 .anim.visto{opacity:1;translate:0 0;scale:1}
 /* Clases: fotos en las tarjetas Presencial / Online (estilo postal) */
@@ -1143,3 +1144,8 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 .ct-ig a{color:inherit;text-decoration:none;display:block}
 .ct-ig-fotos a{transition:opacity .15s}.ct-ig-fotos a:hover{opacity:.85}
 .pv-ig a{display:block;min-height:0;height:100%}
+/* Entrada suave al abrir Sobre mí, Contacto y Recursos (lo que ya se ve sin bajar) */
+@media (prefers-reduced-motion:no-preference){
+@keyframes entra{from{opacity:0;translate:0 1.5rem}}
+.sobre>*,.ct-caja,.ct-minis,.rc-head,#aprender{animation:entra .7s cubic-bezier(.2,.7,.2,1) backwards}
+.sobre>*+*,.ct-minis,#aprender{animation-delay:.12s}}
