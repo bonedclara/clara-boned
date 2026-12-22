@@ -1136,3 +1136,6 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 @media (max-width:40rem){.cp-head .btns .btn{flex:0 1 auto;padding:.7rem 1.4rem}}
 #clase .explica{background:var(--verde)}#clase .explica h3{color:#fff}#clase .explica dt{color:var(--sol)}#clase .explica dd{color:#E1EEE6}
 @media (max-width:40rem){#clase .explica{border-left-color:var(--sol)}#clase .explica h3{color:#fff}#clase .explica h3::before{background:var(--sol);color:var(--verde)}}
+/* Portada: «¿Para ti o para tu empresa?» un poco más arriba */
+#servicios{padding-top:2rem}
+@media (max-width:40rem){#servicios{padding-top:.75rem}}
