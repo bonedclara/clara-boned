@@ -1171,3 +1171,9 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* «Clases fuera del aula»: cuatro tarjetas en 2 × 2 */
 @media (min-width:48.01rem){.cols.six.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #modalidades .pol-nota2{margin-top:.7rem}
+/* Clases: precio en las tarjetas */
+#modalidades .md-c li.pr{background:var(--sol);color:var(--on-color);font-weight:700}
+/* Inicio: línea del bono de Navidad (se oculta sola el 16 de enero de 2027) */
+.bono-linea{margin:1.1rem 0 0;font-size:.98rem;line-height:1.5}
+.bono-linea[hidden]{display:none}
+.bono-linea a{color:var(--granate);font-weight:600;white-space:nowrap}
