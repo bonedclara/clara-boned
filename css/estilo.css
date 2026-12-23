@@ -780,7 +780,7 @@ nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)
 .cols.color>.md-nota.globo{border-radius:.7rem}
 a.enlace-fino{color:inherit;text-decoration:underline;text-decoration-color:var(--sol);text-decoration-thickness:1.5px;text-underline-offset:.22em}
 a.enlace-fino:hover{color:var(--sol)}
-a.enlace-fino.g{text-decoration-color:var(--granate)}a.enlace-fino.g:hover{color:var(--granate)}
+a.enlace-fino.g{color:var(--granate);text-decoration-color:var(--granate);text-decoration-thickness:2px}a.enlace-fino.g:hover{text-decoration-thickness:3px}
 #enfoque{padding-bottom:1.5rem}#instagram{padding-top:1rem}
 .puente{display:flex;justify-content:center;align-items:flex-end;gap:.6rem;margin:0 0 1.2rem;font:italic 1.9rem/1.1 'Instrument Serif',serif;color:var(--granate);text-align:center}
 .puente .flechita{flex:none}
@@ -1153,7 +1153,7 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* Inicio y Clases: franja del bono de Navidad a todo el ancho, entre el menú y el título (se oculta sola el 16 de enero de 2027) */
 .bono-fr{display:flex;align-items:center;justify-content:center;gap:.4rem 1.25rem;padding:.7rem 1.25rem;background:var(--rosa);color:#14241B}
 .bono-fr[hidden]{display:none}
-.bono-fr .nw{white-space:nowrap}
+.bono-fr .nw{white-space:nowrap;font-size:.88em;font-style:italic;color:var(--granate)}
 .bono-fr p{margin:0;font-size:1.05rem;line-height:1.35}
 .bono-et{flex:none;background:var(--granate);color:#fff;font:700 .85rem/1 var(--fb);padding:.45rem .8rem;border-radius:999px}
 .bono-fr a{flex:none;border-radius:999px;background:#14241B;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:.5rem 1.05rem}
