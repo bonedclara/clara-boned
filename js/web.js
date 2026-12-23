@@ -124,7 +124,8 @@ if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"
 
 /* calendario */
 var hueco=document.getElementById("agenda-cal"),sec=document.getElementById("reservar"),USU="clara-boned-7xeten/";
-var RUTA={presencial:USU+"clase-individual",online:USU+"clase-individual-online"},actual=null,cargado=false;
+/* cada idioma tiene sus propias clases en Cal.com, con los mismos horarios */
+var ING=document.documentElement.lang==="en",RUTA={presencial:USU+(ING?"private-class":"clase-individual"),online:USU+(ING?"private-class-online":"clase-individual-online")},actual=null,cargado=false;
 function carga(){
 (function(C,A,L){var p=function(a,ar){a.q.push(ar)},d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal,ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];var s=d.createElement("script");s.src=A;s.async=true;d.head.appendChild(s);cal.loaded=true}
 if(ar[0]===L){var api=function(){p(api,arguments)},n=ar[1];api.q=api.q||[];if(typeof n==="string"){cal.ns[n]=cal.ns[n]||api;p(cal.ns[n],ar);p(cal,["initNamespace",n])}else p(cal,ar);return}p(cal,ar)}})(window,"https://app.cal.com/embed/embed.js","init");
@@ -157,7 +158,7 @@ function baja(){sec.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion
 document.addEventListener("click",function(e){
 if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
 var a=e.target.closest&&e.target.closest("a[href]");if(!a||a.id==="agenda-link")return;
-var h=a.getAttribute("href"),cal=h.match(/cal\.com\/clara-boned-7xeten\/clase-individual(-online)?$/);
+var h=a.getAttribute("href"),cal=h.match(/cal\.com\/clara-boned-7xeten\/(?:clase-individual|private-class)(-online)?$/);
 if(!cal&&!/(^|\/)(clases-particulares|private-spanish-classes)\.html#reservar$|^#reservar$/.test(h))return;
 var hacer;
 if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};

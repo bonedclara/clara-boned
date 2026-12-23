@@ -57,6 +57,8 @@ function pagina(es){
     for(const f of Object.keys(PAGINAS))if(f!=="index.html")j=j.replaceAll(`"${WEB+f}"`,()=>`"${url(PAGINAS[f].en,true)}"`);
     return a+j+c;
   }).replace(/<!-- datos para buscadores[^>]*-->\n/,"");
+  /* Cal.com: las clases tienen versión en inglés */
+  h=h.replaceAll("clara-boned-7xeten/clase-individual","clara-boned-7xeten/private-class");
   /* botón ES/EN */
   h=h.replace(/<a href="[^"]*" data-lang="es"([^>]*?) aria-current="true">/,(_,r)=>`<a href="@@../${es==="index.html"?"":es}" data-lang="es"${r}>`)
     .replace(/<a href="[^"]*" data-lang="en"([^>]*)>/,(_,r)=>`<a href="@@${en==="index.html"?"./":en}" data-lang="en"${r} aria-current="true">`);
