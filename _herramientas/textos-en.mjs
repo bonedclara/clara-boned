@@ -21,7 +21,7 @@ s_p1:"I’m a <em class=\"cur\">qualified teacher</em>, I’ve been teaching Spa
 s_p2:"I currently teach Spanish as a foreign language in person at a university in Valencia, and I also help people who have just arrived in Valencia get by in Spanish, both at work and in their personal lives.",
 s_p3:"We’ll talk about your interests and practise while I teach and correct you. We’ll also chat about what’s going on in the city, so you learn grammar and vocabulary at the same time.",
 s_p4:"I speak English, so if you get stuck I can help with a word or a quick explanation. But we’ll speak <em class=\"cur\">Spanish all the time</em>, as much as possible: it’s the best way to learn.",
-cp_md_exa:"<b>Taking an exam?</b> I’ll help you prepare for your official Spanish exam: tell me which one it is and we’ll plan the classes.",c_len:"If you need support, I speak English, but in class we speak Spanish as much as possible.",
+cp_md_exa:"<b>Taking an official exam?</b> I’ll help you prepare: tell me which one it is and we’ll plan a pack of sessions tailored to you.",c_len:"If you need support, I speak English, but in class we speak Spanish as much as possible.",
 s_b1:"See what a class is like ↓",s_b2:"What my students say",
 m_h:"My method",m_lead:"My own method,<br>designed so that learning Spanish is <mark class=\"mk\">useful from the very first class</mark>.",cp_mh:"My own method,",cp_ml:"designed so that learning Spanish<br>is <mark class=\"mk\">useful from the very first class</mark>.",
 m1h:"Dynamic",m1p:"You speak and practise from the very first minute.",
