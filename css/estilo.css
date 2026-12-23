@@ -1153,6 +1153,7 @@ em.cur{font:400 italic 1.3em/1 "Instrument Serif",Georgia,serif;color:var(--gran
 /* Inicio y Clases: franja del bono de Navidad a todo el ancho, entre el menú y el título (se oculta sola el 16 de enero de 2027) */
 .bono-fr{display:flex;align-items:center;justify-content:center;gap:.4rem 1.25rem;padding:.7rem 1.25rem;background:var(--rosa);color:#14241B}
 .bono-fr[hidden]{display:none}
+.bono-fr .nw{white-space:nowrap}
 .bono-fr p{margin:0;font-size:1.05rem;line-height:1.35}
 .bono-et{flex:none;background:var(--granate);color:#fff;font:700 .85rem/1 var(--fb);padding:.45rem .8rem;border-radius:999px}
 .bono-fr a{flex:none;border-radius:999px;background:#14241B;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:.5rem 1.05rem}
@@ -1173,3 +1174,7 @@ a.cur-ir:hover{text-decoration:underline;text-underline-offset:.2em}
 html{scroll-padding-top:var(--franja,0px)}
 body{padding-top:var(--franja,0px)}
 @media (max-width:48rem){.franja{flex-direction:column;font-size:.86rem}.franja p{flex:none;padding:.45rem .8rem;justify-content:space-between;flex-wrap:nowrap;gap:.6rem;text-align:left}.franja .fr-on{padding-right:3rem}.franja .fr-bo{padding-right:.8rem}.franja i{display:none}.fr-btn{font-size:.82rem;padding:.3rem .75rem}.fr-x{top:0;right:.4rem;transform:none;width:2.2rem;height:2.2rem;font-size:1.4rem}}
+/* Clases por Valencia: precio debajo de los botones */
+.vc-precio{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.25rem 0 0}
+.vc-precio span{background:var(--sol);color:#14241B;font-weight:600;font-size:.95rem;line-height:1.2;padding:.4rem .85rem;border-radius:999px}
+.vc-precio span+span{background:#fff}
