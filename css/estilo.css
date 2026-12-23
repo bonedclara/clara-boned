@@ -1193,3 +1193,9 @@ main>section:last-child:not(.band):not(.cierre:not(.cierre-c)):not(#propuesta){p
 /* formularios: asterisco en los campos obligatorios */
 label:has(+[required])::after{content:" *";color:var(--granate)}
 .agenda .note-on+.note-on{margin-top:-.5rem}
+/* Clases: «¿Con más personas?» como cartelito, arriba a la derecha de las tarjetas (mismo estilo que en Empresas) */
+#modalidades .md-ic{position:relative}
+#modalidades .md-globo{position:absolute;z-index:2;right:-5.5rem;top:-6.2rem;width:13rem;margin:0}
+@media (max-width:64rem){#modalidades .md-globo{right:0;top:-1.6rem;position:relative;margin:0 0 -2.6rem auto}}
+@media (max-width:40rem){#modalidades .md-globo{width:15.5rem;padding:.55rem .8rem .6rem;font-size:.8rem;line-height:1.35;top:-1.1rem;margin-bottom:-1.9rem}#modalidades .md-globo b{margin-bottom:.15rem}}
+#modalidades .md-globo{cursor:default}
