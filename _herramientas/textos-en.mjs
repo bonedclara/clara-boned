@@ -103,7 +103,7 @@ ct_h1:"Shall we talk?",ct_p_h:"Private classes",ct_m1:"Book a class →",ct_e_h:
 
 /* página en español → página en inglés, con su título y descripción para Google */
 export const PAGINAS={
-"index.html":{en:"index.html",titulo:"Spanish classes in Valencia and online · Clara Boned",desc:"Spanish classes in Valencia and online for international residents and for companies with international teams. Dynamic, tailored lessons with cultural immersion."},
+"index.html":{en:"index.html",titulo:"Spanish classes in Valencia and online · Clara Boned",desc:"Private Spanish classes in Valencia and online, from €25 per hour, and classes for companies with international teams. Book your class with Clara Boned."},
 "clases-particulares.html":{en:"private-spanish-classes.html",titulo:"Private Spanish classes in Valencia and online · Clara Boned",desc:"Private Spanish classes for all levels, in person in Valencia or online. A dynamic, personalised and practical method. From €25 per hour. Book your class online."},
 "empresas.html":{en:"spanish-for-companies.html",titulo:"Spanish classes for companies in Valencia · International teams · Clara Boned",desc:"Spanish classes for international employees of companies in Valencia: onboarding, work and everyday life. One-to-one or small groups, in your office or online. €50 per hour."},
 "sobre-mi.html":{en:"about-me.html",titulo:"About me · Clara Boned, Spanish teacher in Valencia",desc:"I’m Clara Boned, a qualified teacher of Spanish as a foreign language in Valencia. My experience, my training, my method and what my students say."},
@@ -112,3 +112,14 @@ export const PAGINAS={
 "espanol-y-cultura-valencia.html":{en:"spanish-and-culture-valencia.html",titulo:"Spanish and culture in Valencia · Classes outside the classroom · Clara Boned",desc:"Spanish classes outside the classroom in Valencia: cafés, markets, shops and walks around the city. Learn expressions, customs and how people really speak in Valencia."}
 };
 export default EN;
+
+/* textos de los datos para buscadores de Inicio (español → inglés) */
+export const DATOS_EN={
+"Profesora de español como lengua extranjera":"Teacher of Spanish as a foreign language",
+"Clases particulares de español":"Private Spanish classes",
+"Clases de español para extranjeros":"Spanish classes for foreigners",
+"Clase individual de 60 minutos, presencial en Valencia u online":"One-to-one 60-minute class, in person in Valencia or online",
+"Español para empresas":"Spanish for companies",
+"Clases de español para equipos internacionales":"Spanish classes for international teams",
+"Sesión individual de una hora":"One-hour one-to-one session"
+};
