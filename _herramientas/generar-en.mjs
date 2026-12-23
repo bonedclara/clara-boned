@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
-import EN,{PAGINAS} from "./textos-en.mjs";
+import EN,{PAGINAS,DATOS_EN} from "./textos-en.mjs";
 
 const RAIZ=path.join(path.dirname(fileURLToPath(import.meta.url)),"..");
 const WEB="https://espanolconclara.com/";
@@ -51,6 +51,12 @@ function pagina(es){
     .replace("img/compartir-es.jpg","img/compartir-en.jpg")
     .replace(/(<meta property="og:image:alt" content=")[^"]*"/,(_,a)=>a+'Clara Boned, Spanish classes online and in Valencia"')
     .replace(/<script>\/\* primera visita[\s\S]*?<\/script>\n?/,"");
+  /* datos para buscadores: textos en inglés y direcciones de /en/ (los identificadores «#…» no cambian) */
+  h=h.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,(_,a,j,c)=>{
+    for(const [t,v] of Object.entries(DATOS_EN))j=j.replaceAll(`"${t}"`,()=>`"${v}"`);
+    for(const f of Object.keys(PAGINAS))if(f!=="index.html")j=j.replaceAll(`"${WEB+f}"`,()=>`"${url(PAGINAS[f].en,true)}"`);
+    return a+j+c;
+  }).replace(/<!-- datos para buscadores[^>]*-->\n/,"");
   /* botón ES/EN */
   h=h.replace(/<a href="[^"]*" data-lang="es"([^>]*?) aria-current="true">/,(_,r)=>`<a href="@@../${es==="index.html"?"":es}" data-lang="es"${r}>`)
     .replace(/<a href="[^"]*" data-lang="en"([^>]*)>/,(_,r)=>`<a href="@@${en==="index.html"?"./":en}" data-lang="en"${r} aria-current="true">`);
