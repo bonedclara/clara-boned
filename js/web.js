@@ -116,7 +116,7 @@ document.getElementById("aviso-x").addEventListener("click",function(){caja.hidd
 document.querySelectorAll("#av-bono-btn,.bono-ir").forEach(function(b){b.addEventListener("click",function(e){
 var m=document.getElementById("ch-msg"),fab=document.getElementById("chat-fab"),panel=document.getElementById("chat-panel");if(!m)return;
 e.preventDefault();e.stopPropagation();
-if(!m.value.trim()||m.value===m.dataset.auto)m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’d like to get the Christmas gift voucher (5 classes for €100). Thank you!":"¡Hola, Clara! Quiero reservar el bono regalo de Navidad (5 clases por 100 €). ¡Gracias!";
+if(!m.value.trim()||m.value===m.dataset.auto)m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’d like to get the Christmas gift voucher (5 classes for €100, no expiry date). Thank you!":"¡Hola, Clara! Quiero reservar el bono regalo de Navidad (5 clases por 100 €, no caduca). ¡Gracias!";
 if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"});document.getElementById("ch-name").focus({preventScroll:true})}})});
 
 /* calendario */
@@ -142,6 +142,8 @@ Cal.ns[tipo]("ui",{theme:"light",cssVarsPerTheme:{light:{"cal-brand":"#25563F"},
 Cal.ns[tipo]("on",{action:"linkReady",callback:function(){hueco.classList.add("listo")}});
 }}
 var inicial=hoy<finOnline?"online":"presencial";
+/* quien llega desde «Clases por Valencia» ve el calendario presencial */
+try{if(hueco&&sessionStorage.getItem("clase")){inicial=sessionStorage.getItem("clase")==="presencial"?"presencial":"online";sessionStorage.removeItem("clase")}}catch(e){}
 if(hueco){
 document.querySelectorAll(".agenda-tipos a").forEach(function(a){if(a.dataset.tipo===inicial)a.classList.add("on")});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();if(!cargado)pinta(actual||inicial)}},{rootMargin:"500px 0px"});io.observe(hueco)}else pinta(inicial);
@@ -158,6 +160,7 @@ var hacer;
 if(hueco)hacer=function(){if(cal)pinta(cal[1]?"online":"presencial");if(!a.dataset.tipo)baja()};
 else if(cal)hacer=function(){window.open(a.href,"_blank","noopener")};
 else hacer=function(){location.href=a.href};
+if(a.dataset.clase)try{sessionStorage.setItem("clase",a.dataset.clase)}catch(x){}
 franja();
 if(hueco){e.preventDefault();hacer()}
 });
