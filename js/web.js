@@ -97,7 +97,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden
 var hoy=new Date(),finOnline=new Date(2027,0,11),finBono=new Date(2027,0,16);
 var caja=document.getElementById("aviso"),online=document.getElementById("av-online"),bono=document.getElementById("av-bono");
 var nota=document.getElementById("nota-online");
-/* franja del bono (Inicio y Clases): en Clases se quita mientras se ve la franja de avisos, que ya lo anuncia */
+/* franja del bono (Inicio, Clases, Contacto y Recursos): en Clases se quita mientras se ve la franja de avisos, que ya lo anuncia */
 var linea=document.getElementById("bono-linea");
 function verLinea(){if(linea)linea.hidden=hoy>=finBono||!!(caja&&!caja.hidden)}
 verLinea();

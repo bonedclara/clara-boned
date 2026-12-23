@@ -300,6 +300,7 @@ footer{padding:1.25rem 0;font-size:.88rem}
 .skip:focus{left:.5rem}
 nav .brand{font-family:var(--fd);font-weight:700;font-size:1.3rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;padding:0}
 nav .brand:hover{background:none;color:var(--ink)}
+nav .brand span{color:var(--sol)}
 nav .menu a[aria-current="page"]{background:var(--sol);color:var(--on-color)}
 nav .menu a.cta{background:var(--granate);color:#fff;margin-left:.35rem}
 nav .menu a.cta:hover,nav .menu a.cta[aria-current="page"]{background:var(--sol);color:var(--on-color)}
