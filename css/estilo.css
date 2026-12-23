@@ -1185,7 +1185,11 @@ body{padding-top:var(--franja,0px)}
 .paq-globo .paq-ir{color:inherit;text-decoration:none}
 /* Clases: menos hueco entre «¿Tienes dudas?» y el pie */
 #reservar{padding-bottom:1.5rem}
-main:has(#reservar)+footer{margin-top:0}
+
 .op-ir{cursor:pointer}
-/* Empresas: el pie va pegado a la última caja, sin línea */
-main:has(#propuesta)+footer{margin-top:0;border-top:0}
+/* el pie va pegado a la última sección, sin hueco ni línea, en todas las páginas */
+footer{margin-top:0;border-top:0;padding-top:2.25rem}
+main>section:last-child:not(.band):not(.cierre:not(.cierre-c)):not(#propuesta){padding-bottom:1.5rem}
+/* formularios: asterisco en los campos obligatorios */
+label:has(+[required])::after{content:" *";color:var(--granate)}
+.agenda .note-on+.note-on{margin-top:-.5rem}
