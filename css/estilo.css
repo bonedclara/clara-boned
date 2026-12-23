@@ -1178,3 +1178,14 @@ body{padding-top:var(--franja,0px)}
 .vc-precio{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.25rem 0 0}
 .vc-precio span{background:var(--sol);color:#14241B;font-weight:600;font-size:.95rem;line-height:1.2;padding:.4rem .85rem;border-radius:999px}
 .vc-precio span+span{background:#fff}
+/* Empresas: toda la tarjeta de cada programa (y el cartelito de sesiones) abre el mensaje */
+.paq>div,#paquetes .paq-globo{cursor:pointer}
+.paq>div{transition:background-color .2s,transform .2s}
+@media (hover:hover){.paq>div:hover{background:rgba(255,255,255,.15);transform:translateY(-3px)}.paq>div:hover .paq-ir,.paq-globo:hover .paq-ir{text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:2.5px;text-underline-offset:.22em}}
+.paq-globo .paq-ir{color:inherit;text-decoration:none}
+/* Clases: menos hueco entre «¿Tienes dudas?» y el pie */
+#reservar{padding-bottom:1.5rem}
+main:has(#reservar)+footer{margin-top:0}
+.op-ir{cursor:pointer}
+/* Empresas: el pie va pegado a la última caja, sin línea */
+main:has(#propuesta)+footer{margin-top:0;border-top:0}

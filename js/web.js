@@ -70,10 +70,13 @@ if(j&&(j.success===true||j.success==="true")){st.textContent=t.ok;form.reset()}e
 })();
 
 /* botones que abren el formulario «¿Tienes dudas?» */
-document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-open-chat]");if(!b)return;var f=document.getElementById("chat-fab"),p=document.getElementById("chat-panel");if(!f||!p)return;e.preventDefault();
-/* títulos de los programas: el mensaje va ya escrito con el nombre del programa; no se pisa lo que la persona haya escrito */
-if(b.hasAttribute("data-programa")){var m=document.getElementById("ch-msg"),n=b.textContent.trim();
-if(m&&(!m.value.trim()||m.value===m.dataset.auto))m.value=m.dataset.auto=document.documentElement.lang==="en"?"Hi Clara! I’m interested in this programme: "+n+". I’d like more information about it. Thank you!":"¡Hola, Clara! Estoy interesado/a en el programa "+n+". Me gustaría tener más información. ¡Gracias!";}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-open-chat]"),t=!b&&e.target.closest&&e.target.closest(".paq>div,.paq-globo");
+/* programas de Empresas: vale pulsar en cualquier parte de la tarjeta (salvo si se está seleccionando texto) */
+if(t&&!String(getSelection()))b=t.querySelector("[data-programa]");
+if(!b)return;var f=document.getElementById("chat-fab"),p=document.getElementById("chat-panel");if(!f||!p)return;e.preventDefault();
+/* programas: el mensaje va ya escrito con el nombre del programa; no se pisa lo que la persona haya escrito */
+if(b.hasAttribute("data-programa")){var m=document.getElementById("ch-msg"),n=b.textContent.trim(),en=document.documentElement.lang==="en";
+if(m&&(!m.value.trim()||m.value===m.dataset.auto))m.value=m.dataset.auto=b.dataset.programa==="sueltas"?(en?"Hi Clara! I’m interested in the one-off sessions (€50 per hour). I’d like more information about them. Thank you!":"¡Hola, Clara! Estoy interesado/a en las sesiones individuales (50 € la hora). Me gustaría tener más información. ¡Gracias!"):en?"Hi Clara! I’m interested in this programme: "+n+". I’d like more information about it. Thank you!":"¡Hola, Clara! Estoy interesado/a en el programa "+n+". Me gustaría tener más información. ¡Gracias!";}
 if(p.hidden)f.click()});
 
 (function(){
@@ -164,6 +167,14 @@ if(a.dataset.clase)try{sessionStorage.setItem("clase",a.dataset.clase)}catch(x){
 franja();
 if(hueco){e.preventDefault();hacer()}
 });
+})();
+/* opiniones sueltas (Inicio, Clases, Empresas): al pulsarlas se va a donde están todas */
+(function(){
+var todas=document.querySelector('a[href$="#opiniones"]'),en=document.documentElement.lang==="en";if(!todas)return;
+document.querySelectorAll(".citas .cita,.op-dest").forEach(function(o){
+o.classList.add("op-ir");
+if(!o.querySelector("a")){o.tabIndex=0;o.setAttribute("role","link");o.setAttribute("aria-label",(en?"See all reviews. ":"Ver todas las opiniones. ")+o.textContent.trim());o.addEventListener("keydown",function(e){if(e.key==="Enter")location.href=todas.href})}
+o.addEventListener("click",function(e){if(e.target.closest("a")||String(getSelection()))return;location.href=todas.href})})
 })();
 /* Recursos: abrir la pestaña al llegar por enlace (#tramites, etc.) */
 (function(){function abre(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS"){d.open=true;}}
