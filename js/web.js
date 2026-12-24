@@ -127,7 +127,7 @@ var hueco=document.getElementById("agenda-cal"),sec=document.getElementById("res
 /* cada idioma tiene sus propias clases en Cal.com, con los mismos horarios */
 var ING=document.documentElement.lang==="en",RUTA={presencial:USU+(ING?"private-class":"clase-individual"),online:USU+(ING?"private-class-online":"clase-individual-online")},actual=null,cargado=false;
 /* código de los cartelitos y tarjetas: el QR trae ?c=CODIGO; se recuerda durante la visita, se enseña sobre el calendario y sale ya escrito en la casilla «codigo» de Cal.com */
-var COD=["MAYAN","CASA","MAR","MYCO","WORKCAFE","DIALOGOS"],codigo=(new URLSearchParams(location.search).get("c")||"").toUpperCase();
+var COD=["MAYAN","ANA","MAR","MYCO","WORKCAFE","DIALOGOS"],codigo=(new URLSearchParams(location.search).get("c")||"").toUpperCase();
 try{if(COD.indexOf(codigo)>=0)sessionStorage.setItem("codigo",codigo);else codigo=sessionStorage.getItem("codigo")||""}catch(e){}
 if(COD.indexOf(codigo)<0)codigo="";
 var notaCod=document.getElementById("nota-codigo");
