@@ -1209,3 +1209,5 @@ label:has(+[required])::after{content:" *";color:var(--granate)}
 .agenda #nota-online{color:var(--sol);font-weight:600}
 .agenda .note-on+.note-on{margin-top:-.25rem}
 @media (min-width:48.01rem){.agenda .agenda-top{display:grid;grid-template-columns:1fr auto;row-gap:.3rem;padding-bottom:1.2rem}.agenda .agenda-top>*{grid-column:1}.agenda .agenda-tipos{grid-column:2;grid-row:1/3;align-self:center}.agenda .agenda-top .note-on+.note-on{grid-column:1/-1;margin-top:0}}
+.agenda #nota-codigo{color:#fff;font-weight:600}
+.agenda #cod-n{background:var(--sol);color:var(--on-color);border-radius:.4rem;padding:.05rem .45rem}

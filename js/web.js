@@ -126,6 +126,12 @@ if(fab&&panel){if(panel.hidden)fab.click()}else{m.scrollIntoView({block:"center"
 var hueco=document.getElementById("agenda-cal"),sec=document.getElementById("reservar"),USU="clara-boned-7xeten/";
 /* cada idioma tiene sus propias clases en Cal.com, con los mismos horarios */
 var ING=document.documentElement.lang==="en",RUTA={presencial:USU+(ING?"private-class":"clase-individual"),online:USU+(ING?"private-class-online":"clase-individual-online")},actual=null,cargado=false;
+/* código de los cartelitos y tarjetas: el QR trae ?c=CODIGO; se recuerda durante la visita, se enseña sobre el calendario y sale ya escrito en la casilla «codigo» de Cal.com */
+var COD=["MAYAN","ANA","MAR","MYCO","WORKCAFE","DIALOGOS"],codigo=(new URLSearchParams(location.search).get("c")||"").toUpperCase();
+try{if(COD.indexOf(codigo)>=0)sessionStorage.setItem("codigo",codigo);else codigo=sessionStorage.getItem("codigo")||""}catch(e){}
+if(COD.indexOf(codigo)<0)codigo="";
+var notaCod=document.getElementById("nota-codigo");
+if(codigo&&notaCod){document.getElementById("cod-n").textContent=codigo;notaCod.hidden=false}
 function carga(){
 (function(C,A,L){var p=function(a,ar){a.q.push(ar)},d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal,ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];var s=d.createElement("script");s.src=A;s.async=true;d.head.appendChild(s);cal.loaded=true}
 if(ar[0]===L){var api=function(){p(api,arguments)},n=ar[1];api.q=api.q||[];if(typeof n==="string"){cal.ns[n]=cal.ns[n]||api;p(cal.ns[n],ar);p(cal,["initNamespace",n])}else p(cal,ar);return}p(cal,ar)}})(window,"https://app.cal.com/embed/embed.js","init");
@@ -135,13 +141,13 @@ if(!hueco)return;
 if(tipo===actual&&cargado)return;
 actual=tipo;
 document.querySelectorAll(".agenda-tipos a").forEach(function(a){var on=a.dataset.tipo===tipo;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
-document.getElementById("agenda-link").href="https://cal.com/"+RUTA[tipo];
+document.getElementById("agenda-link").href="https://cal.com/"+RUTA[tipo]+(codigo?"?codigo="+codigo:"");
 if(!cargado){carga();cargado=true}
 hueco.querySelectorAll(".agenda-marco").forEach(function(m){m.hidden=m.dataset.tipo!==tipo});
 if(!hueco.querySelector('.agenda-marco[data-tipo="'+tipo+'"]')){
 var m=document.createElement("div");m.className="agenda-marco";m.dataset.tipo=tipo;m.id="agenda-"+tipo;hueco.appendChild(m);
 Cal("init",tipo,{origin:"https://app.cal.com"});
-Cal.ns[tipo]("inline",{elementOrSelector:"#agenda-"+tipo,config:{layout:"month_view",theme:"light"},calLink:RUTA[tipo]});
+Cal.ns[tipo]("inline",{elementOrSelector:"#agenda-"+tipo,config:codigo?{layout:"month_view",theme:"light",codigo:codigo}:{layout:"month_view",theme:"light"},calLink:RUTA[tipo]});
 Cal.ns[tipo]("ui",{theme:"light",cssVarsPerTheme:{light:{"cal-brand":"#25563F"},dark:{"cal-brand":"#25563F"}},hideEventTypeDetails:matchMedia("(max-width:40rem)").matches,layout:"month_view"});
 Cal.ns[tipo]("on",{action:"linkReady",callback:function(){hueco.classList.add("listo")}});
 }}
